@@ -1,0 +1,76 @@
+{
+  "primary_collection": "results/study-001",
+  "base_generations": 720,
+  "five_model_requirement_satisfied": true,
+  "computational_stages_complete": true,
+  "full_study_requirement_satisfied": false,
+  "human_review": "outstanding",
+  "models": [
+    {
+      "key": "smollm2-135m",
+      "audit_source_root": "evidence/source-snapshots/047586b",
+      "base_generations": 144,
+      "computational_stages_complete": true,
+      "human_review": {
+        "status": "unreviewed",
+        "complete": false,
+        "reason": "human_review.json missing"
+      },
+      "full_study_complete": false,
+      "intervention_status": "skipped"
+    },
+    {
+      "key": "smollm2-360m",
+      "audit_source_root": "evidence/source-snapshots/047586b",
+      "base_generations": 144,
+      "computational_stages_complete": true,
+      "human_review": {
+        "status": "unreviewed",
+        "complete": false,
+        "reason": "human_review.json missing"
+      },
+      "full_study_complete": false,
+      "intervention_status": "complete"
+    },
+    {
+      "key": "qwen25-05b",
+      "audit_source_root": "evidence/source-snapshots/047586b",
+      "base_generations": 144,
+      "computational_stages_complete": true,
+      "human_review": {
+        "status": "unreviewed",
+        "complete": false,
+        "reason": "human_review.json missing"
+      },
+      "full_study_complete": false,
+      "intervention_status": "complete"
+    },
+    {
+      "key": "qwen3-06b",
+      "audit_source_root": ".",
+      "base_generations": 144,
+      "computational_stages_complete": true,
+      "human_review": {
+        "status": "unreviewed",
+        "complete": false,
+        "reason": "human_review.json missing"
+      },
+      "full_study_complete": false,
+      "intervention_status": "complete"
+    },
+    {
+      "key": "tinyllama-11b",
+      "audit_source_root": "evidence/source-snapshots/047586b",
+      "base_generations": 144,
+      "computational_stages_complete": true,
+      "human_review": {
+        "status": "unreviewed",
+        "complete": false,
+        "reason": "human_review.json missing"
+      },
+      "full_study_complete": false,
+      "intervention_status": "skipped"
+    }
+  ],
+  "checks": "selected-source artifact equality; source-version hashes; corpus/splits; pinned models; effective greedy decoding; outputs/activation hashes; analysis/intervention provenance; directions; arms; sham equality; human-review evidence"
+}

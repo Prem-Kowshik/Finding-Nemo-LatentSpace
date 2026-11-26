@@ -1,0 +1,30 @@
+# FindingNemo - CPU-only analysis stack (proposal, NOT YET APPLIED)
+# =====================================================================
+# For the statistics + figures workstream (NEXT_STEPS section B): paired
+# permutation / sign-flip tests, Holm / Benjamini-Hochberg correction,
+# 20-100 matched random directions over the cached .npz activations, probe
+# selectivity, and minimum-detectable-effect calculations.
+#
+# This stack is deliberately TORCH-FREE: all of section B runs on the already
+# saved outputs.jsonl + activations/*.npz, so no model weights and no GPU are
+# needed. Keep it separate from requirements.txt (which also pulls the
+# inference stack) so a reviewer can reproduce the stats on any laptop.
+#
+#   python -m pip install -r collab/foundation/requirements-analysis.txt
+#
+# Pins mirror what the repo actually ran (results/study-001/*/manifest.json
+# "runtime" and requirements.txt). scikit-learn is REQUIRED here because
+# nemo/analysis.py imports it at module top, so any script that reuses
+# nemo.analysis helpers imports sklearn even for pure-CPU stats.
+# =====================================================================
+
+numpy==2.2.6
+scipy==1.16.2
+scikit-learn==1.7.2        # nemo/analysis.py imports sklearn at module top
+matplotlib==3.10.7         # figures; use the Agg backend for headless runs
+
+# --- planned additions for section B; NOT imported by existing repo code
+#     (verified by grep), so these are loose until the stats scripts are
+#     written and the exact versions are chosen and pinned.
+pandas>=2.2                # tabular assembly of per-group / per-layer results
+statsmodels>=0.14          # multipletests (Holm, BH), proportion CIs

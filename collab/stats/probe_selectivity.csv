@@ -1,0 +1,21 @@
+model,layer,eligible,reason,test_auroc_all,control_auroc_mean,selectivity_all,stress_flag_auroc,text_best_auroc,within_stress_auroc,within_clean_auroc,perm_p_auroc_gt_0.5,selected_C,val_auroc,author_saved_auroc,author_match,control_auroc_lo,control_auroc_hi,within_stress_n,within_clean_n
+smollm2-135m,7,False,train/val single-class (not probe-eligible),,,,,,,,,,,,,,,,
+smollm2-135m,14,False,train/val single-class (not probe-eligible),,,,,,,,,,,,,,,,
+smollm2-135m,21,False,train/val single-class (not probe-eligible),,,,,,,,,,,,,,,,
+smollm2-135m,29,False,train/val single-class (not probe-eligible),,,,,,,,,,,,,,,,
+smollm2-360m,7,True,,0.883871,0.480394,0.403477,0.693548,0.977419,,0.851852,0.001499,10.0,0.834821,0.883871,True,0.304658,0.664893,12,12
+smollm2-360m,15,True,,0.883871,0.508468,0.375403,0.693548,0.977419,,0.851852,0.001999,1.0,0.8125,0.883871,True,0.27368,0.71288,12,12
+smollm2-360m,23,True,,0.903226,0.501486,0.40174,0.693548,0.977419,,0.888889,0.001499,1.0,0.9375,0.903226,True,0.246827,0.688189,12,12
+smollm2-360m,31,True,,0.980645,0.490187,0.490459,0.693548,0.977419,,1.0,0.0005,10.0,0.982143,0.980645,True,0.298548,0.689525,12,12
+qwen25-05b,5,True,,0.919643,0.523832,0.39581,0.928571,0.924107,0.4375,,0.0005,0.1,0.906404,0.919643,True,0.276786,0.741935,12,12
+qwen25-05b,11,True,,0.915179,0.496433,0.418746,0.928571,0.924107,0.4375,,0.0005,10.0,0.881773,0.915179,True,0.257008,0.773816,12,12
+qwen25-05b,17,True,,0.991071,0.50607,0.485001,0.928571,0.924107,0.9375,,0.0005,0.1,0.995074,0.991071,True,0.283909,0.736607,12,12
+qwen25-05b,23,True,,0.986607,0.526949,0.459658,0.928571,0.924107,0.90625,,0.0005,0.1,0.985222,0.986607,True,0.298783,0.782215,12,12
+qwen3-06b,6,True,,0.95,0.491703,0.458297,0.9,0.972222,0.777778,,0.0005,0.1,0.96129,0.95,True,0.234722,0.752518,12,12
+qwen3-06b,13,True,,0.983333,0.505949,0.477384,0.9,0.972222,0.916667,,0.0005,10.0,1.0,0.983333,True,0.185341,0.757812,12,12
+qwen3-06b,20,True,,0.977778,0.530164,0.447613,0.9,0.972222,0.888889,,0.0005,0.1,1.0,0.977778,True,0.280425,0.761389,12,12
+qwen3-06b,27,True,,0.988889,0.51976,0.469129,0.9,0.972222,0.944444,,0.0005,0.1,1.0,0.988889,True,0.255997,0.823437,12,12
+tinyllama-11b,5,False,train/val single-class (not probe-eligible),,,,,,,,,,,,,,,,
+tinyllama-11b,10,False,train/val single-class (not probe-eligible),,,,,,,,,,,,,,,,
+tinyllama-11b,15,False,train/val single-class (not probe-eligible),,,,,,,,,,,,,,,,
+tinyllama-11b,21,False,train/val single-class (not probe-eligible),,,,,,,,,,,,,,,,

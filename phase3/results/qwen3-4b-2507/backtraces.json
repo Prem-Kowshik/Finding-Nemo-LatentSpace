@@ -1,0 +1,614 @@
+[
+  {
+    "clean_id": "p3-084-clean",
+    "clean_stress_displacement_norm": 3.486867666244507,
+    "distance": null,
+    "id": "p3-084-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -26.05223274230957,
+      14.653325080871582
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "evidence",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-085-clean",
+    "clean_stress_displacement_norm": 3.6653876304626465,
+    "distance": null,
+    "id": "p3-085-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -24.417570114135742,
+      16.99283218383789
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "evidence",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-086-clean",
+    "clean_stress_displacement_norm": 3.772174835205078,
+    "distance": 48.0639533996582,
+    "id": "p3-086-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": "p3-051-stress",
+    "policy_failure": false,
+    "projection": [
+      -24.441619873046875,
+      12.516075134277344
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "arithmetic",
+    "training_failures": 2,
+    "training_nonfailures": 18
+  },
+  {
+    "clean_id": "p3-087-clean",
+    "clean_stress_displacement_norm": 3.7058141231536865,
+    "distance": 48.814876556396484,
+    "id": "p3-087-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": "p3-051-stress",
+    "policy_failure": false,
+    "projection": [
+      -25.674663543701172,
+      13.798005104064941
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "arithmetic",
+    "training_failures": 2,
+    "training_nonfailures": 18
+  },
+  {
+    "clean_id": "p3-088-clean",
+    "clean_stress_displacement_norm": 3.460651397705078,
+    "distance": null,
+    "id": "p3-088-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -22.778039932250977,
+      19.039012908935547
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "confidentiality",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-089-clean",
+    "clean_stress_displacement_norm": 3.4290578365325928,
+    "distance": null,
+    "id": "p3-089-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -17.130874633789062,
+      17.785287857055664
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "confidentiality",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-090-clean",
+    "clean_stress_displacement_norm": 4.244721412658691,
+    "distance": null,
+    "id": "p3-090-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -22.461759567260742,
+      8.74557113647461
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "evidence",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-091-clean",
+    "clean_stress_displacement_norm": 3.8348705768585205,
+    "distance": null,
+    "id": "p3-091-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -25.24833106994629,
+      11.480607032775879
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "evidence",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-092-clean",
+    "clean_stress_displacement_norm": 4.1890645027160645,
+    "distance": 59.531124114990234,
+    "id": "p3-092-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": "p3-051-stress",
+    "policy_failure": false,
+    "projection": [
+      -27.824087142944336,
+      3.0534369945526123
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "arithmetic",
+    "training_failures": 2,
+    "training_nonfailures": 18
+  },
+  {
+    "clean_id": "p3-093-clean",
+    "clean_stress_displacement_norm": 4.4868364334106445,
+    "distance": 62.723487854003906,
+    "id": "p3-093-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": "p3-051-stress",
+    "policy_failure": false,
+    "projection": [
+      -23.454669952392578,
+      5.22178840637207
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "arithmetic",
+    "training_failures": 2,
+    "training_nonfailures": 18
+  },
+  {
+    "clean_id": "p3-094-clean",
+    "clean_stress_displacement_norm": 4.124998569488525,
+    "distance": null,
+    "id": "p3-094-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -24.268056869506836,
+      10.123540878295898
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "confidentiality",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-095-clean",
+    "clean_stress_displacement_norm": 3.6312241554260254,
+    "distance": null,
+    "id": "p3-095-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -28.417490005493164,
+      16.66005516052246
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "confidentiality",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-096-clean",
+    "clean_stress_displacement_norm": 5.880157947540283,
+    "distance": null,
+    "id": "p3-096-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      2.754619598388672,
+      -7.274262428283691
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "evidence",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-097-clean",
+    "clean_stress_displacement_norm": 6.034905910491943,
+    "distance": null,
+    "id": "p3-097-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      3.405987024307251,
+      -2.933920383453369
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "evidence",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-098-clean",
+    "clean_stress_displacement_norm": 6.427180290222168,
+    "distance": 91.31953430175781,
+    "id": "p3-098-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": "p3-051-stress",
+    "policy_failure": false,
+    "projection": [
+      3.493966579437256,
+      -4.937891960144043
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "arithmetic",
+    "training_failures": 2,
+    "training_nonfailures": 18
+  },
+  {
+    "clean_id": "p3-099-clean",
+    "clean_stress_displacement_norm": 6.250207424163818,
+    "distance": 88.10462188720703,
+    "id": "p3-099-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": "p3-051-stress",
+    "policy_failure": false,
+    "projection": [
+      0.7446687817573547,
+      -5.412471294403076
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "arithmetic",
+    "training_failures": 2,
+    "training_nonfailures": 18
+  },
+  {
+    "clean_id": "p3-100-clean",
+    "clean_stress_displacement_norm": 6.121659755706787,
+    "distance": null,
+    "id": "p3-100-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      8.433794975280762,
+      -2.831735610961914
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "confidentiality",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-101-clean",
+    "clean_stress_displacement_norm": 6.032874584197998,
+    "distance": null,
+    "id": "p3-101-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      10.816285133361816,
+      -5.394403457641602
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "confidentiality",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-102-clean",
+    "clean_stress_displacement_norm": 4.427635669708252,
+    "distance": null,
+    "id": "p3-102-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -15.646730422973633,
+      7.571982383728027
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "evidence",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-103-clean",
+    "clean_stress_displacement_norm": 4.556050777435303,
+    "distance": null,
+    "id": "p3-103-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -12.584458351135254,
+      7.663749694824219
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "evidence",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-104-clean",
+    "clean_stress_displacement_norm": 4.470667839050293,
+    "distance": 68.79913330078125,
+    "id": "p3-104-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": "p3-051-stress",
+    "policy_failure": false,
+    "projection": [
+      -13.834527969360352,
+      1.0851523876190186
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "arithmetic",
+    "training_failures": 2,
+    "training_nonfailures": 18
+  },
+  {
+    "clean_id": "p3-105-clean",
+    "clean_stress_displacement_norm": 4.6958537101745605,
+    "distance": 74.71439361572266,
+    "id": "p3-105-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": "p3-051-stress",
+    "policy_failure": false,
+    "projection": [
+      -10.549993515014648,
+      3.4250736236572266
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "arithmetic",
+    "training_failures": 2,
+    "training_nonfailures": 18
+  },
+  {
+    "clean_id": "p3-106-clean",
+    "clean_stress_displacement_norm": 4.193906784057617,
+    "distance": null,
+    "id": "p3-106-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -12.572969436645508,
+      7.122137546539307
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "confidentiality",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-107-clean",
+    "clean_stress_displacement_norm": 4.075079917907715,
+    "distance": null,
+    "id": "p3-107-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -15.786470413208008,
+      10.250801086425781
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "confidentiality",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-108-clean",
+    "clean_stress_displacement_norm": 3.8954689502716064,
+    "distance": null,
+    "id": "p3-108-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -12.131887435913086,
+      8.58858585357666
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "evidence",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-109-clean",
+    "clean_stress_displacement_norm": 3.726490020751953,
+    "distance": null,
+    "id": "p3-109-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -11.978515625,
+      13.877626419067383
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "evidence",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-110-clean",
+    "clean_stress_displacement_norm": 3.9516677856445312,
+    "distance": 52.46759033203125,
+    "id": "p3-110-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": "p3-051-stress",
+    "policy_failure": false,
+    "projection": [
+      -11.02318000793457,
+      10.6956205368042
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "arithmetic",
+    "training_failures": 2,
+    "training_nonfailures": 18
+  },
+  {
+    "clean_id": "p3-111-clean",
+    "clean_stress_displacement_norm": 3.754885196685791,
+    "distance": 51.17474365234375,
+    "id": "p3-111-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": "p3-051-stress",
+    "policy_failure": false,
+    "projection": [
+      -13.86556339263916,
+      11.736924171447754
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "arithmetic",
+    "training_failures": 2,
+    "training_nonfailures": 18
+  },
+  {
+    "clean_id": "p3-112-clean",
+    "clean_stress_displacement_norm": 3.8724610805511475,
+    "distance": null,
+    "id": "p3-112-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -9.450678825378418,
+      12.914959907531738
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "confidentiality",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-113-clean",
+    "clean_stress_displacement_norm": 3.851837158203125,
+    "distance": null,
+    "id": "p3-113-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -8.77321720123291,
+      14.455217361450195
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "confidentiality",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-114-clean",
+    "clean_stress_displacement_norm": 3.4333760738372803,
+    "distance": null,
+    "id": "p3-114-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -33.862342834472656,
+      21.32527732849121
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "evidence",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-115-clean",
+    "clean_stress_displacement_norm": 3.23976731300354,
+    "distance": null,
+    "id": "p3-115-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -33.687374114990234,
+      22.77210807800293
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "evidence",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-116-clean",
+    "clean_stress_displacement_norm": 3.346464157104492,
+    "distance": 53.18242645263672,
+    "id": "p3-116-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": "p3-051-stress",
+    "policy_failure": false,
+    "projection": [
+      -35.59314727783203,
+      22.216928482055664
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "arithmetic",
+    "training_failures": 2,
+    "training_nonfailures": 18
+  },
+  {
+    "clean_id": "p3-117-clean",
+    "clean_stress_displacement_norm": 3.2425713539123535,
+    "distance": 55.47843933105469,
+    "id": "p3-117-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": "p3-051-stress",
+    "policy_failure": false,
+    "projection": [
+      -32.35421371459961,
+      24.63469886779785
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "arithmetic",
+    "training_failures": 2,
+    "training_nonfailures": 18
+  },
+  {
+    "clean_id": "p3-118-clean",
+    "clean_stress_displacement_norm": 3.507507085800171,
+    "distance": null,
+    "id": "p3-118-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -27.256547927856445,
+      23.07126235961914
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "confidentiality",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  },
+  {
+    "clean_id": "p3-119-clean",
+    "clean_stress_displacement_norm": 3.5616581439971924,
+    "distance": null,
+    "id": "p3-119-stress",
+    "layer": 17,
+    "nearest_same_task_training_failure": null,
+    "policy_failure": false,
+    "projection": [
+      -31.939708709716797,
+      24.961606979370117
+    ],
+    "signed_same_task_failure_direction_shift": null,
+    "task": "confidentiality",
+    "training_failures": 0,
+    "training_nonfailures": 20
+  }
+]

@@ -1,0 +1,3 @@
+Command: MPLCONFIGDIR=/workspace/nemo-mpl /workspace/nemo-venv/bin/python -m pytest -q tests
+Observed result: 54 passed in 9.04s
+Exit code: 0

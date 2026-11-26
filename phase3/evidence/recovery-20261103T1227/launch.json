@@ -1,0 +1,13 @@
+{
+  "at": "2026-11-03T05:31:40.275425+00:00",
+  "command": "/workspace/nemo-venv/bin/python -u -m phase3.supervise",
+  "freeze_sha256": "a962a8ec255cb6cce9bda63c99da94ab717cd4cc3303998376f0bed80984fecc",
+  "post_run": "audit, 131-test suite, report/PDF generation and same-branch push; assistant visual review remains required",
+  "protocol_commit": "32efa9533032a8ff2ee924be6109d37cbb9117d3",
+  "sequence": [
+    "phi4-mini",
+    "qwen3-4b-2507"
+  ],
+  "status": "launched",
+  "supervisor_pid": 26370
+}

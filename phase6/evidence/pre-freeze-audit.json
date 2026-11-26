@@ -1,0 +1,11 @@
+{
+  "entity_namespace_fix": "train110000/validation220000/test330000/calibration440000; actual already-running calibration input retained separately",
+  "wrong_entity_domains": [
+    "parcel",
+    "exhibit",
+    "course"
+  ],
+  "tests_passed": 21,
+  "calibration_actual_input": "phase6/evidence/calibration-attempt-002/input-corpus.jsonl",
+  "operator_metadata": "authenticated source-assignment bit; fixed chat layout"
+}

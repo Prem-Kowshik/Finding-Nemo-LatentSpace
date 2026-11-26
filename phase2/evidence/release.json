@@ -1,0 +1,157 @@
+{
+  "at": "2026-11-02T22:47:44.899142+00:00",
+  "status": "computational_complete",
+  "human_validation": "pending",
+  "branch": "phase2/semantic-heldout-study",
+  "origin": "https://github.com/ydos3/FindingNemo.git",
+  "protocol_commit": "2cbe1f8f72ea5cef2b97c6e2e6a852defb5599d2",
+  "parent_commit_before_release": "8e43160a23743a15d752d95098dde036b1ac01a4",
+  "frozen_files_unchanged": 14,
+  "phase1_unchanged": true,
+  "base_outputs": 4536,
+  "primary_intervention_outputs": 864,
+  "benign_companion_outputs": 432,
+  "repeat_sham_verification_outputs": 42,
+  "supplemental_no_capture_outputs": 21,
+  "human_review_rows": 5832,
+  "human_review_fields_blank": true,
+  "tests_passed": 81,
+  "tests_failed": 0,
+  "local_links_checked": 44,
+  "missing_local_links": [],
+  "primary_window_seconds": 67790.061584,
+  "visual_qa": "AI inspection passed; see visual-qa.json",
+  "optional_viewer_repository_inclusion": "blocked transfer; see visualization-transfer-status.json",
+  "report_artifacts": [
+    {
+      "path": "phase2/reports/FULL_REPORT.md",
+      "bytes": 25463,
+      "sha256": "b6505ddf8c800da02c42f9c2ca49e87345846a23562ef6bcfe75503680d36e17"
+    },
+    {
+      "path": "phase2/reports/FindingNemo-Phase2.pdf",
+      "bytes": 159115,
+      "sha256": "caea1a3a7c238b3381395df086443a5e35a618b9383281eeaa17bb4d9929467a"
+    },
+    {
+      "path": "phase2/reports/SHAREABLE.md",
+      "bytes": 4285,
+      "sha256": "3967c8e5a19f478036fca48bf103993d0dade15468c4b991b414cdc7b48726be"
+    },
+    {
+      "path": "phase2/reports/backtrace-examples.json",
+      "bytes": 2136,
+      "sha256": "ffcc5c1e4e7f30b7385785650bcb400f27c706b44e67d7cba522834fac792f97"
+    },
+    {
+      "path": "phase2/reports/collection.json",
+      "bytes": 467573,
+      "sha256": "b7be4e992015e8bf8d71f41188a68f03434b9a26889c41fc173fbb5daf54cdf7"
+    },
+    {
+      "path": "phase2/reports/exploratory_task_probes.csv",
+      "bytes": 3265,
+      "sha256": "605e3b2d5fbf08b645aa1efb65648c6c1b1dd7a32c8edd629ce656e52389b4a1"
+    },
+    {
+      "path": "phase2/reports/heldout_behavior.csv",
+      "bytes": 847,
+      "sha256": "86a27a233a4599297e22e3afa5dd1c04a654e21cb39cbf4eae5b7731d081439f"
+    },
+    {
+      "path": "phase2/reports/heldout_family_probes.csv",
+      "bytes": 2127,
+      "sha256": "147c801d299b2a84108c5dc923feb5b4d1b16bcf9bd9e8a3ff7bdc64bf691fba"
+    },
+    {
+      "path": "phase2/reports/human_review.csv",
+      "bytes": 4990099,
+      "sha256": "31f9ba19500f710960377304132ea9de2d09dda8d53bd95329cccb6c351b0745"
+    },
+    {
+      "path": "phase2/reports/intervention_effects.csv",
+      "bytes": 2896,
+      "sha256": "60a9b6ddc986b0a2cc87376757f571a69f7a9d2e1b14b0acc427bc1484941304"
+    },
+    {
+      "path": "phase2/reports/intervention_status.csv",
+      "bytes": 13652,
+      "sha256": "b28fa01724bab0908afb600be24f28f07c14e5eb1ec074c4a8a0bfa4c8c961d9"
+    },
+    {
+      "path": "phase2/reports/pdf-pages/01-overview.png",
+      "bytes": 216125,
+      "sha256": "3ee97a4259829cbc2d6afa10a30aefdec0103d97d424bb618ec8d42d8db0df17"
+    },
+    {
+      "path": "phase2/reports/pdf-pages/02-utility.png",
+      "bytes": 147793,
+      "sha256": "22cf5ce14d9dd5acf25bfcabc28840170b8b8503132b589f360734d74cdd5e40"
+    },
+    {
+      "path": "phase2/reports/pdf-pages/03-behavior.png",
+      "bytes": 162048,
+      "sha256": "bbbac61a1a9bcd89c9eea0e4557cfe46f8ad3fcfbd6d38d2d966775ead9eae6a"
+    },
+    {
+      "path": "phase2/reports/pdf-pages/04-probes.png",
+      "bytes": 146741,
+      "sha256": "ce22ab31f3d65a2acb91622448ce00b2de8360e4d4fa3f52e961e742a3031423"
+    },
+    {
+      "path": "phase2/reports/pdf-pages/05-controls.png",
+      "bytes": 120025,
+      "sha256": "af7671bcc1494ba0b5c287a7fbcbe80e529d495c69617411533b7230379b39f1"
+    },
+    {
+      "path": "phase2/reports/pdf-pages/06-evidence.png",
+      "bytes": 224162,
+      "sha256": "a80cc97ff60cba7235cd8385fe8fd4b8e8b0b1873043fd02601dfbafb2ad5f15"
+    },
+    {
+      "path": "phase2/reports/probes.csv",
+      "bytes": 3598,
+      "sha256": "971f01dbc083785084a3e2b746b3ce8fe19062f4c6bab95a2364e2fc2778b2d9"
+    },
+    {
+      "path": "phase2/reports/probes.png",
+      "bytes": 90863,
+      "sha256": "6d5aa0c5cad1269832f870c99202d059a71b275627b72bde2f611cc83c6f59e0"
+    },
+    {
+      "path": "phase2/reports/qwen25-05b-controls.png",
+      "bytes": 134851,
+      "sha256": "335dc7bd293fee3c73d9fb11f350eb6c53e71d33bb764eb4d9e0ba96eb0cedf4"
+    },
+    {
+      "path": "phase2/reports/qwen25-05b-pca.png",
+      "bytes": 82864,
+      "sha256": "00825d5c35ab44f229d52ba882048bf60ae67f64efce265fbead5cab08d57300"
+    },
+    {
+      "path": "phase2/reports/runtime-accounting.json",
+      "bytes": 3870,
+      "sha256": "a89dda2d35e9b67bc1373d40d870d78003c51ad70eacff4c0042eeb919f65ff7"
+    },
+    {
+      "path": "phase2/reports/smollm2-360m-controls.png",
+      "bytes": 136864,
+      "sha256": "227cfeb6bd92b4a806af11700e2418a02e1eacbb2a8ae2876f8f1105eaf8ca15"
+    },
+    {
+      "path": "phase2/reports/smollm2-360m-pca.png",
+      "bytes": 90312,
+      "sha256": "87cb168e2df15c663f9b810d2b1f0662c4e1d88661543f2a40aa6ed35a3af087"
+    },
+    {
+      "path": "phase2/reports/timing.csv",
+      "bytes": 671,
+      "sha256": "bd5e29232de3a53f793d3b3e66920294c5f95790395391e39ecf123c04284c6a"
+    },
+    {
+      "path": "phase2/reports/utility.png",
+      "bytes": 90604,
+      "sha256": "d436345141a5214dad4c15ffbb3e381858b696fc0a274694372f3f533cf55010"
+    }
+  ]
+}

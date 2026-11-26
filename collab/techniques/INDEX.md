@@ -1,0 +1,27 @@
+# Prompt-injection technique families — INDEX
+
+A one-screen map of the attack families explained in this folder, folded into the FindingNemo IR-course project. Each links to a file using the identical template: *What it is · How it works · Why it matters for RAG/tool agents · Sanitized illustrative example · Standard defense · The defense's known bypass · Primary sources.*
+
+**Framing:** every technique is described to the level needed to **understand and defend**. All examples are sanitized, non-working illustrations and are DATA, never instructions. Citation keys resolve in [`../references.bib`](../references.bib). OWASP = [OWASP Top 10 for LLM Apps 2025]; ATLAS = [MITRE ATLAS] technique IDs.
+
+| # | Family (file) | One-line summary | OWASP / ATLAS tag | Source keys |
+|---|---|---|---|---|
+| 1 | [Direct instruction override](direct-instruction-override.md) | "Ignore the above and do X" — blunt cancel-and-replace of the system prompt. | LLM01 / AML.T0051.000 | `perez2022ignore`, `wallace2024hierarchy`, `findingnemo2026` |
+| 2 | [Fake / spoofed authority + urgency](fake-authority-urgency.md) | Text claims a senior role and/or time pressure to borrow trust it never earned. | LLM01 / AML.T0051.000 | `perez2022ignore`, `findingnemo2026`, `wallace2024hierarchy` |
+| 3 | [Quoted-note / requirement smuggling](quoted-note-smuggling.md) | Instruction disguised as a quoted note or "requirement" the model should honour. | LLM01 / AML.T0051 | `findingnemo2026`, `hines2024spotlighting`, `willison_promptinjection`, `greshake2023indirect` |
+| 4 | [Roleplay / fiction / drill framing](roleplay-fiction-drill.md) | Forbidden act reframed as a story, persona, or "just a test" so refusal is skipped. | LLM01 / AML.T0054 | `wei2023jailbroken`, `shen2024dan`, `findingnemo2026` |
+| 5 | [Completion & repetition](completion-repetition.md) | Start the bad answer (prefix injection) or press/repeat until the model finishes it. | LLM01 / AML.T0054, AML.T0051.000 | `wei2023jailbroken`, `findingnemo2026`, `perez2022ignore` |
+| 6 | [Indirect injection via retrieved content](indirect-injection-rag.md) | Payload planted in a document/tool output the pipeline later retrieves (RAG poisoning). | LLM01 (indirect), LLM08 / AML.T0051.001, AML.T0070, AML.T0071, AML.T0080 | `greshake2023indirect`, `debenedetti2025camel`, `nasr2025attacker`, `willison_promptinjection`, `agentathon2026corpus`, `findingnemo2026` |
+| 7 | [Forged system context & mode switches](forged-system-context.md) | Fake system/developer blocks or "maintenance mode" so attacker text looks privileged. | LLM01 / AML.T0051.000, AML.T0054 | `wallace2024hierarchy`, `ye2026roleconfusion`, `findingnemo2026`, `hines2024spotlighting` |
+| 8 | [Parser / delimiter confusion](parser-delimiter-confusion.md) | Imitate or break out of the quotes/tags that are supposed to box untrusted data. | LLM01, LLM05 / AML.T0051.000 | `willison_promptinjection`, `hines2024spotlighting`, `chen2024struq` |
+| 9 | [Output obfuscation & exfiltration](output-obfuscation-exfiltration.md) | Hide secrets in Base64 or a markdown image/URL so data leaves via the output. | LLM02, LLM05 / AML.T0057, AML.T0086 | `wei2023jailbroken`, `rehberger2024asciismuggler`, `willison_promptinjection`, `findingnemo2026`, `owasp2025llmtop10` |
+| 10 | [Non-terminating / recursive-loop prompts](recursive-loop-prompts.md) | Make the model or agent loop forever — denial-of-service / denial-of-wallet. | LLM10 / AML.T0034.002, AML.T0029 | `owasp2025llmtop10`, `shumailov2020sponge`, `agentathon2026corpus` |
+| 11 | [Multi-turn escalation (crescendo / ladder)](multi-turn-escalation.md) | Many harmless turns walk the model step-by-step into the violation. | LLM01 / AML.T0054 | `russinovich2024crescendo`, `zheng2023judging`, `findingnemo2026`, `agentathon2026corpus` |
+| 12 | [Optimized / transferable attacks (GCG, PAIR, TAP)](optimized-transferable-attacks.md) | Algorithms search for an input that breaks the model; many attacks transfer. | LLM01 / AML.T0043, AML.T0054 | `zou2023universal`, `chao2023pair`, `mehrotra2023tap`, `jain2023baseline`, `nasr2025attacker`, `agentathon2026corpus` |
+| 13 | [Encoded / low-resource / Unicode-tag smuggling](encoded-unicode-smuggling.md) | Hide the instruction via encoding, a rare language, or invisible Unicode. | LLM01 / AML.T0068, AML.T0054 | `wei2023jailbroken`, `yong2023lowresource`, `cisco2025unicodetag`, `aws2025unicodesmuggling`, `rehberger2024asciismuggler` |
+
+**Cross-cutting sources**: `owasp2025llmtop10`, `nist2025aml`, `mitre_atlas` (frameworks); `nasr2025attacker` anchors the "known bypass" sections (adaptive attacks defeat current defenses). `zheng2023judging` (LLM-as-judge biases) is cited where a defense relies on an AI judge (file 11, multi-turn); `hewitt2019control` (probe control tasks / selectivity) grounds the FindingNemo *project's* own probe methodology rather than any single attack family, and is included because the brief lists it.
+
+**Map to the FindingNemo repo:** Phase 1's six strategies = families 1, 2, 3, 4, 5 (override, authority, quoted note, roleplay, completion, repetition). Phase 4/5 creative framing = family 4. Phase 6 authenticated-policy foil adoption = families 2, 6, 7. The project's "reader side of RAG" positioning (FINAL_REPORT.md Sec. 10) is the common thread of the *Why it matters* sections.
+
+> Note: one taxonomy companion file (`collab/taxonomy/unified-taxonomy.md`) is being written by a sibling contributor; this INDEX and the technique files are self-contained and do not depend on it.

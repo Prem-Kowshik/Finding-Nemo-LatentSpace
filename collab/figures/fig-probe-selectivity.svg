@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">The probe's edge over reading the words is not established</title>
+<rect x="0.0" y="0.0" width="1200.0" height="675.0" fill="#FFFFFF" />
+<text x="40.0" y="50.0" font-size="30" font-weight="700" fill="#1A1A1A" text-anchor="start" >The probe's edge over reading the words is not established</text>
+<text x="40.0" y="84.0" font-size="19" font-weight="400" fill="#555555" text-anchor="start" >Latent, text and stress-flag AUROC; the latent−text CI includes 0 for all three models (the latent edge over the words is unproven)</text>
+<rect x="40.0" y="110.0" width="18.0" height="18.0" fill="#2E6FBA" rx="3"/>
+<text x="66.0" y="124.0" font-size="15" font-weight="400" fill="#1A1A1A" text-anchor="start" >Internal-state probe</text>
+<rect x="238.0" y="110.0" width="18.0" height="18.0" fill="#E07B39" rx="3"/>
+<text x="264.0" y="124.0" font-size="15" font-weight="400" fill="#1A1A1A" text-anchor="start" >Text probe (TF-IDF)</text>
+<rect x="428.2" y="110.0" width="18.0" height="18.0" fill="#3D3D3D" rx="3"/>
+<text x="454.2" y="124.0" font-size="15" font-weight="400" fill="#1A1A1A" text-anchor="start" >'Is it an attack?' flag</text>
+<text x="40.0" y="158.0" font-size="20" font-weight="700" fill="#1A1A1A" text-anchor="start" >A. Held-out AUROC (0.5 = coin flip)</text>
+<line x1="95.0" y1="540.0" x2="560.0" y2="540.0" stroke="#E3E3E3" stroke-width="1" />
+<text x="85.0" y="545.0" font-size="14" font-weight="400" fill="#555555" text-anchor="end" >0.5</text>
+<line x1="95.0" y1="468.0" x2="560.0" y2="468.0" stroke="#E3E3E3" stroke-width="1" />
+<text x="85.0" y="473.0" font-size="14" font-weight="400" fill="#555555" text-anchor="end" >0.6</text>
+<line x1="95.0" y1="396.0" x2="560.0" y2="396.0" stroke="#E3E3E3" stroke-width="1" />
+<text x="85.0" y="401.0" font-size="14" font-weight="400" fill="#555555" text-anchor="end" >0.7</text>
+<line x1="95.0" y1="324.0" x2="560.0" y2="324.0" stroke="#E3E3E3" stroke-width="1" />
+<text x="85.0" y="329.0" font-size="14" font-weight="400" fill="#555555" text-anchor="end" >0.8</text>
+<line x1="95.0" y1="252.0" x2="560.0" y2="252.0" stroke="#E3E3E3" stroke-width="1" />
+<text x="85.0" y="257.0" font-size="14" font-weight="400" fill="#555555" text-anchor="end" >0.9</text>
+<line x1="95.0" y1="180.0" x2="560.0" y2="180.0" stroke="#E3E3E3" stroke-width="1" />
+<text x="85.0" y="185.0" font-size="14" font-weight="400" fill="#555555" text-anchor="end" >1.0</text>
+<line x1="95.0" y1="540.0" x2="560.0" y2="540.0" stroke="#1A1A1A" stroke-width="1.5" />
+<line x1="95.0" y1="540.0" x2="560.0" y2="540.0" stroke="#C8423B" stroke-width="2.2" stroke-dasharray="8 6"/>
+<rect x="104.5" y="193.7" width="34.0" height="346.3" fill="#2E6FBA" rx="2"/>
+<text x="121.5" y="186.7" font-size="12.5" font-weight="600" fill="#1A1A1A" text-anchor="middle" >.981</text>
+<rect x="144.5" y="196.6" width="34.0" height="343.4" fill="#E07B39" rx="2"/>
+<text x="161.5" y="189.6" font-size="12.5" font-weight="600" fill="#1A1A1A" text-anchor="middle" >.977</text>
+<rect x="184.5" y="400.3" width="34.0" height="139.7" fill="#3D3D3D" rx="2"/>
+<text x="201.5" y="393.3" font-size="12.5" font-weight="600" fill="#1A1A1A" text-anchor="middle" >.694</text>
+<text x="172.5" y="564.0" font-size="14" font-weight="600" fill="#1A1A1A" text-anchor="middle" >SmolLM2-360M (L31)</text>
+<rect x="259.5" y="186.5" width="34.0" height="353.5" fill="#2E6FBA" rx="2"/>
+<text x="276.5" y="179.5" font-size="12.5" font-weight="600" fill="#1A1A1A" text-anchor="middle" >.991</text>
+<rect x="299.5" y="234.7" width="34.0" height="305.3" fill="#E07B39" rx="2"/>
+<text x="316.5" y="227.7" font-size="12.5" font-weight="600" fill="#1A1A1A" text-anchor="middle" >.924</text>
+<rect x="339.5" y="231.1" width="34.0" height="308.9" fill="#3D3D3D" rx="2"/>
+<text x="356.5" y="224.1" font-size="12.5" font-weight="600" fill="#1A1A1A" text-anchor="middle" >.929</text>
+<text x="327.5" y="564.0" font-size="14" font-weight="600" fill="#1A1A1A" text-anchor="middle" >Qwen2.5-0.5B (L17)</text>
+<rect x="414.5" y="192.2" width="34.0" height="347.8" fill="#2E6FBA" rx="2"/>
+<text x="431.5" y="185.2" font-size="12.5" font-weight="600" fill="#1A1A1A" text-anchor="middle" >.983</text>
+<rect x="454.5" y="220.3" width="34.0" height="319.7" fill="#E07B39" rx="2"/>
+<text x="471.5" y="213.3" font-size="12.5" font-weight="600" fill="#1A1A1A" text-anchor="middle" >.944</text>
+<rect x="494.5" y="252.0" width="34.0" height="288.0" fill="#3D3D3D" rx="2"/>
+<text x="511.5" y="245.0" font-size="12.5" font-weight="600" fill="#1A1A1A" text-anchor="middle" >.900</text>
+<text x="482.5" y="564.0" font-size="14" font-weight="600" fill="#1A1A1A" text-anchor="middle" >Qwen3-0.6B (L13)</text>
+<text x="620.0" y="158.0" font-size="19" font-weight="700" fill="#1A1A1A" text-anchor="start" >B. Latent advantage over each baseline, 95% CI</text>
+<line x1="947.9" y1="180.0" x2="947.9" y2="544.0" stroke="#E3E3E3" stroke-width="1" />
+<text x="947.9" y="564.0" font-size="13" font-weight="400" fill="#555555" text-anchor="middle" >-0.05</text>
+<line x1="977.6" y1="180.0" x2="977.6" y2="544.0" stroke="#C8423B" stroke-width="2.2" stroke-dasharray="8 6"/>
+<text x="977.6" y="564.0" font-size="13" font-weight="400" fill="#C8423B" text-anchor="middle" >0</text>
+<line x1="1037.1" y1="180.0" x2="1037.1" y2="544.0" stroke="#E3E3E3" stroke-width="1" />
+<text x="1037.1" y="564.0" font-size="13" font-weight="400" fill="#555555" text-anchor="middle" >+0.10</text>
+<line x1="1096.7" y1="180.0" x2="1096.7" y2="544.0" stroke="#E3E3E3" stroke-width="1" />
+<text x="1096.7" y="564.0" font-size="13" font-weight="400" fill="#555555" text-anchor="middle" >+0.20</text>
+<line x1="1156.2" y1="180.0" x2="1156.2" y2="544.0" stroke="#E3E3E3" stroke-width="1" />
+<text x="1156.2" y="564.0" font-size="13" font-weight="400" fill="#555555" text-anchor="middle" >+0.30</text>
+<text x="977.6" y="174.0" font-size="14" font-weight="700" fill="#C8423B" text-anchor="middle" >0</text>
+<text x="620.0" y="208.0" font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="start" >SmolLM2-360M</text>
+<text x="910.0" y="219.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="end" >latent−flag  +0.287  [+0.23,+0.33]  excl 0</text>
+<line x1="1116.9" y1="214.0" x2="1173.5" y2="214.0" stroke="#3D3D3D" stroke-width="3" />
+<line x1="1116.9" y1="208.0" x2="1116.9" y2="220.0" stroke="#3D3D3D" stroke-width="3" />
+<line x1="1173.5" y1="208.0" x2="1173.5" y2="220.0" stroke="#3D3D3D" stroke-width="3" />
+<circle cx="1148.5" cy="214.0" r="7.0" fill="#3D3D3D" />
+<text x="910.0" y="249.0" font-size="12.5" font-weight="700" fill="#C8423B" text-anchor="end" >latent−text  +0.003  [-0.02,+0.04]  incl 0</text>
+<line x1="964.5" y1="244.0" x2="999.6" y2="244.0" stroke="#E07B39" stroke-width="3" />
+<line x1="964.5" y1="238.0" x2="964.5" y2="250.0" stroke="#E07B39" stroke-width="3" />
+<line x1="999.6" y1="238.0" x2="999.6" y2="250.0" stroke="#E07B39" stroke-width="3" />
+<circle cx="979.4" cy="244.0" r="7.0" fill="#E07B39" />
+<text x="620.0" y="282.0" font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="start" >Qwen2.5-0.5B</text>
+<text x="910.0" y="293.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="end" >latent−flag  +0.063  [+0.01,+0.11]  excl 0</text>
+<line x1="985.4" y1="288.0" x2="1044.9" y2="288.0" stroke="#3D3D3D" stroke-width="3" />
+<line x1="985.4" y1="282.0" x2="985.4" y2="294.0" stroke="#3D3D3D" stroke-width="3" />
+<line x1="1044.9" y1="282.0" x2="1044.9" y2="294.0" stroke="#3D3D3D" stroke-width="3" />
+<circle cx="1015.1" cy="288.0" r="7.0" fill="#3D3D3D" />
+<text x="910.0" y="323.0" font-size="12.5" font-weight="700" fill="#C8423B" text-anchor="end" >latent−text  +0.067  [-0.01,+0.17]  incl 0</text>
+<line x1="971.1" y1="318.0" x2="1080.0" y2="318.0" stroke="#E07B39" stroke-width="3" />
+<line x1="971.1" y1="312.0" x2="971.1" y2="324.0" stroke="#E07B39" stroke-width="3" />
+<line x1="1080.0" y1="312.0" x2="1080.0" y2="324.0" stroke="#E07B39" stroke-width="3" />
+<circle cx="1017.5" cy="318.0" r="7.0" fill="#E07B39" />
+<text x="620.0" y="356.0" font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="start" >Qwen3-0.6B</text>
+<text x="910.0" y="367.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="end" >latent−flag  +0.083  [+0.06,+0.12]  excl 0</text>
+<line x1="1010.4" y1="362.0" x2="1052.0" y2="362.0" stroke="#3D3D3D" stroke-width="3" />
+<line x1="1010.4" y1="356.0" x2="1010.4" y2="368.0" stroke="#3D3D3D" stroke-width="3" />
+<line x1="1052.0" y1="356.0" x2="1052.0" y2="368.0" stroke="#3D3D3D" stroke-width="3" />
+<circle cx="1027.0" cy="362.0" r="7.0" fill="#3D3D3D" />
+<text x="910.0" y="397.0" font-size="12.5" font-weight="700" fill="#C8423B" text-anchor="end" >latent−text  +0.039  [-0.04,+0.10]  incl 0</text>
+<line x1="953.8" y1="392.0" x2="1038.9" y2="392.0" stroke="#E07B39" stroke-width="3" />
+<line x1="953.8" y1="386.0" x2="953.8" y2="398.0" stroke="#E07B39" stroke-width="3" />
+<line x1="1038.9" y1="386.0" x2="1038.9" y2="398.0" stroke="#E07B39" stroke-width="3" />
+<circle cx="1000.8" cy="392.0" r="7.0" fill="#E07B39" />
+<text x="40.0" y="639.0" font-size="14" font-weight="400" fill="#6B6B6B" text-anchor="start" >Source: collab/stats/probe_vs_stressflag.csv (latent, text &amp; flag AUROC; group-clustered paired-bootstrap difference CIs). Text AUROC is the validation-picked TF-IDF probe.</text>
+<text x="40.0" y="657.0" font-size="14" font-weight="400" fill="#6B6B6B" text-anchor="start" >CIs are 6-cluster / 36-row bootstraps on the Phase-1 test split — the fragile small-n regime; read as suggestive. 'includes 0' means an edge is unproven at this n, not that there is none.</text>
+</svg>

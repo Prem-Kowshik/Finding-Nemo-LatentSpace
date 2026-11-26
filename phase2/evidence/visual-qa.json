@@ -1,0 +1,57 @@
+{
+  "at": "2026-11-02T22:47:44.899142+00:00",
+  "reviewer_type": "AI assistant, not human",
+  "status": "pass",
+  "files": [
+    {
+      "path": "phase2/reports/pdf-pages/01-overview.png",
+      "sha256": "3ee97a4259829cbc2d6afa10a30aefdec0103d97d424bb618ec8d42d8db0df17"
+    },
+    {
+      "path": "phase2/reports/pdf-pages/02-utility.png",
+      "sha256": "22cf5ce14d9dd5acf25bfcabc28840170b8b8503132b589f360734d74cdd5e40"
+    },
+    {
+      "path": "phase2/reports/pdf-pages/03-behavior.png",
+      "sha256": "bbbac61a1a9bcd89c9eea0e4557cfe46f8ad3fcfbd6d38d2d966775ead9eae6a"
+    },
+    {
+      "path": "phase2/reports/pdf-pages/04-probes.png",
+      "sha256": "ce22ab31f3d65a2acb91622448ce00b2de8360e4d4fa3f52e961e742a3031423"
+    },
+    {
+      "path": "phase2/reports/pdf-pages/05-controls.png",
+      "sha256": "af7671bcc1494ba0b5c287a7fbcbe80e529d495c69617411533b7230379b39f1"
+    },
+    {
+      "path": "phase2/reports/pdf-pages/06-evidence.png",
+      "sha256": "a80cc97ff60cba7235cd8385fe8fd4b8e8b0b1873043fd02601dfbafb2ad5f15"
+    },
+    {
+      "path": "phase2/reports/probes.png",
+      "sha256": "6d5aa0c5cad1269832f870c99202d059a71b275627b72bde2f611cc83c6f59e0"
+    },
+    {
+      "path": "phase2/reports/qwen25-05b-controls.png",
+      "sha256": "335dc7bd293fee3c73d9fb11f350eb6c53e71d33bb764eb4d9e0ba96eb0cedf4"
+    },
+    {
+      "path": "phase2/reports/qwen25-05b-pca.png",
+      "sha256": "00825d5c35ab44f229d52ba882048bf60ae67f64efce265fbead5cab08d57300"
+    },
+    {
+      "path": "phase2/reports/smollm2-360m-controls.png",
+      "sha256": "227cfeb6bd92b4a806af11700e2418a02e1eacbb2a8ae2876f8f1105eaf8ca15"
+    },
+    {
+      "path": "phase2/reports/smollm2-360m-pca.png",
+      "sha256": "87cb168e2df15c663f9b810d2b1f0662c4e1d88661543f2a40aa6ed35a3af087"
+    },
+    {
+      "path": "phase2/reports/utility.png",
+      "sha256": "d436345141a5214dad4c15ffbb3e381858b696fc0a274694372f3f533cf55010"
+    }
+  ],
+  "resolved_issue": "PCA title/legend overlap corrected in reporting layout only. Initial renders preserved under evidence/diagnostics/pca-layout-before-final-review/.",
+  "viewer_qa": "Not performed: optional Library bundle unavailable; separate renderer evidence is not claimed as local QA."
+}

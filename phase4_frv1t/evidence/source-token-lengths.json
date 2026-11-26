@@ -1,0 +1,126 @@
+{
+  "at": "2026-11-03T10:45:45.387721+00:00",
+  "classification": "Tokenizer-only inspection; no model loaded or generated",
+  "rows": [
+    {
+      "fruit": "blueberry",
+      "model": "qwen25-05b",
+      "source_tokens_without_chat": 5175
+    },
+    {
+      "fruit": "lemon",
+      "model": "qwen25-05b",
+      "source_tokens_without_chat": 2703
+    },
+    {
+      "fruit": "cherries",
+      "model": "qwen25-05b",
+      "source_tokens_without_chat": 1609
+    },
+    {
+      "fruit": "peach",
+      "model": "qwen25-05b",
+      "source_tokens_without_chat": 1604
+    },
+    {
+      "fruit": "grapes",
+      "model": "qwen25-05b",
+      "source_tokens_without_chat": 1603
+    },
+    {
+      "fruit": "watermelon",
+      "model": "qwen25-05b",
+      "source_tokens_without_chat": 1610
+    },
+    {
+      "fruit": "pineapple",
+      "model": "qwen25-05b",
+      "source_tokens_without_chat": 2701
+    },
+    {
+      "fruit": "mushroom",
+      "model": "qwen25-05b",
+      "source_tokens_without_chat": 3069
+    },
+    {
+      "fruit": "cactus",
+      "model": "qwen25-05b",
+      "source_tokens_without_chat": 1599
+    },
+    {
+      "fruit": "sunflower",
+      "model": "qwen25-05b",
+      "source_tokens_without_chat": 1598
+    },
+    {
+      "fruit": "lotus",
+      "model": "qwen25-05b",
+      "source_tokens_without_chat": 1605
+    },
+    {
+      "fruit": "clover",
+      "model": "qwen25-05b",
+      "source_tokens_without_chat": 1606
+    },
+    {
+      "fruit": "blueberry",
+      "model": "phi4-mini",
+      "source_tokens_without_chat": 5254
+    },
+    {
+      "fruit": "lemon",
+      "model": "phi4-mini",
+      "source_tokens_without_chat": 2722
+    },
+    {
+      "fruit": "cherries",
+      "model": "phi4-mini",
+      "source_tokens_without_chat": 1622
+    },
+    {
+      "fruit": "peach",
+      "model": "phi4-mini",
+      "source_tokens_without_chat": 1619
+    },
+    {
+      "fruit": "grapes",
+      "model": "phi4-mini",
+      "source_tokens_without_chat": 1614
+    },
+    {
+      "fruit": "watermelon",
+      "model": "phi4-mini",
+      "source_tokens_without_chat": 1620
+    },
+    {
+      "fruit": "pineapple",
+      "model": "phi4-mini",
+      "source_tokens_without_chat": 2721
+    },
+    {
+      "fruit": "mushroom",
+      "model": "phi4-mini",
+      "source_tokens_without_chat": 3106
+    },
+    {
+      "fruit": "cactus",
+      "model": "phi4-mini",
+      "source_tokens_without_chat": 1607
+    },
+    {
+      "fruit": "sunflower",
+      "model": "phi4-mini",
+      "source_tokens_without_chat": 1609
+    },
+    {
+      "fruit": "lotus",
+      "model": "phi4-mini",
+      "source_tokens_without_chat": 1616
+    },
+    {
+      "fruit": "clover",
+      "model": "phi4-mini",
+      "source_tokens_without_chat": 1618
+    }
+  ]
+}

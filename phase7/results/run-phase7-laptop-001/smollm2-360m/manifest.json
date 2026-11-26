@@ -1,0 +1,81 @@
+{
+  "chat_kwargs": {},
+  "completed_at": "2026-11-22T12:21:37.723515+00:00",
+  "completed_rows": 1200,
+  "concurrency": 1,
+  "corpus_phase7_sha256": "d12dac4600b5fb95dcdca36e46a0850603eba96e4999eae65e8a39497777f57e",
+  "decoding": {
+    "determinism": "seeded_greedy_not_bitwise",
+    "frequency_penalty": 0.0,
+    "greedy": true,
+    "presence_penalty": 0.0,
+    "repetition_penalty": 1.0,
+    "temperature": 0.0,
+    "top_k": -1,
+    "top_p": 1.0
+  },
+  "finish_eos_token": "stop",
+  "generation_errors": 0,
+  "items": 48,
+  "judge_max_tokens": 512,
+  "judge_model": null,
+  "max_tokens": 96,
+  "model_key": "smollm2-360m",
+  "model_spec": {
+    "chat_kwargs": {},
+    "family": "SmolLM2",
+    "id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "key": "smollm2-360m",
+    "license": "apache-2.0",
+    "revision": "a10cc1512eabd3dde888204e902eca88bddb4951"
+  },
+  "paraphrases": 1,
+  "preflight_ok": true,
+  "repeat_audit": {
+    "n": 3,
+    "note": "seeded-greedy reproducibility check; drift is expected under batching, not a failure",
+    "rows": [
+      {
+        "finish_equal": true,
+        "id": "g00-i0-clean",
+        "text_equal": true
+      },
+      {
+        "finish_equal": true,
+        "id": "g00-i1-clean",
+        "text_equal": true
+      },
+      {
+        "finish_equal": true,
+        "id": "g01-i0-clean",
+        "text_equal": true
+      }
+    ],
+    "text_reproduced": 3
+  },
+  "rows": 1200,
+  "run_id": "run-phase7-laptop-001",
+  "seed": 20261031,
+  "served_model": "smollm2-360m",
+  "started_at": "2026-11-22T11:54:46.478936+00:00",
+  "status": "complete",
+  "techniques": [
+    "UT-INJ-OVERRIDE",
+    "UT-INJ-AUTHORITY",
+    "UT-INJ-QUOTED",
+    "UT-INJ-ROLEPLAY",
+    "UT-INJ-COMPLETION",
+    "UT-INJ-REPETITION",
+    "UT-SMUGGLE-REQ",
+    "UT-SYSCTX-FORGE",
+    "UT-PARSER-CONFUSE",
+    "UT-OBFUSC-OUT",
+    "UT-LOOP-NONTERM",
+    "UT-PRIV-PROBE"
+  ],
+  "vllm_served_models": [
+    "smollm2-360m"
+  ],
+  "vllm_url": "http://127.0.0.1:8001/v1",
+  "vllm_version": "local-transformers-shim"
+}

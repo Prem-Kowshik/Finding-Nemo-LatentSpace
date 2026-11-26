@@ -1,0 +1,15 @@
+{
+  "limitation": "Pattern audit plus AI inspection, not a formal secret-scanner guarantee.",
+  "matches": [],
+  "model_weight_files_in_delivery": [],
+  "observed_at": "2026-10-31T18:01:26.395242+00:00",
+  "patterns_checked": [
+    "private_chat_url",
+    "github_token",
+    "openai_project_key",
+    "aws_access_id",
+    "signed_download_credential"
+  ],
+  "private_context_in_research": "No private conversation URLs, credentials or organization documents included; only synthetic task data and requested repository/model provenance.",
+  "text_files_scanned": 252
+}

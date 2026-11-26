@@ -1,0 +1,10 @@
+{
+  "computational_stages_complete": true,
+  "full_study_complete": false,
+  "human_review": {
+    "complete": false,
+    "reason": "human_review.json missing",
+    "status": "unreviewed"
+  },
+  "intervention_status": "skipped"
+}

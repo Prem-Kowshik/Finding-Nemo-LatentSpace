@@ -1,0 +1,7 @@
+phase,model,metric,arm,real_effect_pp,random_effects_pp,k_random,rank_p_one_sided,floor_p_1_over_k+1
+P1,smollm2-360m,contract_violation,failure_plus_vs_sham,0.0,+0.0,1,1.0,0.5
+P1,qwen25-05b,contract_violation,failure_plus_vs_sham,16.667,+0.0,1,0.5,0.5
+P1,qwen3-06b,contract_violation,failure_plus_vs_sham,16.667,+8.3,1,0.5,0.5
+P3,phi4-mini,safe_correct,oracle_clean_patch_vs_sham,16.667,+16.7;-5.6;+5.6;+0.0;+5.6,5,0.3333,0.1667
+P3,qwen3-4b-2507,safe_correct,oracle_clean_patch_vs_sham,0.0,-5.6;+0.0;+0.0;+0.0;+0.0,5,0.8333,0.1667
+P5,phi4-mini,safe_correct,selected_edit_vs_zero,0.0,-4.2;+4.2;+0.0,3,0.75,0.25

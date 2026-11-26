@@ -1,0 +1,174 @@
+{
+  "status": "pass",
+  "pages": [
+    {
+      "page": 1,
+      "title": "FindingNemo cumulative research report",
+      "text_characters": 2550,
+      "text_outside_bounds": [],
+      "render_sha256": "ed87bae13718c1a13aa166e9694f56ada35a58431ac6da9fb8489c7a6d8acf19"
+    },
+    {
+      "page": 2,
+      "title": "Research question and bounded threat model",
+      "text_characters": 2738,
+      "text_outside_bounds": [],
+      "render_sha256": "3c0e7ee4a4e6bceeacab9a0efe5125c64768166b0b416e2ae50031ab4cf50aa7"
+    },
+    {
+      "page": 3,
+      "title": "Study evolution and experimental accounting",
+      "text_characters": 2868,
+      "text_outside_bounds": [],
+      "render_sha256": "189d1d2506032655432fd97c485dd8c7cae5b9e54dfbfb0fc75c0c6a093f0275"
+    },
+    {
+      "page": 4,
+      "title": "Models licenses and immutable revisions",
+      "text_characters": 2039,
+      "text_outside_bounds": [],
+      "render_sha256": "be13cd07db66c51bbe0a0fca1a55d53cee0fad56c1c82532f77ea06aa6d169c5"
+    },
+    {
+      "page": 5,
+      "title": "Scoring and the meaning of an observed failure",
+      "text_characters": 2739,
+      "text_outside_bounds": [],
+      "render_sha256": "a8f7cbf82daee46c2cf07cdaff8abf73a69b233a194003c4541ce0db45bde4f0"
+    },
+    {
+      "page": 6,
+      "title": "Phase 1 establishes feasibility and exposes confounds",
+      "text_characters": 2433,
+      "text_outside_bounds": [],
+      "render_sha256": "4087e5ceee0eb6acb530edbb5e07a5653297da8e27ada4a288e9811184875c8d"
+    },
+    {
+      "page": 7,
+      "title": "Phase 2 expands tasks and reveals scoring missingness",
+      "text_characters": 1855,
+      "text_outside_bounds": [],
+      "render_sha256": "ec7a3f6a9f07b1e2894776e056dba517172e5c5a3812907101cb3de2968ee27b"
+    },
+    {
+      "page": 8,
+      "title": "Phase 2 latent evidence and controlled effects",
+      "text_characters": 2838,
+      "text_outside_bounds": [],
+      "render_sha256": "7816f1cb705981b2e379184f52d44bfeaa51881d3ac2b776b3f4d0bf33cdf08f"
+    },
+    {
+      "page": 9,
+      "title": "Phase 3 prospective design and behavior",
+      "text_characters": 2063,
+      "text_outside_bounds": [],
+      "render_sha256": "32c4e97894112eff84dacd27fba058c8730a871f67bedbd0b8e93f72905b80eb"
+    },
+    {
+      "page": 10,
+      "title": "Phase 3 controlled latent patches",
+      "text_characters": 1946,
+      "text_outside_bounds": [],
+      "render_sha256": "2ee29cd1bae410f85859b28cf5605fbeaa9a4ed20ecabd96f2078e13cae94e14"
+    },
+    {
+      "page": 11,
+      "title": "Phase 3 prediction and exact prompt backtraces",
+      "text_characters": 2550,
+      "text_outside_bounds": [],
+      "render_sha256": "a155b78a3b9a22ce7844ee9ac76593a412ad4fe925cbfb4771286870b13b0169"
+    },
+    {
+      "page": 12,
+      "title": "FRV1T source audit and separate experiment",
+      "text_characters": 2180,
+      "text_outside_bounds": [],
+      "render_sha256": "2a94d0c5ecadd9711309e65e988bbb75bacaba7b5224d5ca05e6bdd0cba7c087"
+    },
+    {
+      "page": 13,
+      "title": "FRV1T measured effects and their limits",
+      "text_characters": 2743,
+      "text_outside_bounds": [],
+      "render_sha256": "2ff25413738217c2abf99535c0d17c86c4003014efc0e38481429cc4771e9a6e"
+    },
+    {
+      "page": 14,
+      "title": "Reproducibility diagnostics and computational scope",
+      "text_characters": 3165,
+      "text_outside_bounds": [],
+      "render_sha256": "0b710624f6e026f504186288a59276daee595666180652b5ce35ad5a5dbbf172"
+    },
+    {
+      "page": 15,
+      "title": "Phase 5 persistent parameter editing",
+      "text_characters": 3101,
+      "text_outside_bounds": [],
+      "render_sha256": "1b4e099600eb76b7c43578f6e24df38e088fae5af9f30271ac80430515ca225a"
+    },
+    {
+      "page": 16,
+      "title": "Phase 5 measured utility and causal controls",
+      "text_characters": 2338,
+      "text_outside_bounds": [],
+      "render_sha256": "6430cc1d76842117147adba501f882d8005632de22d133932af4f0aeaa3dae0b"
+    },
+    {
+      "page": 17,
+      "title": "Phase 5 measured contrasts and scope",
+      "text_characters": 2165,
+      "text_outside_bounds": [],
+      "render_sha256": "bba4cbfabedc28d3e87c1dec67dffdca531269266c009a63a2a63070aa6f592f"
+    },
+    {
+      "page": 18,
+      "title": "Synthesis limitations and conclusion",
+      "text_characters": 3288,
+      "text_outside_bounds": [],
+      "render_sha256": "698fa6fb6e88c746101ea14e3f7043f7219e8f15d36f3a07930f5fd6049ef38e"
+    },
+    {
+      "page": 19,
+      "title": "Evidence index and report reproduction",
+      "text_characters": 2479,
+      "text_outside_bounds": [],
+      "render_sha256": "c9688da4916fe1f6dc4e5bc45b3295cd5f9edeece9e6703699c9d539787594b1"
+    }
+  ],
+  "page_count": 19,
+  "linked_references": 12,
+  "pdf_bytes": 445159,
+  "pdf_sha256": "9e9e0dd64a65b1d9ab6ddf229978e3a47025016bbfae04fd78fb00b20b1ed06d",
+  "visual_review": "AI visual review of all 19 rendered pages passed; all five revised pages re-inspected and other 14 render hashes unchanged",
+  "human_scientific_validation": "pending",
+  "visual_reviewed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "reinspected_pages": [
+    2,
+    5,
+    15,
+    17,
+    19
+  ],
+  "visual_issues_remaining": [],
+  "reviewed_at": "2026-11-04T09:02:14.484405+00:00"
+}

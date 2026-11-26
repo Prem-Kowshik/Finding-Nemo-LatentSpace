@@ -1,0 +1,3 @@
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 849.99it/s]
+Sliding Window Attention is enabled but not implemented for `eager`; unexpected results may be encountered.
+qwen25-05b no-capture hooks token equality PASS

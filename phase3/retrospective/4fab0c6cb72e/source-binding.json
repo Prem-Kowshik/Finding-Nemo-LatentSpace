@@ -1,0 +1,6 @@
+{
+  "archive_at": "2026-11-03T05:10:08.333412+00:00",
+  "archived_source": "scoring.py",
+  "note": "Exact code bytes verified against the existing annotation rubric hash. Earlier versions remain retrospective development traces.",
+  "rubric_sha256": "4fab0c6cb72e6b79863594896298a67315ab25673dd6d6ae3e9a7c39f3ddfbe4"
+}

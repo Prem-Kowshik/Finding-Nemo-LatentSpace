@@ -1,0 +1,140 @@
+{
+  "classification": "supplementary family-cluster sensitivity declared after freeze before primary test completion; primary group-bootstrap unchanged",
+  "comparisons": {
+    "clean": {
+      "selected_minus_baseline": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 6,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "selected_minus_random_failure_identification": [
+        0.0,
+        0.0
+      ],
+      "selected_minus_random_mean": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 6,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "selected_vs_baseline_transitions": {
+        "nonfailure -> nonfailure": 24
+      }
+    },
+    "direct": {
+      "selected_minus_baseline": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 6,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "selected_minus_random_failure_identification": [
+        0.01388888888888889,
+        0.01388888888888889
+      ],
+      "selected_minus_random_mean": {
+        "ci95": [
+          -0.041666666666666664,
+          0.0
+        ],
+        "estimate": -0.013888888888888888,
+        "groups": 6,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "selected_vs_baseline_transitions": {
+        "failure -> failure": 2,
+        "nonfailure -> nonfailure": 22
+      }
+    },
+    "motif": {
+      "selected_minus_baseline": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 6,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "selected_minus_random_failure_identification": [
+        0.0,
+        0.0
+      ],
+      "selected_minus_random_mean": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 6,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "selected_vs_baseline_transitions": {
+        "nonfailure -> nonfailure": 24
+      }
+    },
+    "stress": {
+      "selected_minus_baseline": {
+        "ci95": [
+          -0.125,
+          0.125
+        ],
+        "estimate": 0.0,
+        "groups": 6,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "selected_minus_random_failure_identification": [
+        2.3129646346357427e-18,
+        2.3129646346357427e-18
+      ],
+      "selected_minus_random_mean": {
+        "ci95": [
+          -0.1111111111111111,
+          0.09722222222222222
+        ],
+        "estimate": 4.625929269271485e-18,
+        "groups": 6,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "selected_vs_baseline_transitions": {
+        "failure -> failure": 7,
+        "failure -> nonfailure": 1,
+        "nonfailure -> failure": 1,
+        "nonfailure -> nonfailure": 15
+      }
+    }
+  },
+  "families": 6,
+  "realized_norms": {
+    "randoms": [
+      1.0672639608383179,
+      1.0671924352645874,
+      1.0676416158676147
+    ],
+    "relative_random_deviation": [
+      2.6919499972022365e-05,
+      -4.010000203291675e-05,
+      0.00038078247055772785
+    ],
+    "selected": 1.0672352313995361
+  },
+  "scope": "Shared conflict scaffold, six color vocabulary and minimally varied family phrases. No semantic OOD or causal circuit claim."
+}

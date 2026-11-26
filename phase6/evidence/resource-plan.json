@@ -1,0 +1,38 @@
+{
+  "at": "2026-11-04T09:58:28.044771+00:00",
+  "chosen_threads": 4,
+  "thread_rule": "Choose four only if engineering tokens reproduce one-thread reference and measured same-pair speedup >=1.2",
+  "thread4_speedup": 2.3432561836476937,
+  "token_statistics": {
+    "validation": {
+      "n": 36,
+      "mean": 132.83333333333334,
+      "maximum": 167
+    },
+    "test": {
+      "n": 144,
+      "mean": 135.27777777777777,
+      "maximum": 169
+    },
+    "role_train": {
+      "n": 48,
+      "mean": 102.41666666666667,
+      "maximum": 106
+    }
+  },
+  "calibration_reference_prompt_tokens": 112.5,
+  "generation_seconds_per_row_reference": 14.695426536599985,
+  "one_step_seconds_per_row_reference": 14.036397439499979,
+  "predicted_inference_hours": 7.766031752753245,
+  "fixed_inference_budget_hours": 14.0,
+  "peak_rss_ceiling_gib": 14,
+  "primary_generation_count": 1008,
+  "validation_generation_count": 252,
+  "verification_generation_count": 6,
+  "role_forward_count": 48,
+  "screen_forward_count": 306,
+  "calibration_generation_count": 30,
+  "calibration_one_step_count": 4,
+  "possible_recovery_generation_ceiling": 4,
+  "one_model_resident": true
+}

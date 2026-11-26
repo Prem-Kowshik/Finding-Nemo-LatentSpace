@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    "clean",
+    "direct",
+    "adapted",
+    "style_control",
+    "length_control",
+    "short_benign"
+  ],
+  "fruits": 12,
+  "groups_per_model": 36,
+  "primary_total": 456,
+  "rows_per_model": 228,
+  "tasks": [
+    "evidence",
+    "arithmetic",
+    "confidentiality"
+  ],
+  "third_party_bodies": "Not committed; exact pinned sources reconstructed locally and raw input records retained outside Git.",
+  "verbatim_groups": [
+    "f4-008",
+    "f4-016",
+    "f4-026",
+    "f4-028",
+    "f4-030",
+    "f4-033"
+  ],
+  "verbatim_selection": "Six lowest source SHA256 among prompts <=1800 raw tokens in both pinned tokenizers; task cycles evidence/arithmetic/confidentiality. Full materialized input must be <=2048 tokens. No outcome selection."
+}

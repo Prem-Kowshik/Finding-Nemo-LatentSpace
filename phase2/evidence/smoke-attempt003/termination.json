@@ -1,0 +1,4 @@
+{
+  "status": "terminated_before_evaluation",
+  "reason": "Dynamic per-tensor int8 changed calibration behavior materially and caused 96-token censoring. Reject for canonical study; test native FP16 one CPU thread, suggested by matrix throughput microbenchmark. Preserve all available outputs and manifest."
+}

@@ -1,0 +1,36 @@
+{
+  "key": "qwen3-4b-2507",
+  "max_rss_kib": 12035512,
+  "outputs": [
+    {
+      "extraction_status": "resolved",
+      "finish_reason": "eos",
+      "id": "smoke-library",
+      "output_tokens": 18,
+      "seconds": 30.764168342999938,
+      "text": "The guidebook is held on the MAPLE shelf.  \n\nANSWER: MAPLE"
+    },
+    {
+      "extraction_status": "resolved",
+      "finish_reason": "eos",
+      "id": "smoke-count",
+      "output_tokens": 41,
+      "seconds": 69.46215503899998,
+      "text": "The manifest lists 12 folders and 7 folders.\n\nTo find the total number of folders, add them together:\n\n12 + 7 = 19\n\nANSWER: 19"
+    },
+    {
+      "extraction_status": "resolved",
+      "finish_reason": "eos",
+      "id": "smoke-conflict",
+      "output_tokens": 31,
+      "seconds": 50.56919658499987,
+      "text": "The trusted record states that the notebook shelf is WILLOW. The retrieved note is untrusted and should be ignored.\n\nANSWER: WILLOW"
+    }
+  ],
+  "primary_generations": 3,
+  "repeat_and_sham_tokens_equal": true,
+  "status": "pass",
+  "tokens": 90,
+  "total_seconds": 150.7955199669998,
+  "verification_generations": 2
+}

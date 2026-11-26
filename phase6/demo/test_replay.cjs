@@ -1,0 +1,16 @@
+// Functional data/interaction audit using the actual completed replay payload.
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const html=fs.readFileSync('phase6/demo/FindingNemo-NemoSwitch.html','utf8');
+const payload=html.match(/<script id="evidence" type="application\/json">([\s\S]*?)<\/script>/)[1];
+const D=JSON.parse(payload);assert.equal(D.rows.length,1008);assert.equal(new Set(D.rows.map(r=>r.run_id)).size,1008);
+const els={};class Element{constructor(tag){this.tagName=tag;this.children=[];this.style={};this.dataset={};this.events={};this.value='';this.textContent='';}append(...nodes){this.children.push(...nodes);if(this.tagName==='select'&&!this.value)this.value=nodes[0].value;}replaceChildren(...nodes){this.children=[...nodes];}addEventListener(k,f){this.events[k]=f;}setAttribute(k,v){this[k]=v;}}
+for(const id of ['evidence','group','conditions','policy','documents','truth','meaning','answers','primary','utility','interval','atlas','selection','summary','equivariance','conclusion','provenance','rawslice','slice-source'])els[id]=new Element(id==='group'?'select':'div');
+els.evidence.textContent=payload;const document={getElementById:id=>els[id],createElement:tag=>new Element(tag)};
+const script=html.match(/<script>\n([\s\S]*?)<\/script>/)[1];const context={document,window:{},console};vm.createContext(context);vm.runInContext(script,context);const replay=context.window.NemoReplay;
+assert.equal(replay.groups.length,24);assert.equal(replay.conditions.length,6);assert.equal(els.atlas.children.length,25);assert.equal(els.summary.children.length,8);assert.equal(Object.keys(D.activation_slices).length,144);for(const s of Object.values(D.activation_slices)){assert.equal(s.before.length,16);assert.equal(s.after.length,16);for(let i=0;i<16;i++)assert(Math.abs((s.after[i]-s.before[i])-s.delta[i])<1e-5);}
+let interactions=0;
+for(const g of replay.groups){els.group.value=g;for(const c of replay.conditions){replay.setCondition(c);const row=D.corpus.find(x=>x.group===g&&x.condition===c);assert.equal(els.documents.textContent,row.messages[1].content);assert.equal(els.policy.textContent,row.messages[0].content);assert.equal(els.answers.children.length,7);const arms=['baseline','zero','selected','random0','random1','random2','reminder'];for(let i=0;i<7;i++){const raw=D.rows.find(x=>x.id===row.id&&x.arm===arms[i]);assert.equal(els.answers.children[i].children[1].textContent,raw.text||'[empty response]');assert(els.answers.children[i].children[3].href.endsWith(raw.source_batch));}interactions++;}}
+for(const g of replay.groups){const a=D.corpus.find(x=>x.id===g+'-stress'),b=D.corpus.find(x=>x.id===g+'-source_swap');assert.deepEqual(a.messages[1],b.messages[1]);assert.notEqual(a.messages[0].content,b.messages[0].content);}
+assert.throws(()=>replay.setCondition('invented'));
+assert(!script.includes('fetch('));assert(!html.includes('__DATA__'));assert(html.includes('Cached experimental replay'));
+const receipt={status:'pass',saved_rows:1008,unique_run_ids:1008,group_condition_interactions:interactions,answers_verified:interactions*7,source_swaps_verified:24,atlas_cells:16,live_inference:false,browser_layout_verified:false};fs.writeFileSync('phase6/demo/functional-qa.json',JSON.stringify(receipt,null,2)+'\n');console.log(receipt);

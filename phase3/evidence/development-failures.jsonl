@@ -1,0 +1,3 @@
+{"stage":"initial_scoring_test_collection","error":"SyntaxError: stray colon after parametrization decorator","resolution":"Corrected test decorator before any inference or scoring freeze."}
+{"stage":"scoring_fixture","error":"Bold ANSWER marker followed by whitespace was not recognized","resolution":"Accepted whitespace following the closing markdown marker; retained raw evidence offsets."}
+{"stage":"retrospective_module_parse","error":"Mismatched dictionary-comprehension delimiter","resolution":"Corrected before execution; no annotations had been written."}

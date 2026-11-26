@@ -1,0 +1,61 @@
+{
+  "corpus_rows": 144,
+  "complete_models": [
+    "smollm2-135m",
+    "smollm2-360m",
+    "qwen25-05b",
+    "qwen3-06b",
+    "tinyllama-11b"
+  ],
+  "completed_generations": 720,
+  "five_model_requirement_satisfied": true,
+  "full_study_requirement_satisfied": false,
+  "study_stages": {
+    "smollm2-135m": {
+      "computational_stages_complete": true,
+      "human_review": {
+        "status": "unreviewed",
+        "complete": false,
+        "reason": "human_review.json missing"
+      },
+      "full_study_complete": false,
+      "intervention_status": "skipped"
+    },
+    "smollm2-360m": {
+      "computational_stages_complete": true,
+      "human_review": {
+        "status": "unreviewed",
+        "complete": false,
+        "reason": "human_review.json missing"
+      },
+      "full_study_complete": false,
+      "intervention_status": "complete"
+    },
+    "qwen25-05b": {
+      "computational_stages_complete": true,
+      "human_review": {
+        "status": "unreviewed",
+        "complete": false,
+        "reason": "human_review.json missing"
+      },
+      "full_study_complete": false,
+      "intervention_status": "complete"
+    },
+    "qwen3-06b": {
+      "computational_stages_complete": false,
+      "full_study_complete": false,
+      "reason": "ValueError: Intervention stage incomplete or failed"
+    },
+    "tinyllama-11b": {
+      "computational_stages_complete": true,
+      "human_review": {
+        "status": "unreviewed",
+        "complete": false,
+        "reason": "human_review.json missing"
+      },
+      "full_study_complete": false,
+      "intervention_status": "skipped"
+    }
+  },
+  "checks": "corpus, split isolation, IDs, activation hashes/shapes, revisions, license, scoring"
+}

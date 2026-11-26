@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "at": "2026-11-04T09:05:28.088074+00:00",
+  "pdf_name": "FindingNemo-Cumulative-Weight-Edit-Report.pdf",
+  "original_pdf_bytes": 445159,
+  "original_pdf_sha256": "9e9e0dd64a65b1d9ab6ddf229978e3a47025016bbfae04fd78fb00b20b1ed06d",
+  "library_reported_bytes": 470126,
+  "library_saved_new_copy": true,
+  "library_all_19_pages_read_back": true,
+  "normalized_spatial_text_equal_on_all_pages": true,
+  "stored_byte_identity_claimed": false,
+  "stored_checksum": "not provided by Library",
+  "local_metadata_persisted": true,
+  "prior_cumulative_version_preserved": true,
+  "human_validation": "pending"
+}

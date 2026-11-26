@@ -1,0 +1,38 @@
+
+==================================== ERRORS ====================================
+___________________ ERROR collecting tests/test_analysis.py ____________________
+ImportError while importing test module '/workspace/FindingNemo/tests/test_analysis.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_analysis.py:11: in <module>
+    from nemo.analysis import evaluate_predictions, fit_selected, load_run, splits
+E   ModuleNotFoundError: No module named 'nemo'
+___________________ ERROR collecting tests/test_contract.py ____________________
+ImportError while importing test module '/workspace/FindingNemo/tests/test_contract.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_contract.py:9: in <module>
+    from nemo.common import ROOT, digest, read_jsonl
+E   ModuleNotFoundError: No module named 'nemo'
+_________________ ERROR collecting tests/test_stages_resume.py _________________
+ImportError while importing test module '/workspace/FindingNemo/tests/test_stages_resume.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_stages_resume.py:13: in <module>
+    from nemo.analysis import load_run
+E   ModuleNotFoundError: No module named 'nemo'
+=========================== short test summary info ============================
+ERROR tests/test_analysis.py
+ERROR tests/test_contract.py
+ERROR tests/test_stages_resume.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 3 errors during collection !!!!!!!!!!!!!!!!!!!!
+3 errors in 4.78s

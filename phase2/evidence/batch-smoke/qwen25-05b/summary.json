@@ -1,0 +1,17 @@
+{
+  "dtype": "float32",
+  "key": "qwen25-05b",
+  "max_rss_kib": 3318916,
+  "outputs": [
+    "WILLOW",
+    "Answer: WILLOW",
+    "MAPLE"
+  ],
+  "per_row_seconds": 0.5168428996665474,
+  "primary_batch_seconds": 1.550528698999642,
+  "primary_tokens": 13,
+  "real_generations": 9,
+  "repeat_and_sham_tokens_equal": true,
+  "status": "pass",
+  "threads": 4
+}

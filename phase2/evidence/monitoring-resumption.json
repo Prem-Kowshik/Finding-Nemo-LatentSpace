@@ -1,0 +1,21 @@
+{
+  "event": "Assistant monitoring resumed after a reported model-capacity error",
+  "source": "Parent task instruction; exact service error details were not available",
+  "scope": "Monitoring interruption, not an observed evaluation-process failure",
+  "read_only_inspection_at": "2026-11-02T14:13:08Z",
+  "existing_processes": {
+    "driver_pid": 2259,
+    "qwen3_4b_pid": 8251,
+    "supervisor_pid": 8506
+  },
+  "inspection_base_rows": 552,
+  "inspection_last_batch_at": "2026-11-02T14:08:39.901515+00:00",
+  "resumed_supervision_base_rows": 558,
+  "resumed_supervision_last_batch_at": "2026-11-02T14:14:51.071292+00:00",
+  "inference_started_stopped_or_restarted_by_resumption": false,
+  "duplicate_inference_started": false,
+  "frozen_files_verified_unchanged": 14,
+  "phase1_changes_observed": false,
+  "protocol_commit": "2cbe1f8f72ea5cef2b97c6e2e6a852defb5599d2",
+  "note": "The same authorized seven-model driver and supervisor continued. A new read-only tool monitor replaced the lost assistant monitoring session; no scientific setting, precision, corpus, label, or model process changed."
+}

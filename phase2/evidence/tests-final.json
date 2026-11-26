@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-02T04:42:02.296784+00:00",
+  "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 /workspace/nemo-venv/bin/python -m pytest -q tests phase2/tests.py",
+  "failed": 0,
+  "passed": 81,
+  "phase1_tests": 56,
+  "phase2_tests": 25,
+  "phase2_tests_sha256": "d52cd82c185c323d6e326ffdfde1d1600c70a00dfb64374100285db5298a9538",
+  "seconds": 61.01
+}

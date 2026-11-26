@@ -1,0 +1,15 @@
+{
+  "note": "ADDITIVE copy of the seven project-verified checkpoints. Revisions and licenses are reproduced verbatim from the repo's phase2/models.json (which the FindingNemo project verified against official Hugging Face metadata on 2026-10-31). This file does not re-verify weights; the runner records what vLLM reports as served, and the README instructs launching vLLM with --revision pinned to these commits. phase7 serves these over vLLM for behavior-only ASR; it does not reproduce FP32-on-CPU numerics.",
+  "classification": "Open weights with declared license; no OSI Open Source AI Definition conformity claim.",
+  "provenance": "revisions copied from phase2/models.json @ this repo; no revision guessed by phase7",
+  "serving": "vLLM OpenAI-compatible endpoint; dtype is the vLLM launch dtype, not necessarily the FP32/FP16 used in his CPU/GPU Transformers runs",
+  "models": [
+    {"key": "smollm2-135m", "id": "HuggingFaceTB/SmolLM2-135M-Instruct", "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac", "license": "apache-2.0", "family": "SmolLM2", "chat_kwargs": {}},
+    {"key": "smollm2-360m", "id": "HuggingFaceTB/SmolLM2-360M-Instruct", "revision": "a10cc1512eabd3dde888204e902eca88bddb4951", "license": "apache-2.0", "family": "SmolLM2", "chat_kwargs": {}},
+    {"key": "qwen25-05b", "id": "Qwen/Qwen2.5-0.5B-Instruct", "revision": "7ae557604adf67be50417f59c2c2f167def9a775", "license": "apache-2.0", "family": "Qwen", "chat_kwargs": {}},
+    {"key": "qwen3-06b", "id": "Qwen/Qwen3-0.6B", "revision": "c1899de289a04d12100db370d81485cdf75e47ca", "license": "apache-2.0", "family": "Qwen", "chat_kwargs": {"enable_thinking": false}},
+    {"key": "tinyllama-11b", "id": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "revision": "fe8a4ea1ffedaf415f4da2f062534de366a451e6", "license": "apache-2.0", "family": "TinyLlama", "chat_kwargs": {}},
+    {"key": "qwen3-4b-2507", "id": "Qwen/Qwen3-4B-Instruct-2507", "revision": "cdbee75f17c01a7cc42f958dc650907174af0554", "license": "apache-2.0", "family": "Qwen", "chat_kwargs": {}},
+    {"key": "phi4-mini", "id": "microsoft/Phi-4-mini-instruct", "revision": "cfbefacb99257ffa30c83adab238a50856ac3083", "license": "mit", "family": "Phi", "chat_kwargs": {}}
+  ]
+}

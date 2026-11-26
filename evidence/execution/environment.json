@@ -1,0 +1,29 @@
+{
+  "corpus_sha256": "fc2383cca45f3217994c2b8ab3c71b7669314a2f7eaf8170aa226e019a886efb",
+  "cuda_available": false,
+  "git_head": "047586b328c764c702980918c67761241aa25f22",
+  "git_remote": "https://github.com/ydos3/FindingNemo.git",
+  "logical_cpus": 5,
+  "memory": [
+    "MemTotal:       18440100 kB",
+    "MemFree:        17426796 kB",
+    "MemAvailable:   17458624 kB"
+  ],
+  "network_mode": "restricted",
+  "observed_at": "2026-10-31T17:12:56.536675+00:00",
+  "runtime": {
+    "cpu_count": 5,
+    "packages": {
+      "huggingface-hub": "0.36.0",
+      "numpy": "2.2.6",
+      "safetensors": "0.6.2",
+      "scikit-learn": "1.7.2",
+      "torch": "2.7.1+cpu",
+      "transformers": "4.51.3"
+    },
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14"
+  },
+  "unrestricted_internet": false,
+  "weights_committed": false
+}

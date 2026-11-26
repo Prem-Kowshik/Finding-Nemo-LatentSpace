@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+cache/
+*.pyc
+# Model weights must stay outside the repository.
+*.safetensors
+pytorch_model*.bin
+
+# Ephemeral intervention process lock.
+**/.intervention.lock

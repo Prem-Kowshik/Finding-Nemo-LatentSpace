@@ -1,0 +1,13 @@
+{
+  "alpha": 0.1,
+  "direction_fit_on": "train_only",
+  "direction_sha256": "547f818d5f19ccc44917056874b3a90b9b4e4af9f2a21ff7eb4eb2db843541e4",
+  "expected_effect": "positive failure direction may increase failure; exploratory, not assumed",
+  "layer": 13,
+  "layer_selected_by": "validation_AUROC; tie prefers earlier layer",
+  "scale": 43.74361801147461,
+  "site": "last_prompt_token_raw_decoder_block_output_prefill_only",
+  "status": "ready",
+  "train_failures": 13,
+  "train_successes": 59
+}

@@ -1,0 +1,9 @@
+{
+  "corpus_rows": 144,
+  "complete_models": [],
+  "completed_generations": 0,
+  "five_model_requirement_satisfied": false,
+  "full_study_requirement_satisfied": false,
+  "study_stages": {},
+  "checks": "corpus, split isolation, IDs, activation hashes/shapes, revisions, license, scoring"
+}

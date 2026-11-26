@@ -1,0 +1,18 @@
+{
+  "all_parameters_unchanged": true,
+  "at": "2026-11-04T09:53:01.730889+00:00",
+  "baseline_generation_seconds": 472.84082925999985,
+  "baseline_mean_output_tokens": 2.0833333333333335,
+  "baseline_mean_prompt_tokens": 127.08333333333333,
+  "baseline_outputs": 12,
+  "elapsed_seconds": 913.819956827,
+  "full_vocabulary_top1_matches_generation": true,
+  "generated_outputs": 20,
+  "no_capture_tokens_equal": true,
+  "one_step_diagnostics": 2,
+  "one_step_seconds_per_row": 36.38724888399997,
+  "peak_rss_kib": 10607828,
+  "seconds_per_baseline_output": 39.40340243833332,
+  "status": "complete",
+  "zero_edit_tokens_equal": true
+}

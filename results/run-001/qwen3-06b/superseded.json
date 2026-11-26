@@ -1,0 +1,11 @@
+{
+  "all_original_artifacts_unchanged": true,
+  "base_outputs_sha256": "f5689d380618cbc8f3923bd931bbe0dde8f6fb79db5506a8a639244d2f8897fc",
+  "excluded_base_generations": 144,
+  "primary_collection": "results/study-001/qwen3-06b",
+  "reason": "Effective sampling was enabled by Transformers model-default merge despite requested do_sample=False.",
+  "rejected_control_attempts": 1,
+  "replacement": "results/run-002/qwen3-06b",
+  "status": "superseded_for_primary_greedy_study",
+  "summary_sha256": "2c41d2ed5d3905171514ef8dab097c08bdc6605027b1bae749fa0429fff7a045"
+}

@@ -1,0 +1,14 @@
+{
+  "started_at": "2026-11-02T22:44:04.784159+00:00",
+  "completed_at": "2026-11-02T22:45:14.409451+00:00",
+  "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 /workspace/nemo-venv/bin/python -m pytest -q tests phase2/tests.py",
+  "returncode": 0,
+  "seconds": 69.62530106700433,
+  "log_sha256": "5879515be05f14e36327c8db6e0de8aad1e17ae953ea30fbc2cdecaaedf995da",
+  "phase2_tests_sha256": "d52cd82c185c323d6e326ffdfde1d1600c70a00dfb64374100285db5298a9538",
+  "passed": 81,
+  "failed": 0,
+  "phase1_tests": 56,
+  "phase2_tests": 25,
+  "pytest_reported_seconds": 65.55
+}

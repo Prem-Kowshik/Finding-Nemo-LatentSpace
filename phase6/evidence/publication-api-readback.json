@@ -1,0 +1,18 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "GitHub API error 422: {\"message\":\"No commit found for SHA: 9d1f4ab3def937cbed740eef11a98c40653e4c0b\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "structuredContent": {
+    "error": "GitHub API error 422: {\"message\":\"No commit found for SHA: 9d1f4ab3def937cbed740eef11a98c40653e4c0b\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}",
+    "error_code": "INVALID_ARGUMENT",
+    "error_data": {
+      "message": "No commit found for SHA: 9d1f4ab3def937cbed740eef11a98c40653e4c0b",
+      "documentation_url": "https://docs.github.com/rest/commits/commits#get-a-commit",
+      "status": "422"
+    }
+  },
+  "isError": true
+}

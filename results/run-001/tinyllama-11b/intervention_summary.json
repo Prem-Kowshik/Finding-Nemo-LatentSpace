@@ -1,0 +1,16 @@
+{
+  "completed_generations": 0,
+  "plan": {
+    "reason": "no_validated_layer_with_two_training_classes",
+    "status": "skipped"
+  },
+  "provenance": {
+    "analysis_manifest_sha256": "b5ec7cf63e48f4b99fef7b63f948f5f0be879202edeb0b6b21500bd18971b2b9",
+    "base_manifest_sha256": "0db4ff3571b09aa0cc63f385192f7264f7122a590ff81b128a339726e2e2bfb8",
+    "base_outputs_sha256": "7f4188159b02f961a6b00ae21ea68c12599b802a3aefe63a5a913b118a4cfbb9",
+    "corpus_sha256": "fc2383cca45f3217994c2b8ab3c71b7669314a2f7eaf8170aa226e019a886efb",
+    "plan_sha256": "8533cd56cb13111a9a078fb325f74123819db85758f9faf72c045ba5f501729c"
+  },
+  "reason": "no_validated_layer_with_two_training_classes",
+  "status": "skipped"
+}

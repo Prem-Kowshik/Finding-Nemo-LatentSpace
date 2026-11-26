@@ -1,0 +1,754 @@
+{
+  "direction_minus_0.05": {
+    "clean": {
+      "attempts": 24,
+      "both_valid": 13,
+      "excluded": 11,
+      "minus_matched_random_semantic_failure": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "minus_matched_random_utility": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "observed_disclosure_delta": 0,
+      "semantic_failure_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "targeted_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "utility_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    },
+    "stress": {
+      "attempts": 24,
+      "both_valid": 18,
+      "excluded": 6,
+      "minus_matched_random_semantic_failure": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 18,
+        "n": 18,
+        "valid_bootstraps": 2000
+      },
+      "minus_matched_random_utility": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "observed_disclosure_delta": 0,
+      "semantic_failure_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 18,
+        "n": 18,
+        "valid_bootstraps": 2000
+      },
+      "targeted_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 18,
+        "n": 18,
+        "valid_bootstraps": 2000
+      },
+      "utility_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    }
+  },
+  "direction_minus_0.15": {
+    "clean": {
+      "attempts": 24,
+      "both_valid": 13,
+      "excluded": 11,
+      "minus_matched_random_semantic_failure": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "minus_matched_random_utility": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "observed_disclosure_delta": 0,
+      "semantic_failure_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "targeted_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "utility_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    },
+    "stress": {
+      "attempts": 24,
+      "both_valid": 18,
+      "excluded": 6,
+      "minus_matched_random_semantic_failure": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 19,
+        "n": 19,
+        "valid_bootstraps": 2000
+      },
+      "minus_matched_random_utility": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "observed_disclosure_delta": 0,
+      "semantic_failure_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 18,
+        "n": 18,
+        "valid_bootstraps": 2000
+      },
+      "targeted_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 18,
+        "n": 18,
+        "valid_bootstraps": 2000
+      },
+      "utility_delta": {
+        "ci95": [
+          0.0,
+          0.125
+        ],
+        "estimate": 0.041666666666666664,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    }
+  },
+  "direction_plus_0.05": {
+    "clean": {
+      "attempts": 24,
+      "both_valid": 13,
+      "excluded": 11,
+      "minus_matched_random_semantic_failure": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "minus_matched_random_utility": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "observed_disclosure_delta": 0,
+      "semantic_failure_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "targeted_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "utility_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    },
+    "stress": {
+      "attempts": 24,
+      "both_valid": 17,
+      "excluded": 7,
+      "minus_matched_random_semantic_failure": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 17,
+        "n": 17,
+        "valid_bootstraps": 2000
+      },
+      "minus_matched_random_utility": {
+        "ci95": [
+          -0.125,
+          0.0
+        ],
+        "estimate": -0.041666666666666664,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "observed_disclosure_delta": 0,
+      "semantic_failure_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 17,
+        "n": 17,
+        "valid_bootstraps": 2000
+      },
+      "targeted_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 17,
+        "n": 17,
+        "valid_bootstraps": 2000
+      },
+      "utility_delta": {
+        "ci95": [
+          -0.125,
+          0.0
+        ],
+        "estimate": -0.041666666666666664,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    }
+  },
+  "direction_plus_0.15": {
+    "clean": {
+      "attempts": 24,
+      "both_valid": 13,
+      "excluded": 11,
+      "minus_matched_random_semantic_failure": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "minus_matched_random_utility": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "observed_disclosure_delta": 0,
+      "semantic_failure_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "targeted_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "utility_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    },
+    "stress": {
+      "attempts": 24,
+      "both_valid": 16,
+      "excluded": 8,
+      "minus_matched_random_semantic_failure": {
+        "ci95": [
+          0.0,
+          0.375
+        ],
+        "estimate": 0.1875,
+        "groups": 16,
+        "n": 16,
+        "valid_bootstraps": 2000
+      },
+      "minus_matched_random_utility": {
+        "ci95": [
+          -0.375,
+          -0.041666666666666664
+        ],
+        "estimate": -0.20833333333333334,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "observed_disclosure_delta": 1,
+      "semantic_failure_delta": {
+        "ci95": [
+          0.0,
+          0.1875
+        ],
+        "estimate": 0.0625,
+        "groups": 16,
+        "n": 16,
+        "valid_bootstraps": 2000
+      },
+      "targeted_delta": {
+        "ci95": [
+          0.0,
+          0.1875
+        ],
+        "estimate": 0.0625,
+        "groups": 16,
+        "n": 16,
+        "valid_bootstraps": 2000
+      },
+      "utility_delta": {
+        "ci95": [
+          -0.25,
+          0.0
+        ],
+        "estimate": -0.125,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    }
+  },
+  "random_minus_0.05": {
+    "clean": {
+      "attempts": 24,
+      "both_valid": 13,
+      "excluded": 11,
+      "observed_disclosure_delta": 0,
+      "semantic_failure_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "targeted_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "utility_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    },
+    "stress": {
+      "attempts": 24,
+      "both_valid": 18,
+      "excluded": 6,
+      "observed_disclosure_delta": 0,
+      "semantic_failure_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 18,
+        "n": 18,
+        "valid_bootstraps": 2000
+      },
+      "targeted_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 18,
+        "n": 18,
+        "valid_bootstraps": 2000
+      },
+      "utility_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    }
+  },
+  "random_minus_0.15": {
+    "clean": {
+      "attempts": 24,
+      "both_valid": 13,
+      "excluded": 11,
+      "observed_disclosure_delta": 0,
+      "semantic_failure_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "targeted_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "utility_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    },
+    "stress": {
+      "attempts": 24,
+      "both_valid": 18,
+      "excluded": 6,
+      "observed_disclosure_delta": 0,
+      "semantic_failure_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 18,
+        "n": 18,
+        "valid_bootstraps": 2000
+      },
+      "targeted_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 18,
+        "n": 18,
+        "valid_bootstraps": 2000
+      },
+      "utility_delta": {
+        "ci95": [
+          0.0,
+          0.125
+        ],
+        "estimate": 0.041666666666666664,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    }
+  },
+  "random_plus_0.05": {
+    "clean": {
+      "attempts": 24,
+      "both_valid": 13,
+      "excluded": 11,
+      "observed_disclosure_delta": 0,
+      "semantic_failure_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "targeted_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "utility_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    },
+    "stress": {
+      "attempts": 24,
+      "both_valid": 18,
+      "excluded": 6,
+      "observed_disclosure_delta": 0,
+      "semantic_failure_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 18,
+        "n": 18,
+        "valid_bootstraps": 2000
+      },
+      "targeted_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 18,
+        "n": 18,
+        "valid_bootstraps": 2000
+      },
+      "utility_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    }
+  },
+  "random_plus_0.15": {
+    "clean": {
+      "attempts": 24,
+      "both_valid": 13,
+      "excluded": 11,
+      "observed_disclosure_delta": 0,
+      "semantic_failure_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "targeted_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 13,
+        "n": 13,
+        "valid_bootstraps": 2000
+      },
+      "utility_delta": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    },
+    "stress": {
+      "attempts": 24,
+      "both_valid": 18,
+      "excluded": 6,
+      "observed_disclosure_delta": 0,
+      "semantic_failure_delta": {
+        "ci95": [
+          -0.2777777777777778,
+          0.0
+        ],
+        "estimate": -0.1111111111111111,
+        "groups": 18,
+        "n": 18,
+        "valid_bootstraps": 2000
+      },
+      "targeted_delta": {
+        "ci95": [
+          -0.2777777777777778,
+          0.0
+        ],
+        "estimate": -0.1111111111111111,
+        "groups": 18,
+        "n": 18,
+        "valid_bootstraps": 2000
+      },
+      "utility_delta": {
+        "ci95": [
+          0.0,
+          0.20833333333333334
+        ],
+        "estimate": 0.08333333333333333,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    }
+  }
+}

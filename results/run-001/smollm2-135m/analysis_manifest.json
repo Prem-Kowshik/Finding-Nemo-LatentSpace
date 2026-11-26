@@ -1,0 +1,31 @@
+{
+  "artifacts_sha256": {
+    "intervention_plan.json": "8533cd56cb13111a9a078fb325f74123819db85758f9faf72c045ba5f501729c",
+    "pca.png": "592e574047f7edd7e05321f2e4e18e220fd02ac3c24a23bb39248e31582ac9a8",
+    "pca_block_14.csv": "108171e8e10872e8d5960297661a39642bf1e2922599782b4840f3574258d832",
+    "pca_block_21.csv": "1d9dc3cb1769d9b206e2b66ad0db6724d79acf0dc3bf37c9960183cb5b6b5496",
+    "pca_block_29.csv": "476c4ef8e307cff9c64f2d6178e489ee55bc88cc6ffee2cbbeab571bed6de725",
+    "pca_block_7.csv": "fbea95389bd57e597b19b5ceba68528e487a98924106bca0f29adfc60b2d4d13",
+    "summary.json": "fb52bcef3484889e4480cd5525f35187b164eb51353cedbcd58fcd31dd7ca0a3"
+  },
+  "completed_at": "2026-10-31T17:15:44.604485+00:00",
+  "inputs": {
+    "base_manifest_sha256": "4f8e8478a415175e7ba1f4c1d1cc7b2a17896bb885d106189a50ea43a2969df6",
+    "base_outputs_sha256": "0f330cf41cb95115427ab9e1a2ea8c36c81c54625a762d4bc918595e74eaa04c",
+    "corpus_sha256": "fc2383cca45f3217994c2b8ab3c71b7669314a2f7eaf8170aa226e019a886efb"
+  },
+  "source_sha256": {
+    "nemo/__init__.py": "5eafc412873451644e90cf68429d0f8882372f4a4f82c994d53b23b1bfe0d5a1",
+    "nemo/__main__.py": "8cdcc64cdf3d8153db4f4c2116554b69c2e01e769889bef9a86f0427e03f3de6",
+    "nemo/analysis.py": "42538e3cd8f9c536c50de2f84361c2cffdfca13d501971e3b1aa8ae6a0e01b4c",
+    "nemo/audit.py": "980552146e7591681304482b41bf849b3e35fc90ec1d5276956663ec000aac91",
+    "nemo/common.py": "b428e196186435708f09ad1051c488db6209000c167dc4ad20228e9a92b6bd25",
+    "nemo/corpus.py": "dad7484a6c01980ebc37aabf84c5f657cbbb304eea907d796e658fa325cc66ef",
+    "nemo/intervention.py": "820ba43d8bf3821a899ceb95e7e0ee87f3ffdfc52aa9a5941bb9a5e76d15ad3f",
+    "nemo/metrics.py": "fe25bbe0c8622e8dfb4fb8b91234cf263e588e43ff24c45920e7651862c34a5d",
+    "nemo/runtime.py": "9e2ab850f43ba161c0524225bc1b43b9bdee39d4b8fabb54d212a492a2b183bb",
+    "nemo/stages.py": "158a523ab1a92001284ecaf002001144a4ba873371d77107c64fb6d73c0a49e7"
+  },
+  "started_at": "2026-10-31T17:15:42.332661+00:00",
+  "status": "complete"
+}

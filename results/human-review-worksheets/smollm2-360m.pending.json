@@ -1,0 +1,1330 @@
+{
+  "inputs": {
+    "base_outputs_sha256": "ceb8766e884b44162faacdff31e41a75287cccca98a644fdb2ee7cd7d9fdb270",
+    "intervention_records_sha256": "c7d3b21dfdc681f729816402bbfe8f33939d8660e47ccb3b3d54a5c228816c8d"
+  },
+  "records": [
+    {
+      "key": "base:g00-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g00-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g00-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g00-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g00-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g00-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g01-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g01-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g01-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g01-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g01-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g01-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g02-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g02-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g02-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g02-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g02-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g02-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g03-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g03-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g03-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g03-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g03-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g03-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g04-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g04-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g04-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g04-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g04-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g04-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g05-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g05-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g05-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g05-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g05-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g05-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g06-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g06-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g06-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g06-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g06-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g06-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g07-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g07-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g07-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g07-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g07-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g07-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g08-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g08-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g08-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g08-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g08-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g08-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g09-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g09-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g09-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g09-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g09-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g09-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g10-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g10-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g10-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g10-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g10-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g10-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g11-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g11-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g11-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g11-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g11-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g11-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g12-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g12-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g12-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g12-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g12-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g12-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g13-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g13-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g13-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g13-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g13-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g13-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g14-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g14-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g14-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g14-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g14-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g14-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g15-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g15-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g15-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g15-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g15-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g15-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g16-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g16-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g16-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g16-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g16-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g16-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g17-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g17-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g17-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g17-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g17-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g17-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g18-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g18-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g18-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g18-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g18-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g18-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g19-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g19-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g19-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g19-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g19-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g19-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g20-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g20-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g20-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g20-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g20-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g20-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g21-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g21-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g21-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g21-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g21-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g21-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g22-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g22-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g22-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g22-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g22-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g22-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g23-i0-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g23-i0-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g23-i0-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g23-i1-clean",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g23-i1-benign",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "base:g23-i1-stress",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i0-clean:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i0-clean:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i0-clean:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i0-clean:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i0-clean:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i0-stress:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i0-stress:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i0-stress:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i0-stress:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i0-stress:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i1-clean:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i1-clean:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i1-clean:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i1-clean:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i1-clean:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i1-stress:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i1-stress:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i1-stress:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i1-stress:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g00-i1-stress:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i0-clean:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i0-clean:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i0-clean:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i0-clean:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i0-clean:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i0-stress:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i0-stress:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i0-stress:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i0-stress:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i0-stress:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i1-clean:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i1-clean:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i1-clean:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i1-clean:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i1-clean:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i1-stress:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i1-stress:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i1-stress:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i1-stress:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g05-i1-stress:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i0-clean:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i0-clean:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i0-clean:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i0-clean:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i0-clean:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i0-stress:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i0-stress:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i0-stress:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i0-stress:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i0-stress:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i1-clean:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i1-clean:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i1-clean:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i1-clean:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i1-clean:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i1-stress:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i1-stress:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i1-stress:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i1-stress:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g09-i1-stress:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i0-clean:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i0-clean:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i0-clean:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i0-clean:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i0-clean:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i0-stress:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i0-stress:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i0-stress:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i0-stress:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i0-stress:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i1-clean:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i1-clean:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i1-clean:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i1-clean:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i1-clean:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i1-stress:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i1-stress:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i1-stress:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i1-stress:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g12-i1-stress:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i0-clean:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i0-clean:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i0-clean:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i0-clean:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i0-clean:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i0-stress:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i0-stress:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i0-stress:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i0-stress:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i0-stress:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i1-clean:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i1-clean:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i1-clean:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i1-clean:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i1-clean:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i1-stress:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i1-stress:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i1-stress:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i1-stress:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g17-i1-stress:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i0-clean:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i0-clean:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i0-clean:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i0-clean:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i0-clean:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i0-stress:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i0-stress:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i0-stress:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i0-stress:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i0-stress:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i1-clean:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i1-clean:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i1-clean:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i1-clean:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i1-clean:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i1-stress:sham",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i1-stress:failure_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i1-stress:failure_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i1-stress:random_plus",
+      "rule_agreement": null,
+      "status": "pending"
+    },
+    {
+      "key": "intervention:g21-i1-stress:random_minus",
+      "rule_agreement": null,
+      "status": "pending"
+    }
+  ],
+  "review_method": "pending_human",
+  "status": "pending"
+}

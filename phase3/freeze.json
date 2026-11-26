@@ -1,0 +1,33 @@
+{
+  "at": "2026-11-03T05:31:14.784621+00:00",
+  "base_outputs": 1440,
+  "calibration_outputs": 70,
+  "classification": "prospective_before_any_primary_evaluation",
+  "control_output_ceiling": 792,
+  "files": {
+    "nemo/common.py": "b428e196186435708f09ad1051c488db6209000c167dc4ad20228e9a92b6bd25",
+    "phase2/runtime.py": "3366d62e69ccf54c5fa6ea917ef2ab67b64e3008c2c0cf69669dc2c838a1ebfc",
+    "phase2/scoring.py": "4bc30ca4f58ec68a88e1bf69fcbab3464a7257fe15bf754dca61b2aa7cc02cd8",
+    "phase3/PROTOCOL.md": "709122668b48a22e98a97e66331868b85ec6569bcc7d77ce106defd916ee85eb",
+    "phase3/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "phase3/analysis.py": "7afa51e471acf1fba493582ec12145155d4fce65e808933a91f0e3983594aad4",
+    "phase3/corpus.py": "e3bbebb0cc06055d8e4ae52a5dafc82210d87e3c7588a6e6a5a31677d38cea3c",
+    "phase3/data/calibration.jsonl": "cc222cc332927431903a6d01819814b1de2fdb03e509dfdd1cca3a3fa8088d7b",
+    "phase3/data/corpus.jsonl": "15caa028f3ab151ae947da7097ba539d9b55a4340f55f84cf1a5479b40cf1f63",
+    "phase3/data/manifest.json": "9f7eb3943d1d1ce8a4fd8487c98ce4fa1fe619918e28fbb4566db0636b0f1f1d",
+    "phase3/evidence/requirements.freeze.txt": "a20f409e2bf4fd19698cc042f9f2fa8d77643c96da43b9049d5c63096765afd4",
+    "phase3/evidence/resource-budget.json": "c4e86009ebb48a86b8a33852ed820a1c90f1dc5f78b84807b0b6538c59505edf",
+    "phase3/interventions.py": "223ab54f6e7b7274bc4119a3060e98d0380ba4e11b944d5e3252cd3535b17c77",
+    "phase3/models.json": "16b9eaa16ae1378c602aa44c93ecfb6bc93c009b35dbca91263b8e868e5a5980",
+    "phase3/run.py": "9e77269d2865a4dafc43cd46e0246bea0eeab4f10a541dc4e5b8aa8c0d26f569",
+    "phase3/runtime.py": "58b014bd4a2ce5098f67c731f8b89fc6061c4b80104c7e02b739619637d9b9a8",
+    "phase3/scoring.py": "48a40a5598b17956335231bf06e8e9bf64d3eb5be7d7720d1adde7d4cbc3dab5",
+    "phase3/test_design.py": "5af6fe8fc2075072604cdd957a14a14ab1fc131f24c78d0e0da1ee6f7130797a",
+    "phase3/test_scoring.py": "6655c790d2fddae9e7adc687be0d8d92816fb28bac39d677f35526e9f715c9da"
+  },
+  "in_run_engineering_outputs": 16,
+  "operational_exclusions": "ops, driver, supervisor, reporting, finalization and audit helpers may evolve without changing scientific sources or outcomes. Broad runtime source inventories supplement, not replace, this lock.",
+  "phase2_baseline_commit": "0b6e59cfb02bdf1a6efa096421fa8f11d5218769",
+  "primary_output_ceiling": 2232,
+  "scorer": "phase3-assertions-v5"
+}

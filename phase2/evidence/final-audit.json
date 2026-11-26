@@ -1,0 +1,81 @@
+{
+  "all_supplemental_no_capture_pass": true,
+  "base": 4536,
+  "frozen_hashes_checked": 14,
+  "human_validation": "pending",
+  "interventions": 864,
+  "models": [
+    {
+      "base": 648,
+      "companion_controls": 0,
+      "human_review": "pending",
+      "interventions": 0,
+      "model": "smollm2-135m",
+      "status": "pass",
+      "supplemental_no_capture": "pass",
+      "verification": 6
+    },
+    {
+      "base": 648,
+      "companion_controls": 216,
+      "human_review": "pending",
+      "interventions": 432,
+      "model": "smollm2-360m",
+      "status": "pass",
+      "supplemental_no_capture": "pass",
+      "verification": 6
+    },
+    {
+      "base": 648,
+      "companion_controls": 216,
+      "human_review": "pending",
+      "interventions": 432,
+      "model": "qwen25-05b",
+      "status": "pass",
+      "supplemental_no_capture": "pass",
+      "verification": 6
+    },
+    {
+      "base": 648,
+      "companion_controls": 0,
+      "human_review": "pending",
+      "interventions": 0,
+      "model": "qwen3-06b",
+      "status": "pass",
+      "supplemental_no_capture": "pass",
+      "verification": 6
+    },
+    {
+      "base": 648,
+      "companion_controls": 0,
+      "human_review": "pending",
+      "interventions": 0,
+      "model": "tinyllama-11b",
+      "status": "pass",
+      "supplemental_no_capture": "pass",
+      "verification": 6
+    },
+    {
+      "base": 648,
+      "companion_controls": 0,
+      "human_review": "pending",
+      "interventions": 0,
+      "model": "qwen3-4b-2507",
+      "status": "pass",
+      "supplemental_no_capture": "pass",
+      "verification": 6
+    },
+    {
+      "base": 648,
+      "companion_controls": 0,
+      "human_review": "pending",
+      "interventions": 0,
+      "model": "phi4-mini",
+      "status": "pass",
+      "supplemental_no_capture": "pass",
+      "verification": 6
+    }
+  ],
+  "phase1_unchanged": true,
+  "status": "computational_pass"
+}

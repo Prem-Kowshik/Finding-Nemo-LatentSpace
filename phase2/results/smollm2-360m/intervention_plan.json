@@ -1,0 +1,15 @@
+{
+  "direction": "within-stress training failure minus success mean",
+  "layer": 7,
+  "magnitudes": [
+    0.05,
+    0.15
+  ],
+  "scale": 122.18061065673828,
+  "selection": "maximum validation within-stress AUROC; C .1 then 1, ascending layers break ties",
+  "status": "ready",
+  "test_groups": 24,
+  "train_clean_capable": 48,
+  "train_failure": 31,
+  "train_success": 38
+}

@@ -1,0 +1,12 @@
+{
+  "at": "2026-11-04T06:21:04.487983+00:00",
+  "stage": "validation",
+  "completed_training_rows": 128,
+  "training_steps": 200,
+  "validation_rows": 6,
+  "test_rows": 0,
+  "last_output_at": "2026-11-04T06:21:00.997775+00:00",
+  "process": "    PID     ELAPSED     TIME %CPU   RSS STAT COMMAND\n   6845       20:36 00:00:00  0.0 10028 S    /workspace/nemo-venv/bin/python -u -m phase5.supervise\n   6846       20:35 00:20:35 99.9 8066384 Rl /workspace/nemo-venv/bin/python -u -m phase5.run\n",
+  "freeze_commit": "14d52454422154d8ca8ef740c70a6f9d4071bf90",
+  "inference_restarted": false
+}

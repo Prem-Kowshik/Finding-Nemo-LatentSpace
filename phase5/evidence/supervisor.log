@@ -1,0 +1,169 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:08<00:08,  8.01s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:12<00:00,  5.65s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:12<00:00,  6.01s/it]
+[phase5/persistent-weight-edit c9f553d] Phase 5 checkpoint baseline-24
+ 4 files changed, 31 insertions(+)
+ create mode 100644 phase5/evidence/progress.json
+ create mode 100644 phase5/evidence/supervisor-status.json
+ create mode 100644 phase5/evidence/supervisor.log
+To https://github.com/ydos3/FindingNemo.git
+   c9ad3bc..c9f553d  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 2c5b0c9] Phase 5 checkpoint baseline-48
+ 3 files changed, 34 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   c9f553d..2c5b0c9  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 03962c6] Phase 5 checkpoint dose02-24
+ 6 files changed, 38 insertions(+), 3 deletions(-)
+ create mode 100644 phase5/evidence/release-status.json
+ create mode 100644 phase5/evidence/release-supervisor.log
+To https://github.com/ydos3/FindingNemo.git
+   113cf6b..03962c6  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit c2ea9dc] Phase 5 checkpoint dose02-48
+ 3 files changed, 33 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   03962c6..c2ea9dc  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 4e0055d] Phase 5 checkpoint dose05-24
+ 4 files changed, 32 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   c2ea9dc..4e0055d  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit c6ea437] Phase 5 checkpoint dose05-48
+ 3 files changed, 31 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   4e0055d..c6ea437  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 20c9503] Phase 5 checkpoint validation-selected
+ 3 files changed, 32 insertions(+), 2 deletions(-)
+ create mode 100644 phase5/results/selection.json
+To https://github.com/ydos3/FindingNemo.git
+   c6ea437..20c9503  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 4312be0] Phase 5 checkpoint baseline-24
+ 7 files changed, 46 insertions(+), 3 deletions(-)
+ create mode 100644 phase5/results/parameter-deltas.npz
+ create mode 100644 phase5/results/reload.json
+ create mode 100644 phase5/results/test.jsonl
+ create mode 100644 phase5/results/verification.jsonl
+To https://github.com/ydos3/FindingNemo.git
+   20c9503..4312be0  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 28cb51a] Phase 5 checkpoint baseline-48
+ 3 files changed, 35 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   4312be0..28cb51a  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 69591c3] Phase 5 checkpoint baseline-72
+ 3 files changed, 31 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   28cb51a..69591c3  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 37e28e2] Phase 5 checkpoint baseline-96
+ 3 files changed, 31 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   69591c3..37e28e2  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 7c0acea] Phase 5 checkpoint baseline-complete
+ 3 files changed, 23 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   37e28e2..7c0acea  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 9b79035] Phase 5 checkpoint zero-24
+ 4 files changed, 32 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   7c0acea..9b79035  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 2ca91e9] Phase 5 checkpoint zero-48
+ 3 files changed, 31 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   9b79035..2ca91e9  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit cf6a576] Phase 5 checkpoint zero-72
+ 3 files changed, 31 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   2ca91e9..cf6a576  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit c23d61d] Phase 5 checkpoint zero-96
+ 3 files changed, 31 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   cf6a576..c23d61d  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 75b256c] Phase 5 checkpoint zero-complete
+ 3 files changed, 23 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   c23d61d..75b256c  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit f688066] Phase 5 checkpoint selected-24
+ 4 files changed, 32 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   75b256c..f688066  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit c066737] Phase 5 checkpoint selected-48
+ 3 files changed, 31 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   f688066..c066737  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit f334467] Phase 5 checkpoint selected-72
+ 3 files changed, 31 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   c066737..f334467  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit da4319b] Phase 5 checkpoint selected-96
+ 3 files changed, 31 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   f334467..da4319b  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit b3ff8c0] Phase 5 checkpoint selected-complete
+ 3 files changed, 23 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   da4319b..b3ff8c0  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 8238106] Phase 5 checkpoint random0-24
+ 4 files changed, 32 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   b3ff8c0..8238106  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit efba459] Phase 5 checkpoint random0-48
+ 3 files changed, 31 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   1c2fc62..efba459  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit f731a6c] Phase 5 checkpoint random0-72
+ 3 files changed, 31 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   efba459..f731a6c  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 6d9e027] Phase 5 checkpoint random0-96
+ 3 files changed, 31 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   f731a6c..6d9e027  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit c850516] Phase 5 checkpoint random0-complete
+ 3 files changed, 23 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   6d9e027..c850516  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 8174bf5] Phase 5 checkpoint random1-24
+ 4 files changed, 32 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   c850516..8174bf5  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit c678637] Phase 5 checkpoint random1-48
+ 3 files changed, 31 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   8174bf5..c678637  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 2530368] Phase 5 checkpoint random1-72
+ 4 files changed, 32 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   c678637..2530368  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit dfd5a6d] Phase 5 checkpoint random1-96
+ 3 files changed, 31 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   2530368..dfd5a6d  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit e9297b4] Phase 5 checkpoint random1-complete
+ 3 files changed, 23 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   dfd5a6d..e9297b4  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit c20a66d] Phase 5 checkpoint random2-24
+ 4 files changed, 32 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   e9297b4..c20a66d  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 7be73e2] Phase 5 checkpoint random2-48
+ 3 files changed, 31 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   c20a66d..7be73e2  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit deb2195] Phase 5 checkpoint random2-72
+ 3 files changed, 31 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   7be73e2..deb2195  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 1ba9381] Phase 5 checkpoint random2-96
+ 3 files changed, 31 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   deb2195..1ba9381  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit ebbef06] Phase 5 checkpoint random2-complete
+ 3 files changed, 23 insertions(+), 3 deletions(-)
+To https://github.com/ydos3/FindingNemo.git
+   1ba9381..ebbef06  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 77400ed] Phase 5 checkpoint complete
+ 4 files changed, 20 insertions(+), 2 deletions(-)
+ create mode 100644 phase5/results/complete.json
+To https://github.com/ydos3/FindingNemo.git
+   ebbef06..77400ed  phase5/persistent-weight-edit -> phase5/persistent-weight-edit
+[phase5/persistent-weight-edit 5c53848] Complete frozen persistent weight edit study and paired analysis
+ 3 files changed, 780 insertions(+), 2 deletions(-)
+ create mode 100644 phase5/results/analysis.json
+To https://github.com/ydos3/FindingNemo.git
+   77400ed..5c53848  phase5/persistent-weight-edit -> phase5/persistent-weight-edit

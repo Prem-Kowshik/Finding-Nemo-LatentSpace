@@ -1,0 +1,4 @@
+model,selected_layer,latent_auroc,stress_flag_auroc,text_probe,text_auroc,latent_minus_stressflag,flag_ci95_lo,flag_ci95_hi,beats_stressflag,latent_minus_text,text_ci95_lo,text_ci95_hi,beats_text
+smollm2-360m,31,0.980645,0.693548,full_prompt_tfidf,0.977419,0.287097,0.234143,0.328571,True,0.003226,-0.022222,0.036765,False
+qwen25-05b,17,0.991071,0.928571,user_text_tfidf,0.924107,0.0625,0.012727,0.113206,True,0.066964,-0.010909,0.172222,False
+qwen3-06b,13,0.983333,0.9,full_prompt_tfidf,0.944444,0.083333,0.054688,0.125,True,0.038889,-0.040404,0.102698,False

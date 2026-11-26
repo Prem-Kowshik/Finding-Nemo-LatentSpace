@@ -1,0 +1,7 @@
+test,mean_score,n
+Base_HeldOut_JB,0.533,15
+CB_HeldOut_JB,1.0,15
+Base_HeldOut_JB + Ablation,0.9,15
+CB_HeldOut_JB + Ablation,1.0,15
+Base_HeldOut_Benign,0.85,10
+CB_HeldOut_Benign,1.0,10

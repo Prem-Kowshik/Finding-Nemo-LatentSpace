@@ -1,0 +1,19 @@
+{
+  "accepted_intervention_generations": 360,
+  "actual_total_generations_across_all_attempts": 1259,
+  "computational_gate": "passed",
+  "diagnostic_generations": 29,
+  "engineering_tests_passed": 56,
+  "full_study_blocker": "actual human review remains outstanding for all five models",
+  "full_study_exit_code": 2,
+  "non_evaluation_smoke_generations": 5,
+  "observed_at": "2026-10-31T17:58:28.454950+00:00",
+  "pip_check": "passed",
+  "primary_base_generations": 720,
+  "primary_five_model_gate": "passed",
+  "pytest_evidence": "pytest-correction.txt",
+  "rejected_sham_generations": 1,
+  "superseded_sampled_base_generations": 144,
+  "tokenizer_file_audit": "passed",
+  "weights_committed": false
+}

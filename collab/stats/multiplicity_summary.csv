@@ -1,0 +1,7 @@
+grouping,n_cells,m_tested,untestable,sig_holm,sig_bh
+primary_confirmatory,13,13,0,5,5
+secondary_exploratory,31,31,0,4,5
+framing_headline_3,3,3,0,3,3
+phase5_only,2,2,0,0,0
+probe_discrimination_grid,60,24,36,14,19
+union_all,104,68,36,16,28

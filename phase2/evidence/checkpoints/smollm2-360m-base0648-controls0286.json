@@ -1,0 +1,11 @@
+{
+  "allocated_generation_seconds": 1594.4653298989974,
+  "at": "2026-11-02T04:22:13.157810+00:00",
+  "base": 648,
+  "interventions": 286,
+  "model": "smollm2-360m",
+  "note": "Consistent completed-batch prefix captured directly in Git index. Live inference files are not changed.",
+  "protocol_commit": "2cbe1f8f72ea5cef2b97c6e2e6a852defb5599d2",
+  "status": "interventions",
+  "wall_seconds": 2852.770678
+}

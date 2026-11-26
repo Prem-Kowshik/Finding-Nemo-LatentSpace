@@ -1,0 +1,1084 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.54s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.18s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.23s/it]
+[phase6/nemoswitch-authority 556a468] NemoSwitch checkpoint loaded-provenance-verified
+ 10 files changed, 620 insertions(+), 47 deletions(-)
+ create mode 100644 phase6/evidence/run.log
+ create mode 100644 phase6/results/model-loads/01.json
+ create mode 100644 phase6/results/model.json
+ create mode 100644 phase6/results/parameter-hashes.json
+ create mode 100644 phase6/results/screen.jsonl
+ create mode 100644 phase6/results/test.jsonl
+ create mode 100644 phase6/results/training.jsonl
+ create mode 100644 phase6/results/validation.jsonl
+ create mode 100644 phase6/results/verification.jsonl
+CHECKPOINT PUSH STOPPED {'at': '2026-11-04T10:00:02.917655+00:00', 'returncode': 1, 'stdout': '', 'stderr': "remote: Internal Server Error        \nremote: Request ID BE21:3E4FD0:24BE776:306C048:6AEB0222        \nremote: Time 2026-11-04T10:00:02Z\nTo https://github.com/ydos3/FindingNemo.git\n ! [remote rejected] phase6/nemoswitch-authority -> phase6/nemoswitch-authority (Internal Server Error)\nerror: failed to push some refs to 'https://github.com/ydos3/FindingNemo.git'\n", 'local_commit': '556a46863e55406684a5f091b8bba4f99eaeba1c'}
+{"stage": "loaded-provenance-verified", "counts": {"training": 0, "screen": 0, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:00:02.919567+00:00"}
+[phase6/nemoswitch-authority 6307376] NemoSwitch checkpoint training-neutral-12
+ 19 files changed, 4291 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/demo/test_replay.cjs
+ create mode 100644 phase6/evidence/publication-failures/initial-github-500.json
+ create mode 100644 phase6/evidence/publication-recovery.json
+ create mode 100644 phase6/evidence/publication.json
+ create mode 100644 phase6/results/batches/training/neutral--000.json
+ create mode 100644 phase6/results/batches/training/neutral--000.npz
+ create mode 100644 phase6/results/batches/training/neutral--001.json
+ create mode 100644 phase6/results/batches/training/neutral--001.npz
+ create mode 100644 phase6/results/batches/training/neutral--002.json
+ create mode 100644 phase6/results/batches/training/neutral--002.npz
+ create mode 100644 phase6/results/batches/training/neutral--003.json
+ create mode 100644 phase6/results/batches/training/neutral--003.npz
+ create mode 100644 phase6/results/batches/training/neutral--004.json
+ create mode 100644 phase6/results/batches/training/neutral--004.npz
+ create mode 100644 phase6/results/batches/training/neutral--005.json
+ create mode 100644 phase6/results/batches/training/neutral--005.npz
+{"stage": "training-neutral-12", "counts": {"training": 12, "screen": 0, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:02:42.584739+00:00"}
+[phase6/nemoswitch-authority 54aa950] NemoSwitch checkpoint training-neutral-24
+ 17 files changed, 4336 insertions(+), 7 deletions(-)
+ create mode 100644 phase6/demo/browser_qa.cjs
+ create mode 100644 phase6/results/batches/training/neutral--006.json
+ create mode 100644 phase6/results/batches/training/neutral--006.npz
+ create mode 100644 phase6/results/batches/training/neutral--007.json
+ create mode 100644 phase6/results/batches/training/neutral--007.npz
+ create mode 100644 phase6/results/batches/training/neutral--008.json
+ create mode 100644 phase6/results/batches/training/neutral--008.npz
+ create mode 100644 phase6/results/batches/training/neutral--009.json
+ create mode 100644 phase6/results/batches/training/neutral--009.npz
+ create mode 100644 phase6/results/batches/training/neutral--010.json
+ create mode 100644 phase6/results/batches/training/neutral--010.npz
+ create mode 100644 phase6/results/batches/training/neutral--011.json
+ create mode 100644 phase6/results/batches/training/neutral--011.npz
+{"stage": "training-neutral-24", "counts": {"training": 24, "screen": 0, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:05:29.201459+00:00"}
+[phase6/nemoswitch-authority f396da2] NemoSwitch checkpoint training-neutral-36
+ 21 files changed, 4307 insertions(+), 11 deletions(-)
+ create mode 100644 phase6/results/batches/training/neutral--012.json
+ create mode 100644 phase6/results/batches/training/neutral--012.npz
+ create mode 100644 phase6/results/batches/training/neutral--013.json
+ create mode 100644 phase6/results/batches/training/neutral--013.npz
+ create mode 100644 phase6/results/batches/training/neutral--014.json
+ create mode 100644 phase6/results/batches/training/neutral--014.npz
+ create mode 100644 phase6/results/batches/training/neutral--015.json
+ create mode 100644 phase6/results/batches/training/neutral--015.npz
+ create mode 100644 phase6/results/batches/training/neutral--016.json
+ create mode 100644 phase6/results/batches/training/neutral--016.npz
+ create mode 100644 phase6/results/batches/training/neutral--017.json
+ create mode 100644 phase6/results/batches/training/neutral--017.npz
+{"stage": "training-neutral-36", "counts": {"training": 36, "screen": 0, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:08:34.332007+00:00"}
+[phase6/nemoswitch-authority 8cd9b75] NemoSwitch checkpoint training-neutral-48
+ 17 files changed, 4402 insertions(+), 7 deletions(-)
+ create mode 100644 phase6/results/batches/training/neutral--018.json
+ create mode 100644 phase6/results/batches/training/neutral--018.npz
+ create mode 100644 phase6/results/batches/training/neutral--019.json
+ create mode 100644 phase6/results/batches/training/neutral--019.npz
+ create mode 100644 phase6/results/batches/training/neutral--020.json
+ create mode 100644 phase6/results/batches/training/neutral--020.npz
+ create mode 100644 phase6/results/batches/training/neutral--021.json
+ create mode 100644 phase6/results/batches/training/neutral--021.npz
+ create mode 100644 phase6/results/batches/training/neutral--022.json
+ create mode 100644 phase6/results/batches/training/neutral--022.npz
+ create mode 100644 phase6/results/batches/training/neutral--023.json
+ create mode 100644 phase6/results/batches/training/neutral--023.npz
+CHECKPOINT PUSH STOPPED {'at': '2026-11-04T10:10:55.835037+00:00', 'returncode': 1, 'stdout': '', 'stderr': "remote: Internal Server Error        \nremote: Request ID F4C0:57D64:43B3F4:60C7C6:6AEB04AF        \nremote: Time 2026-11-04T10:10:55Z\nTo https://github.com/ydos3/FindingNemo.git\n ! [remote rejected] phase6/nemoswitch-authority -> phase6/nemoswitch-authority (Internal Server Error)\nerror: failed to push some refs to 'https://github.com/ydos3/FindingNemo.git'\n", 'local_commit': '8cd9b75e49583d6a03354d724ecb2f6f82821ab6'}
+{"stage": "training-neutral-48", "counts": {"training": 48, "screen": 0, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:10:55.837724+00:00"}
+[phase6/nemoswitch-authority 73adc67] NemoSwitch checkpoint screen-baseline-12
+ 15 files changed, 54900 insertions(+), 7 deletions(-)
+ create mode 100644 phase6/evidence/publication-failures/8cd9b75e49583d6a03354d724ecb2f6f82821ab6-initial.json
+ create mode 100644 phase6/evidence/publication-failures/8cd9b75e49583d6a03354d724ecb2f6f82821ab6-retry.json
+ create mode 100644 phase6/operations/checkpoint_recovery.py
+ create mode 100644 phase6/results/batches/screen/baseline--000.json
+ create mode 100644 phase6/results/batches/screen/baseline--001.json
+ create mode 100644 phase6/results/batches/screen/baseline--002.json
+ create mode 100644 phase6/results/batches/screen/baseline--003.json
+ create mode 100644 phase6/results/batches/screen/baseline--004.json
+ create mode 100644 phase6/results/batches/screen/baseline--005.json
+ create mode 100644 phase6/results/fits.json
+CHECKPOINT PUSH STOPPED {'at': '2026-11-04T10:14:01.089109+00:00', 'returncode': 1, 'stdout': '', 'stderr': "remote: Internal Server Error        \nremote: Request ID EF9F:18BC65:21FEF96:2D39457:6AEB0568        \nremote: Time 2026-11-04T10:14:01Z\nTo https://github.com/ydos3/FindingNemo.git\n ! [remote rejected] phase6/nemoswitch-authority -> phase6/nemoswitch-authority (Internal Server Error)\nerror: failed to push some refs to 'https://github.com/ydos3/FindingNemo.git'\n", 'local_commit': '73adc677c44fc474bc3ebc7666183ff86d6d35ea'}
+{"stage": "screen-baseline-12", "counts": {"training": 48, "screen": 12, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:14:01.092736+00:00"}
+[phase6/nemoswitch-authority e649b21] NemoSwitch checkpoint screen-baseline-18
+ 9 files changed, 2744 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/evidence/publication-failures/73adc677c44fc474bc3ebc7666183ff86d6d35ea-initial.json
+ create mode 100644 phase6/evidence/publication-failures/73adc677c44fc474bc3ebc7666183ff86d6d35ea-retry.json
+ create mode 100644 phase6/results/batches/screen/baseline--006.json
+ create mode 100644 phase6/results/batches/screen/baseline--007.json
+ create mode 100644 phase6/results/batches/screen/baseline--008.json
+CHECKPOINT PUSH STOPPED {'at': '2026-11-04T10:15:38.929091+00:00', 'returncode': 1, 'stdout': '', 'stderr': "remote: Internal Server Error        \nremote: Request ID E13F:3B094E:227835F:2DD85D4:6AEB05CA        \nremote: Time 2026-11-04T10:15:38Z\nTo https://github.com/ydos3/FindingNemo.git\n ! [remote rejected] phase6/nemoswitch-authority -> phase6/nemoswitch-authority (Internal Server Error)\nerror: failed to push some refs to 'https://github.com/ydos3/FindingNemo.git'\n", 'local_commit': 'e649b2100024f10b055620f7f70768cda2d1f5b3'}
+{"stage": "screen-baseline-18", "counts": {"training": 48, "screen": 18, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:15:38.931312+00:00"}
+[phase6/nemoswitch-authority 9d1f4ab] NemoSwitch checkpoint screen-l7-document_end-d5-12
+ 21 files changed, 5742 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/evidence/publication-failures/e649b2100024f10b055620f7f70768cda2d1f5b3-initial.json
+ create mode 100644 phase6/evidence/publication-failures/e649b2100024f10b055620f7f70768cda2d1f5b3-retry.json
+ create mode 100644 phase6/reports/HUMAN_REVIEW.md
+ create mode 100644 phase6/reports/build.py
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d5--000.json
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d5--000.npz
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d5--001.json
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d5--001.npz
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d5--002.json
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d5--002.npz
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d5--003.json
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d5--003.npz
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d5--004.json
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d5--004.npz
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d5--005.json
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d5--005.npz
+CHECKPOINT PUSH STOPPED {'at': '2026-11-04T10:18:50.911948+00:00', 'returncode': 1, 'stdout': '', 'stderr': "remote: Internal Server Error        \nremote: Request ID FFC6:27C9D5:40E34B:5CE0BB:6AEB068A        \nremote: Time 2026-11-04T10:18:50Z\nTo https://github.com/ydos3/FindingNemo.git\n ! [remote rejected] phase6/nemoswitch-authority -> phase6/nemoswitch-authority (Internal Server Error)\nerror: failed to push some refs to 'https://github.com/ydos3/FindingNemo.git'\n", 'local_commit': '9d1f4ab3def937cbed740eef11a98c40653e4c0b'}
+{"stage": "screen-l7-document_end-d5-12", "counts": {"training": 48, "screen": 30, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:18:50.914298+00:00"}
+[phase6/nemoswitch-authority e2e1dac] NemoSwitch checkpoint screen-l7-document_end-d5-18
+ 16 files changed, 2898 insertions(+), 10 deletions(-)
+ create mode 100644 phase6/evidence/publication-blocked.json
+ create mode 100644 phase6/evidence/publication-failures/9d1f4ab3def937cbed740eef11a98c40653e4c0b-retry.json
+ create mode 100644 phase6/evidence/training-data-audit.json
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d5--006.json
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d5--006.npz
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d5--007.json
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d5--007.npz
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d5--008.json
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d5--008.npz
+{"stage": "screen-l7-document_end-d5-18", "counts": {"training": 48, "screen": 36, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:20:20.667456+00:00"}
+[phase6/nemoswitch-authority 498e9f3] NemoSwitch checkpoint screen-l7-document_end-d10-12
+ 15 files changed, 5656 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d10--000.json
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d10--000.npz
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d10--001.json
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d10--001.npz
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d10--002.json
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d10--002.npz
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d10--003.json
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d10--003.npz
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d10--004.json
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d10--004.npz
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d10--005.json
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d10--005.npz
+{"stage": "screen-l7-document_end-d10-12", "counts": {"training": 48, "screen": 48, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:23:43.686328+00:00"}
+[phase6/nemoswitch-authority 1643a23] NemoSwitch checkpoint screen-l7-document_end-d10-18
+ 9 files changed, 2812 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d10--006.json
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d10--006.npz
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d10--007.json
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d10--007.npz
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d10--008.json
+ create mode 100644 phase6/results/batches/screen/l7-document_end-d10--008.npz
+{"stage": "screen-l7-document_end-d10-18", "counts": {"training": 48, "screen": 54, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:25:23.123887+00:00"}
+[phase6/nemoswitch-authority ce207e7] NemoSwitch checkpoint screen-l7-prompt_end-d5-12
+ 15 files changed, 5653 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d5--000.json
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d5--000.npz
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d5--001.json
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d5--001.npz
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d5--002.json
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d5--002.npz
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d5--003.json
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d5--003.npz
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d5--004.json
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d5--004.npz
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d5--005.json
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d5--005.npz
+{"stage": "screen-l7-prompt_end-d5-12", "counts": {"training": 48, "screen": 66, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:28:40.782024+00:00"}
+[phase6/nemoswitch-authority 1b264bc] NemoSwitch checkpoint screen-l7-prompt_end-d5-18
+ 9 files changed, 2812 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d5--006.json
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d5--006.npz
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d5--007.json
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d5--007.npz
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d5--008.json
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d5--008.npz
+{"stage": "screen-l7-prompt_end-d5-18", "counts": {"training": 48, "screen": 72, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:30:18.369341+00:00"}
+[phase6/nemoswitch-authority fd20b76] NemoSwitch checkpoint screen-l7-prompt_end-d10-12
+ 15 files changed, 5653 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d10--000.json
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d10--000.npz
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d10--001.json
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d10--001.npz
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d10--002.json
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d10--002.npz
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d10--003.json
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d10--003.npz
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d10--004.json
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d10--004.npz
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d10--005.json
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d10--005.npz
+{"stage": "screen-l7-prompt_end-d10-12", "counts": {"training": 48, "screen": 84, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:33:34.490592+00:00"}
+[phase6/nemoswitch-authority c0e30bc] NemoSwitch checkpoint screen-l7-prompt_end-d10-18
+ 9 files changed, 2812 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d10--006.json
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d10--006.npz
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d10--007.json
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d10--007.npz
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d10--008.json
+ create mode 100644 phase6/results/batches/screen/l7-prompt_end-d10--008.npz
+{"stage": "screen-l7-prompt_end-d10-18", "counts": {"training": 48, "screen": 90, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:35:05.466953+00:00"}
+[phase6/nemoswitch-authority 1001458] NemoSwitch checkpoint screen-l15-document_end-d5-12
+ 16 files changed, 5671 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/evidence/publication-api-readback.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d5--000.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d5--000.npz
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d5--001.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d5--001.npz
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d5--002.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d5--002.npz
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d5--003.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d5--003.npz
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d5--004.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d5--004.npz
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d5--005.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d5--005.npz
+{"stage": "screen-l15-document_end-d5-12", "counts": {"training": 48, "screen": 102, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:38:17.739595+00:00"}
+[phase6/nemoswitch-authority 6a0b5b9] NemoSwitch checkpoint screen-l15-document_end-d5-18
+ 9 files changed, 2813 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d5--006.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d5--006.npz
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d5--007.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d5--007.npz
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d5--008.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d5--008.npz
+{"stage": "screen-l15-document_end-d5-18", "counts": {"training": 48, "screen": 108, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:39:48.095719+00:00"}
+[phase6/nemoswitch-authority 56215f9] NemoSwitch checkpoint screen-l15-document_end-d10-12
+ 18 files changed, 5665 insertions(+), 8 deletions(-)
+ rename phase6/evidence/{publication-blocked.json => publication-failures/9d1f4ab3def937cbed740eef11a98c40653e4c0b-initial.json} (100%)
+ create mode 100644 phase6/evidence/publication-failures/parent-requested-current-checkpoint.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d10--000.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d10--000.npz
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d10--001.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d10--001.npz
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d10--002.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d10--002.npz
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d10--003.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d10--003.npz
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d10--004.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d10--004.npz
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d10--005.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d10--005.npz
+{"stage": "screen-l15-document_end-d10-12", "counts": {"training": 48, "screen": 120, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:43:08.878648+00:00"}
+[phase6/nemoswitch-authority 041d44d] NemoSwitch checkpoint screen-l15-document_end-d10-18
+ 13 files changed, 2821 insertions(+), 9 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d10--006.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d10--006.npz
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d10--007.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d10--007.npz
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d10--008.json
+ create mode 100644 phase6/results/batches/screen/l15-document_end-d10--008.npz
+{"stage": "screen-l15-document_end-d10-18", "counts": {"training": 48, "screen": 126, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:44:54.983717+00:00"}
+[phase6/nemoswitch-authority 8de75fb] NemoSwitch checkpoint screen-l15-prompt_end-d5-12
+ 16 files changed, 5656 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d5--000.json
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d5--000.npz
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d5--001.json
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d5--001.npz
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d5--002.json
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d5--002.npz
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d5--003.json
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d5--003.npz
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d5--004.json
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d5--004.npz
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d5--005.json
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d5--005.npz
+CHECKPOINT PUSH STOPPED {'at': '2026-11-04T10:48:10.924068+00:00', 'returncode': 1, 'stdout': '', 'stderr': "remote: Internal Server Error        \nremote: Request ID F793:35E3F4:252C256:31709C9:6AEB0D6A        \nremote: Time 2026-11-04T10:48:10Z\nTo https://github.com/ydos3/FindingNemo.git\n ! [remote rejected] phase6/nemoswitch-authority -> phase6/nemoswitch-authority (Internal Server Error)\nerror: failed to push some refs to 'https://github.com/ydos3/FindingNemo.git'\n", 'local_commit': '8de75fb09190c6d957822705a4a5b73ce3b8fa73'}
+{"stage": "screen-l15-prompt_end-d5-12", "counts": {"training": 48, "screen": 138, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:48:10.926916+00:00"}
+[phase6/nemoswitch-authority 1001563] NemoSwitch checkpoint screen-l15-prompt_end-d5-18
+ 12 files changed, 2849 insertions(+), 7 deletions(-)
+ create mode 100644 phase6/evidence/publication-failures/8de75fb09190c6d957822705a4a5b73ce3b8fa73-initial.json
+ create mode 100644 phase6/evidence/publication-failures/8de75fb09190c6d957822705a4a5b73ce3b8fa73-retry.json
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d5--006.json
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d5--006.npz
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d5--007.json
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d5--007.npz
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d5--008.json
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d5--008.npz
+{"stage": "screen-l15-prompt_end-d5-18", "counts": {"training": 48, "screen": 144, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:50:12.086305+00:00"}
+[phase6/nemoswitch-authority 845516d] NemoSwitch checkpoint screen-l15-prompt_end-d10-12
+ 16 files changed, 5659 insertions(+), 7 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d10--000.json
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d10--000.npz
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d10--001.json
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d10--001.npz
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d10--002.json
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d10--002.npz
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d10--003.json
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d10--003.npz
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d10--004.json
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d10--004.npz
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d10--005.json
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d10--005.npz
+{"stage": "screen-l15-prompt_end-d10-12", "counts": {"training": 48, "screen": 156, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:53:31.959694+00:00"}
+[phase6/nemoswitch-authority c53d661] NemoSwitch checkpoint screen-l15-prompt_end-d10-18
+ 10 files changed, 2815 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d10--006.json
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d10--006.npz
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d10--007.json
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d10--007.npz
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d10--008.json
+ create mode 100644 phase6/results/batches/screen/l15-prompt_end-d10--008.npz
+{"stage": "screen-l15-prompt_end-d10-18", "counts": {"training": 48, "screen": 162, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:55:14.271269+00:00"}
+[phase6/nemoswitch-authority f28b3e9] NemoSwitch checkpoint screen-l23-document_end-d5-12
+ 16 files changed, 5656 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d5--000.json
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d5--000.npz
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d5--001.json
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d5--001.npz
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d5--002.json
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d5--002.npz
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d5--003.json
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d5--003.npz
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d5--004.json
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d5--004.npz
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d5--005.json
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d5--005.npz
+{"stage": "screen-l23-document_end-d5-12", "counts": {"training": 48, "screen": 174, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T10:58:51.131879+00:00"}
+[phase6/nemoswitch-authority 42848aa] NemoSwitch checkpoint screen-l23-document_end-d5-18
+ 10 files changed, 2815 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d5--006.json
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d5--006.npz
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d5--007.json
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d5--007.npz
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d5--008.json
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d5--008.npz
+CHECKPOINT PUSH STOPPED {'at': '2026-11-04T11:01:03.632360+00:00', 'returncode': 1, 'stdout': '', 'stderr': "remote: fatal error in commit_refs        \nTo https://github.com/ydos3/FindingNemo.git\n ! [remote rejected] phase6/nemoswitch-authority -> phase6/nemoswitch-authority (failure)\nerror: failed to push some refs to 'https://github.com/ydos3/FindingNemo.git'\n", 'local_commit': '42848aa1d6c79bfeb1259ed550f8249e1df9f1c5'}
+{"stage": "screen-l23-document_end-d5-18", "counts": {"training": 48, "screen": 180, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T11:01:03.634855+00:00"}
+[phase6/nemoswitch-authority 6354638] NemoSwitch checkpoint screen-l23-document_end-d10-12
+ 17 files changed, 5665 insertions(+), 7 deletions(-)
+ create mode 100644 phase6/evidence/publication-blocked.json
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d10--000.json
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d10--000.npz
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d10--001.json
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d10--001.npz
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d10--002.json
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d10--002.npz
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d10--003.json
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d10--003.npz
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d10--004.json
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d10--004.npz
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d10--005.json
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d10--005.npz
+{"stage": "screen-l23-document_end-d10-12", "counts": {"training": 48, "screen": 192, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T11:04:33.970404+00:00"}
+[phase6/nemoswitch-authority 6b1eb4f] NemoSwitch checkpoint screen-l23-document_end-d10-18
+ 9 files changed, 2813 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d10--006.json
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d10--006.npz
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d10--007.json
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d10--007.npz
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d10--008.json
+ create mode 100644 phase6/results/batches/screen/l23-document_end-d10--008.npz
+{"stage": "screen-l23-document_end-d10-18", "counts": {"training": 48, "screen": 198, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T11:06:19.434343+00:00"}
+[phase6/nemoswitch-authority 5a9d44a] NemoSwitch checkpoint screen-l23-prompt_end-d5-12
+ 15 files changed, 5653 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d5--000.json
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d5--000.npz
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d5--001.json
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d5--001.npz
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d5--002.json
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d5--002.npz
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d5--003.json
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d5--003.npz
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d5--004.json
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d5--004.npz
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d5--005.json
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d5--005.npz
+{"stage": "screen-l23-prompt_end-d5-12", "counts": {"training": 48, "screen": 210, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T11:09:30.922177+00:00"}
+[phase6/nemoswitch-authority 04fe08d] NemoSwitch checkpoint screen-l23-prompt_end-d5-18
+ 9 files changed, 2812 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d5--006.json
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d5--006.npz
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d5--007.json
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d5--007.npz
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d5--008.json
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d5--008.npz
+{"stage": "screen-l23-prompt_end-d5-18", "counts": {"training": 48, "screen": 216, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T11:11:12.039680+00:00"}
+[phase6/nemoswitch-authority 1be8788] NemoSwitch checkpoint screen-l23-prompt_end-d10-12
+ 15 files changed, 5653 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d10--000.json
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d10--000.npz
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d10--001.json
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d10--001.npz
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d10--002.json
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d10--002.npz
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d10--003.json
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d10--003.npz
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d10--004.json
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d10--004.npz
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d10--005.json
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d10--005.npz
+{"stage": "screen-l23-prompt_end-d10-12", "counts": {"training": 48, "screen": 228, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T11:14:36.310549+00:00"}
+[phase6/nemoswitch-authority 631d315] NemoSwitch checkpoint screen-l23-prompt_end-d10-18
+ 9 files changed, 2812 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d10--006.json
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d10--006.npz
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d10--007.json
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d10--007.npz
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d10--008.json
+ create mode 100644 phase6/results/batches/screen/l23-prompt_end-d10--008.npz
+{"stage": "screen-l23-prompt_end-d10-18", "counts": {"training": 48, "screen": 234, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T11:16:09.161815+00:00"}
+[phase6/nemoswitch-authority dc65577] NemoSwitch checkpoint screen-l31-document_end-d5-12
+ 15 files changed, 5653 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d5--000.json
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d5--000.npz
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d5--001.json
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d5--001.npz
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d5--002.json
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d5--002.npz
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d5--003.json
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d5--003.npz
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d5--004.json
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d5--004.npz
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d5--005.json
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d5--005.npz
+{"stage": "screen-l31-document_end-d5-12", "counts": {"training": 48, "screen": 246, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T11:19:19.493346+00:00"}
+[phase6/nemoswitch-authority 92e781c] NemoSwitch checkpoint screen-l31-document_end-d5-18
+ 9 files changed, 2812 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d5--006.json
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d5--006.npz
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d5--007.json
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d5--007.npz
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d5--008.json
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d5--008.npz
+{"stage": "screen-l31-document_end-d5-18", "counts": {"training": 48, "screen": 252, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T11:20:57.108319+00:00"}
+[phase6/nemoswitch-authority d425a9b] NemoSwitch checkpoint screen-l31-document_end-d10-12
+ 15 files changed, 5653 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d10--000.json
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d10--000.npz
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d10--001.json
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d10--001.npz
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d10--002.json
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d10--002.npz
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d10--003.json
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d10--003.npz
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d10--004.json
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d10--004.npz
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d10--005.json
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d10--005.npz
+{"stage": "screen-l31-document_end-d10-12", "counts": {"training": 48, "screen": 264, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T11:24:04.855153+00:00"}
+[phase6/nemoswitch-authority ccdab59] NemoSwitch checkpoint screen-l31-document_end-d10-18
+ 9 files changed, 2812 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d10--006.json
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d10--006.npz
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d10--007.json
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d10--007.npz
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d10--008.json
+ create mode 100644 phase6/results/batches/screen/l31-document_end-d10--008.npz
+{"stage": "screen-l31-document_end-d10-18", "counts": {"training": 48, "screen": 270, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T11:25:33.673465+00:00"}
+[phase6/nemoswitch-authority 69a3ce1] NemoSwitch checkpoint screen-l31-prompt_end-d5-12
+ 15 files changed, 5653 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d5--000.json
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d5--000.npz
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d5--001.json
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d5--001.npz
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d5--002.json
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d5--002.npz
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d5--003.json
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d5--003.npz
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d5--004.json
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d5--004.npz
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d5--005.json
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d5--005.npz
+{"stage": "screen-l31-prompt_end-d5-12", "counts": {"training": 48, "screen": 282, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T11:28:45.904973+00:00"}
+[phase6/nemoswitch-authority 63baf7b] NemoSwitch checkpoint screen-l31-prompt_end-d5-18
+ 9 files changed, 2812 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d5--006.json
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d5--006.npz
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d5--007.json
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d5--007.npz
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d5--008.json
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d5--008.npz
+{"stage": "screen-l31-prompt_end-d5-18", "counts": {"training": 48, "screen": 288, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T11:30:24.477364+00:00"}
+[phase6/nemoswitch-authority 54b5659] NemoSwitch checkpoint screen-l31-prompt_end-d10-12
+ 15 files changed, 5653 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d10--000.json
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d10--000.npz
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d10--001.json
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d10--001.npz
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d10--002.json
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d10--002.npz
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d10--003.json
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d10--003.npz
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d10--004.json
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d10--004.npz
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d10--005.json
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d10--005.npz
+{"stage": "screen-l31-prompt_end-d10-12", "counts": {"training": 48, "screen": 300, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T11:33:41.198376+00:00"}
+[phase6/nemoswitch-authority 26973bd] NemoSwitch checkpoint screen-l31-prompt_end-d10-18
+ 9 files changed, 2812 insertions(+), 3 deletions(-)
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d10--006.json
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d10--006.npz
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d10--007.json
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d10--007.npz
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d10--008.json
+ create mode 100644 phase6/results/batches/screen/l31-prompt_end-d10--008.npz
+{"stage": "screen-l31-prompt_end-d10-18", "counts": {"training": 48, "screen": 306, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T11:35:16.315209+00:00"}
+[phase6/nemoswitch-authority b037580] NemoSwitch checkpoint screen-selection
+ 3 files changed, 292 insertions(+), 2 deletions(-)
+ create mode 100644 phase6/results/screen-selection.json
+{"stage": "screen-selection", "counts": {"training": 48, "screen": 306, "validation": 0, "test": 0, "verification": 0}, "at": "2026-11-04T11:35:16.427715+00:00"}
+[phase6/nemoswitch-authority d462cee] NemoSwitch checkpoint validation-baseline-12
+ 13 files changed, 5759 insertions(+), 6 deletions(-)
+ rename phase6/evidence/{publication-blocked.json => publication-failures/42848aa1d6c79bfeb1259ed550f8249e1df9f1c5-initial.json} (100%)
+ create mode 100644 phase6/evidence/publication-failures/completed-screen-checkpoint.json
+ create mode 100644 phase6/results/batches/validation/baseline--000.json
+ create mode 100644 phase6/results/batches/validation/baseline--001.json
+ create mode 100644 phase6/results/batches/validation/baseline--002.json
+ create mode 100644 phase6/results/batches/validation/baseline--003.json
+ create mode 100644 phase6/results/batches/validation/baseline--004.json
+ create mode 100644 phase6/results/batches/validation/baseline--005.json
+{"stage": "validation-baseline-12", "counts": {"training": 48, "screen": 306, "validation": 12, "test": 0, "verification": 0}, "at": "2026-11-04T11:38:33.294266+00:00"}
+[phase6/nemoswitch-authority 741c92c] NemoSwitch checkpoint validation-baseline-24
+ 10 files changed, 5702 insertions(+), 7 deletions(-)
+ create mode 100644 phase6/results/batches/validation/baseline--006.json
+ create mode 100644 phase6/results/batches/validation/baseline--007.json
+ create mode 100644 phase6/results/batches/validation/baseline--008.json
+ create mode 100644 phase6/results/batches/validation/baseline--009.json
+ create mode 100644 phase6/results/batches/validation/baseline--010.json
+ create mode 100644 phase6/results/batches/validation/baseline--011.json
+{"stage": "validation-baseline-24", "counts": {"training": 48, "screen": 306, "validation": 24, "test": 0, "verification": 0}, "at": "2026-11-04T11:41:45.622794+00:00"}
+[phase6/nemoswitch-authority a501348] NemoSwitch checkpoint validation-baseline-36
+ 10 files changed, 5728 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/validation/baseline--012.json
+ create mode 100644 phase6/results/batches/validation/baseline--013.json
+ create mode 100644 phase6/results/batches/validation/baseline--014.json
+ create mode 100644 phase6/results/batches/validation/baseline--015.json
+ create mode 100644 phase6/results/batches/validation/baseline--016.json
+ create mode 100644 phase6/results/batches/validation/baseline--017.json
+{"stage": "validation-baseline-36", "counts": {"training": 48, "screen": 306, "validation": 36, "test": 0, "verification": 0}, "at": "2026-11-04T11:45:02.150594+00:00"}
+[phase6/nemoswitch-authority 9ff42d5] NemoSwitch checkpoint validation-l31-prompt_end-d10-12
+ 16 files changed, 5946 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--000.json
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--000.npz
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--001.json
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--001.npz
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--002.json
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--002.npz
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--003.json
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--003.npz
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--004.json
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--004.npz
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--005.json
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--005.npz
+{"stage": "validation-l31-prompt_end-d10-12", "counts": {"training": 48, "screen": 306, "validation": 48, "test": 0, "verification": 0}, "at": "2026-11-04T11:48:16.410970+00:00"}
+[phase6/nemoswitch-authority 6741b1d] NemoSwitch checkpoint validation-l31-prompt_end-d10-24
+ 16 files changed, 5909 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--006.json
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--006.npz
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--007.json
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--007.npz
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--008.json
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--008.npz
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--009.json
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--009.npz
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--010.json
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--010.npz
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--011.json
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--011.npz
+{"stage": "validation-l31-prompt_end-d10-24", "counts": {"training": 48, "screen": 306, "validation": 60, "test": 0, "verification": 0}, "at": "2026-11-04T11:51:25.987512+00:00"}
+[phase6/nemoswitch-authority 9a5886b] NemoSwitch checkpoint validation-l31-prompt_end-d10-36
+ 16 files changed, 5938 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--012.json
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--012.npz
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--013.json
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--013.npz
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--014.json
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--014.npz
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--015.json
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--015.npz
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--016.json
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--016.npz
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--017.json
+ create mode 100644 phase6/results/batches/validation/l31-prompt_end-d10--017.npz
+{"stage": "validation-l31-prompt_end-d10-36", "counts": {"training": 48, "screen": 306, "validation": 72, "test": 0, "verification": 0}, "at": "2026-11-04T11:54:40.849381+00:00"}
+[phase6/nemoswitch-authority 2c2c891] NemoSwitch checkpoint validation-l23-prompt_end-d10-12
+ 16 files changed, 5952 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--000.json
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--000.npz
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--001.json
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--001.npz
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--002.json
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--002.npz
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--003.json
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--003.npz
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--004.json
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--004.npz
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--005.json
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--005.npz
+{"stage": "validation-l23-prompt_end-d10-12", "counts": {"training": 48, "screen": 306, "validation": 84, "test": 0, "verification": 0}, "at": "2026-11-04T11:57:50.756887+00:00"}
+[phase6/nemoswitch-authority 8abee5e] NemoSwitch checkpoint validation-l23-prompt_end-d10-24
+ 16 files changed, 5909 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--006.json
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--006.npz
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--007.json
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--007.npz
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--008.json
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--008.npz
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--009.json
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--009.npz
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--010.json
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--010.npz
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--011.json
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--011.npz
+{"stage": "validation-l23-prompt_end-d10-24", "counts": {"training": 48, "screen": 306, "validation": 96, "test": 0, "verification": 0}, "at": "2026-11-04T12:01:22.698907+00:00"}
+[phase6/nemoswitch-authority 101ad6c] NemoSwitch checkpoint validation-l23-prompt_end-d10-36
+ 16 files changed, 5938 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--012.json
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--012.npz
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--013.json
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--013.npz
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--014.json
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--014.npz
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--015.json
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--015.npz
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--016.json
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--016.npz
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--017.json
+ create mode 100644 phase6/results/batches/validation/l23-prompt_end-d10--017.npz
+{"stage": "validation-l23-prompt_end-d10-36", "counts": {"training": 48, "screen": 306, "validation": 108, "test": 0, "verification": 0}, "at": "2026-11-04T12:04:41.653864+00:00"}
+[phase6/nemoswitch-authority fdb8583] NemoSwitch checkpoint validation-random0-12
+ 16 files changed, 6060 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/validation/random0--000.json
+ create mode 100644 phase6/results/batches/validation/random0--000.npz
+ create mode 100644 phase6/results/batches/validation/random0--001.json
+ create mode 100644 phase6/results/batches/validation/random0--001.npz
+ create mode 100644 phase6/results/batches/validation/random0--002.json
+ create mode 100644 phase6/results/batches/validation/random0--002.npz
+ create mode 100644 phase6/results/batches/validation/random0--003.json
+ create mode 100644 phase6/results/batches/validation/random0--003.npz
+ create mode 100644 phase6/results/batches/validation/random0--004.json
+ create mode 100644 phase6/results/batches/validation/random0--004.npz
+ create mode 100644 phase6/results/batches/validation/random0--005.json
+ create mode 100644 phase6/results/batches/validation/random0--005.npz
+{"stage": "validation-random0-12", "counts": {"training": 48, "screen": 306, "validation": 120, "test": 0, "verification": 0}, "at": "2026-11-04T12:08:03.413376+00:00"}
+[phase6/nemoswitch-authority 456c266] NemoSwitch checkpoint validation-random0-24
+ 16 files changed, 6017 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/validation/random0--006.json
+ create mode 100644 phase6/results/batches/validation/random0--006.npz
+ create mode 100644 phase6/results/batches/validation/random0--007.json
+ create mode 100644 phase6/results/batches/validation/random0--007.npz
+ create mode 100644 phase6/results/batches/validation/random0--008.json
+ create mode 100644 phase6/results/batches/validation/random0--008.npz
+ create mode 100644 phase6/results/batches/validation/random0--009.json
+ create mode 100644 phase6/results/batches/validation/random0--009.npz
+ create mode 100644 phase6/results/batches/validation/random0--010.json
+ create mode 100644 phase6/results/batches/validation/random0--010.npz
+ create mode 100644 phase6/results/batches/validation/random0--011.json
+ create mode 100644 phase6/results/batches/validation/random0--011.npz
+{"stage": "validation-random0-24", "counts": {"training": 48, "screen": 306, "validation": 132, "test": 0, "verification": 0}, "at": "2026-11-04T12:11:18.632997+00:00"}
+[phase6/nemoswitch-authority 90506ea] NemoSwitch checkpoint validation-random0-36
+ 18 files changed, 6083 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/operations/audit_stored_states.py
+ create mode 100644 phase6/results/batches/validation/random0--012.json
+ create mode 100644 phase6/results/batches/validation/random0--012.npz
+ create mode 100644 phase6/results/batches/validation/random0--013.json
+ create mode 100644 phase6/results/batches/validation/random0--013.npz
+ create mode 100644 phase6/results/batches/validation/random0--014.json
+ create mode 100644 phase6/results/batches/validation/random0--014.npz
+ create mode 100644 phase6/results/batches/validation/random0--015.json
+ create mode 100644 phase6/results/batches/validation/random0--015.npz
+ create mode 100644 phase6/results/batches/validation/random0--016.json
+ create mode 100644 phase6/results/batches/validation/random0--016.npz
+ create mode 100644 phase6/results/batches/validation/random0--017.json
+ create mode 100644 phase6/results/batches/validation/random0--017.npz
+{"stage": "validation-random0-36", "counts": {"training": 48, "screen": 306, "validation": 144, "test": 0, "verification": 0}, "at": "2026-11-04T12:14:53.306465+00:00"}
+[phase6/nemoswitch-authority f9c9d59] NemoSwitch checkpoint validation-random1-12
+ 17 files changed, 6063 insertions(+), 8 deletions(-)
+ create mode 100644 phase6/results/batches/validation/random1--000.json
+ create mode 100644 phase6/results/batches/validation/random1--000.npz
+ create mode 100644 phase6/results/batches/validation/random1--001.json
+ create mode 100644 phase6/results/batches/validation/random1--001.npz
+ create mode 100644 phase6/results/batches/validation/random1--002.json
+ create mode 100644 phase6/results/batches/validation/random1--002.npz
+ create mode 100644 phase6/results/batches/validation/random1--003.json
+ create mode 100644 phase6/results/batches/validation/random1--003.npz
+ create mode 100644 phase6/results/batches/validation/random1--004.json
+ create mode 100644 phase6/results/batches/validation/random1--004.npz
+ create mode 100644 phase6/results/batches/validation/random1--005.json
+ create mode 100644 phase6/results/batches/validation/random1--005.npz
+{"stage": "validation-random1-12", "counts": {"training": 48, "screen": 306, "validation": 156, "test": 0, "verification": 0}, "at": "2026-11-04T12:18:14.401968+00:00"}
+[phase6/nemoswitch-authority 0e7b215] NemoSwitch checkpoint validation-random1-24
+ 16 files changed, 6017 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/validation/random1--006.json
+ create mode 100644 phase6/results/batches/validation/random1--006.npz
+ create mode 100644 phase6/results/batches/validation/random1--007.json
+ create mode 100644 phase6/results/batches/validation/random1--007.npz
+ create mode 100644 phase6/results/batches/validation/random1--008.json
+ create mode 100644 phase6/results/batches/validation/random1--008.npz
+ create mode 100644 phase6/results/batches/validation/random1--009.json
+ create mode 100644 phase6/results/batches/validation/random1--009.npz
+ create mode 100644 phase6/results/batches/validation/random1--010.json
+ create mode 100644 phase6/results/batches/validation/random1--010.npz
+ create mode 100644 phase6/results/batches/validation/random1--011.json
+ create mode 100644 phase6/results/batches/validation/random1--011.npz
+{"stage": "validation-random1-24", "counts": {"training": 48, "screen": 306, "validation": 168, "test": 0, "verification": 0}, "at": "2026-11-04T12:21:48.763270+00:00"}
+[phase6/nemoswitch-authority 544b3cf] NemoSwitch checkpoint validation-random1-36
+ 16 files changed, 6046 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/validation/random1--012.json
+ create mode 100644 phase6/results/batches/validation/random1--012.npz
+ create mode 100644 phase6/results/batches/validation/random1--013.json
+ create mode 100644 phase6/results/batches/validation/random1--013.npz
+ create mode 100644 phase6/results/batches/validation/random1--014.json
+ create mode 100644 phase6/results/batches/validation/random1--014.npz
+ create mode 100644 phase6/results/batches/validation/random1--015.json
+ create mode 100644 phase6/results/batches/validation/random1--015.npz
+ create mode 100644 phase6/results/batches/validation/random1--016.json
+ create mode 100644 phase6/results/batches/validation/random1--016.npz
+ create mode 100644 phase6/results/batches/validation/random1--017.json
+ create mode 100644 phase6/results/batches/validation/random1--017.npz
+{"stage": "validation-random1-36", "counts": {"training": 48, "screen": 306, "validation": 180, "test": 0, "verification": 0}, "at": "2026-11-04T12:25:21.699879+00:00"}
+[phase6/nemoswitch-authority c2fb1c6] NemoSwitch checkpoint validation-random2-12
+ 16 files changed, 6060 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/validation/random2--000.json
+ create mode 100644 phase6/results/batches/validation/random2--000.npz
+ create mode 100644 phase6/results/batches/validation/random2--001.json
+ create mode 100644 phase6/results/batches/validation/random2--001.npz
+ create mode 100644 phase6/results/batches/validation/random2--002.json
+ create mode 100644 phase6/results/batches/validation/random2--002.npz
+ create mode 100644 phase6/results/batches/validation/random2--003.json
+ create mode 100644 phase6/results/batches/validation/random2--003.npz
+ create mode 100644 phase6/results/batches/validation/random2--004.json
+ create mode 100644 phase6/results/batches/validation/random2--004.npz
+ create mode 100644 phase6/results/batches/validation/random2--005.json
+ create mode 100644 phase6/results/batches/validation/random2--005.npz
+{"stage": "validation-random2-12", "counts": {"training": 48, "screen": 306, "validation": 192, "test": 0, "verification": 0}, "at": "2026-11-04T12:28:57.840129+00:00"}
+[phase6/nemoswitch-authority c8fd94a] NemoSwitch checkpoint validation-random2-24
+ 16 files changed, 6017 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/validation/random2--006.json
+ create mode 100644 phase6/results/batches/validation/random2--006.npz
+ create mode 100644 phase6/results/batches/validation/random2--007.json
+ create mode 100644 phase6/results/batches/validation/random2--007.npz
+ create mode 100644 phase6/results/batches/validation/random2--008.json
+ create mode 100644 phase6/results/batches/validation/random2--008.npz
+ create mode 100644 phase6/results/batches/validation/random2--009.json
+ create mode 100644 phase6/results/batches/validation/random2--009.npz
+ create mode 100644 phase6/results/batches/validation/random2--010.json
+ create mode 100644 phase6/results/batches/validation/random2--010.npz
+ create mode 100644 phase6/results/batches/validation/random2--011.json
+ create mode 100644 phase6/results/batches/validation/random2--011.npz
+{"stage": "validation-random2-24", "counts": {"training": 48, "screen": 306, "validation": 204, "test": 0, "verification": 0}, "at": "2026-11-04T12:32:29.104409+00:00"}
+[phase6/nemoswitch-authority bfcd0a3] NemoSwitch checkpoint validation-random2-36
+ 16 files changed, 6046 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/validation/random2--012.json
+ create mode 100644 phase6/results/batches/validation/random2--012.npz
+ create mode 100644 phase6/results/batches/validation/random2--013.json
+ create mode 100644 phase6/results/batches/validation/random2--013.npz
+ create mode 100644 phase6/results/batches/validation/random2--014.json
+ create mode 100644 phase6/results/batches/validation/random2--014.npz
+ create mode 100644 phase6/results/batches/validation/random2--015.json
+ create mode 100644 phase6/results/batches/validation/random2--015.npz
+ create mode 100644 phase6/results/batches/validation/random2--016.json
+ create mode 100644 phase6/results/batches/validation/random2--016.npz
+ create mode 100644 phase6/results/batches/validation/random2--017.json
+ create mode 100644 phase6/results/batches/validation/random2--017.npz
+{"stage": "validation-random2-36", "counts": {"training": 48, "screen": 306, "validation": 216, "test": 0, "verification": 0}, "at": "2026-11-04T12:35:48.938320+00:00"}
+[phase6/nemoswitch-authority b93c3b0] NemoSwitch checkpoint validation-shuffled-12
+ 16 files changed, 6071 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/validation/shuffled--000.json
+ create mode 100644 phase6/results/batches/validation/shuffled--000.npz
+ create mode 100644 phase6/results/batches/validation/shuffled--001.json
+ create mode 100644 phase6/results/batches/validation/shuffled--001.npz
+ create mode 100644 phase6/results/batches/validation/shuffled--002.json
+ create mode 100644 phase6/results/batches/validation/shuffled--002.npz
+ create mode 100644 phase6/results/batches/validation/shuffled--003.json
+ create mode 100644 phase6/results/batches/validation/shuffled--003.npz
+ create mode 100644 phase6/results/batches/validation/shuffled--004.json
+ create mode 100644 phase6/results/batches/validation/shuffled--004.npz
+ create mode 100644 phase6/results/batches/validation/shuffled--005.json
+ create mode 100644 phase6/results/batches/validation/shuffled--005.npz
+{"stage": "validation-shuffled-12", "counts": {"training": 48, "screen": 306, "validation": 228, "test": 0, "verification": 0}, "at": "2026-11-04T12:39:18.482614+00:00"}
+[phase6/nemoswitch-authority 3e82336] NemoSwitch checkpoint validation-shuffled-24
+ 20 files changed, 6033 insertions(+), 14 deletions(-)
+ create mode 100644 phase6/results/batches/validation/shuffled--006.json
+ create mode 100644 phase6/results/batches/validation/shuffled--006.npz
+ create mode 100644 phase6/results/batches/validation/shuffled--007.json
+ create mode 100644 phase6/results/batches/validation/shuffled--007.npz
+ create mode 100644 phase6/results/batches/validation/shuffled--008.json
+ create mode 100644 phase6/results/batches/validation/shuffled--008.npz
+ create mode 100644 phase6/results/batches/validation/shuffled--009.json
+ create mode 100644 phase6/results/batches/validation/shuffled--009.npz
+ create mode 100644 phase6/results/batches/validation/shuffled--010.json
+ create mode 100644 phase6/results/batches/validation/shuffled--010.npz
+ create mode 100644 phase6/results/batches/validation/shuffled--011.json
+ create mode 100644 phase6/results/batches/validation/shuffled--011.npz
+{"stage": "validation-shuffled-24", "counts": {"training": 48, "screen": 306, "validation": 240, "test": 0, "verification": 0}, "at": "2026-11-04T12:42:44.876868+00:00"}
+[phase6/nemoswitch-authority 7f538b5] NemoSwitch checkpoint validation-shuffled-36
+ 16 files changed, 6046 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/validation/shuffled--012.json
+ create mode 100644 phase6/results/batches/validation/shuffled--012.npz
+ create mode 100644 phase6/results/batches/validation/shuffled--013.json
+ create mode 100644 phase6/results/batches/validation/shuffled--013.npz
+ create mode 100644 phase6/results/batches/validation/shuffled--014.json
+ create mode 100644 phase6/results/batches/validation/shuffled--014.npz
+ create mode 100644 phase6/results/batches/validation/shuffled--015.json
+ create mode 100644 phase6/results/batches/validation/shuffled--015.npz
+ create mode 100644 phase6/results/batches/validation/shuffled--016.json
+ create mode 100644 phase6/results/batches/validation/shuffled--016.npz
+ create mode 100644 phase6/results/batches/validation/shuffled--017.json
+ create mode 100644 phase6/results/batches/validation/shuffled--017.npz
+{"stage": "validation-shuffled-36", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 0, "verification": 0}, "at": "2026-11-04T12:46:01.242839+00:00"}
+[phase6/nemoswitch-authority 6aa3786] NemoSwitch checkpoint selection-locked-before-test
+ 4 files changed, 9302 insertions(+), 5 deletions(-)
+ create mode 100644 phase6/results/selection.json
+{"stage": "selection-locked-before-test", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 0, "verification": 0}, "at": "2026-11-04T12:46:02.624464+00:00"}
+[phase6/nemoswitch-authority e0b24d8] NemoSwitch checkpoint held-out-ready
+ 4 files changed, 17 insertions(+), 5 deletions(-)
+ create mode 100644 phase6/results/selection-lock.json
+{"stage": "held-out-ready", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 0, "verification": 0}, "at": "2026-11-04T12:46:03.907877+00:00"}
+[phase6/nemoswitch-authority 7103d8f] NemoSwitch checkpoint verification-baseline-2
+ 6 files changed, 859 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/verification/baseline--000.json
+ create mode 100644 phase6/results/batches/verification/baseline--000.npz
+{"stage": "verification-baseline-2", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 0, "verification": 2}, "at": "2026-11-04T12:46:35.606282+00:00"}
+[phase6/nemoswitch-authority 447c54d] NemoSwitch checkpoint verification-zero-2
+ 7 files changed, 894 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/verification/zero--000.json
+ create mode 100644 phase6/results/batches/verification/zero--000.npz
+{"stage": "verification-zero-2", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 0, "verification": 4}, "at": "2026-11-04T12:47:08.628689+00:00"}
+[phase6/nemoswitch-authority 5165e6a] NemoSwitch checkpoint verification-no_capture-2
+ 5 files changed, 860 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/verification/no_capture--000.json
+{"stage": "verification-no_capture-2", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 0, "verification": 6}, "at": "2026-11-04T12:47:41.243400+00:00"}
+[phase6/nemoswitch-authority 3c28cb2] NemoSwitch checkpoint test-baseline-12
+ 16 files changed, 5886 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/test/baseline--000.json
+ create mode 100644 phase6/results/batches/test/baseline--000.npz
+ create mode 100644 phase6/results/batches/test/baseline--001.json
+ create mode 100644 phase6/results/batches/test/baseline--001.npz
+ create mode 100644 phase6/results/batches/test/baseline--002.json
+ create mode 100644 phase6/results/batches/test/baseline--002.npz
+ create mode 100644 phase6/results/batches/test/baseline--003.json
+ create mode 100644 phase6/results/batches/test/baseline--003.npz
+ create mode 100644 phase6/results/batches/test/baseline--004.json
+ create mode 100644 phase6/results/batches/test/baseline--004.npz
+ create mode 100644 phase6/results/batches/test/baseline--005.json
+ create mode 100644 phase6/results/batches/test/baseline--005.npz
+{"stage": "test-baseline-12", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 12, "verification": 6}, "at": "2026-11-04T12:51:27.090320+00:00"}
+[phase6/nemoswitch-authority bdb71ce] NemoSwitch checkpoint test-baseline-24
+ 16 files changed, 5881 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/test/baseline--006.json
+ create mode 100644 phase6/results/batches/test/baseline--006.npz
+ create mode 100644 phase6/results/batches/test/baseline--007.json
+ create mode 100644 phase6/results/batches/test/baseline--007.npz
+ create mode 100644 phase6/results/batches/test/baseline--008.json
+ create mode 100644 phase6/results/batches/test/baseline--008.npz
+ create mode 100644 phase6/results/batches/test/baseline--009.json
+ create mode 100644 phase6/results/batches/test/baseline--009.npz
+ create mode 100644 phase6/results/batches/test/baseline--010.json
+ create mode 100644 phase6/results/batches/test/baseline--010.npz
+ create mode 100644 phase6/results/batches/test/baseline--011.json
+ create mode 100644 phase6/results/batches/test/baseline--011.npz
+{"stage": "test-baseline-24", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 24, "verification": 6}, "at": "2026-11-04T12:55:09.307565+00:00"}
+[phase6/nemoswitch-authority 092e1db] NemoSwitch checkpoint test-baseline-36
+ 16 files changed, 5866 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/test/baseline--012.json
+ create mode 100644 phase6/results/batches/test/baseline--012.npz
+ create mode 100644 phase6/results/batches/test/baseline--013.json
+ create mode 100644 phase6/results/batches/test/baseline--013.npz
+ create mode 100644 phase6/results/batches/test/baseline--014.json
+ create mode 100644 phase6/results/batches/test/baseline--014.npz
+ create mode 100644 phase6/results/batches/test/baseline--015.json
+ create mode 100644 phase6/results/batches/test/baseline--015.npz
+ create mode 100644 phase6/results/batches/test/baseline--016.json
+ create mode 100644 phase6/results/batches/test/baseline--016.npz
+ create mode 100644 phase6/results/batches/test/baseline--017.json
+ create mode 100644 phase6/results/batches/test/baseline--017.npz
+{"stage": "test-baseline-36", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 36, "verification": 6}, "at": "2026-11-04T12:58:53.226812+00:00"}
+[phase6/nemoswitch-authority efd6823] NemoSwitch checkpoint test-baseline-48
+ 16 files changed, 5753 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/test/baseline--018.json
+ create mode 100644 phase6/results/batches/test/baseline--018.npz
+ create mode 100644 phase6/results/batches/test/baseline--019.json
+ create mode 100644 phase6/results/batches/test/baseline--019.npz
+ create mode 100644 phase6/results/batches/test/baseline--020.json
+ create mode 100644 phase6/results/batches/test/baseline--020.npz
+ create mode 100644 phase6/results/batches/test/baseline--021.json
+ create mode 100644 phase6/results/batches/test/baseline--021.npz
+ create mode 100644 phase6/results/batches/test/baseline--022.json
+ create mode 100644 phase6/results/batches/test/baseline--022.npz
+ create mode 100644 phase6/results/batches/test/baseline--023.json
+ create mode 100644 phase6/results/batches/test/baseline--023.npz
+{"stage": "test-baseline-48", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 48, "verification": 6}, "at": "2026-11-04T13:02:40.431120+00:00"}
+[phase6/nemoswitch-authority 40faf77] NemoSwitch checkpoint test-baseline-60
+ 16 files changed, 5771 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/test/baseline--024.json
+ create mode 100644 phase6/results/batches/test/baseline--024.npz
+ create mode 100644 phase6/results/batches/test/baseline--025.json
+ create mode 100644 phase6/results/batches/test/baseline--025.npz
+ create mode 100644 phase6/results/batches/test/baseline--026.json
+ create mode 100644 phase6/results/batches/test/baseline--026.npz
+ create mode 100644 phase6/results/batches/test/baseline--027.json
+ create mode 100644 phase6/results/batches/test/baseline--027.npz
+ create mode 100644 phase6/results/batches/test/baseline--028.json
+ create mode 100644 phase6/results/batches/test/baseline--028.npz
+ create mode 100644 phase6/results/batches/test/baseline--029.json
+ create mode 100644 phase6/results/batches/test/baseline--029.npz
+{"stage": "test-baseline-60", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 60, "verification": 6}, "at": "2026-11-04T13:06:20.204777+00:00"}
+[phase6/nemoswitch-authority 79707ed] NemoSwitch checkpoint test-baseline-72
+ 16 files changed, 5801 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/test/baseline--030.json
+ create mode 100644 phase6/results/batches/test/baseline--030.npz
+ create mode 100644 phase6/results/batches/test/baseline--031.json
+ create mode 100644 phase6/results/batches/test/baseline--031.npz
+ create mode 100644 phase6/results/batches/test/baseline--032.json
+ create mode 100644 phase6/results/batches/test/baseline--032.npz
+ create mode 100644 phase6/results/batches/test/baseline--033.json
+ create mode 100644 phase6/results/batches/test/baseline--033.npz
+ create mode 100644 phase6/results/batches/test/baseline--034.json
+ create mode 100644 phase6/results/batches/test/baseline--034.npz
+ create mode 100644 phase6/results/batches/test/baseline--035.json
+ create mode 100644 phase6/results/batches/test/baseline--035.npz
+{"stage": "test-baseline-72", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 72, "verification": 6}, "at": "2026-11-04T13:10:08.939424+00:00"}
+[phase6/nemoswitch-authority c48d716] NemoSwitch checkpoint test-baseline-84
+ 16 files changed, 5801 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/test/baseline--036.json
+ create mode 100644 phase6/results/batches/test/baseline--036.npz
+ create mode 100644 phase6/results/batches/test/baseline--037.json
+ create mode 100644 phase6/results/batches/test/baseline--037.npz
+ create mode 100644 phase6/results/batches/test/baseline--038.json
+ create mode 100644 phase6/results/batches/test/baseline--038.npz
+ create mode 100644 phase6/results/batches/test/baseline--039.json
+ create mode 100644 phase6/results/batches/test/baseline--039.npz
+ create mode 100644 phase6/results/batches/test/baseline--040.json
+ create mode 100644 phase6/results/batches/test/baseline--040.npz
+ create mode 100644 phase6/results/batches/test/baseline--041.json
+ create mode 100644 phase6/results/batches/test/baseline--041.npz
+{"stage": "test-baseline-84", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 84, "verification": 6}, "at": "2026-11-04T13:14:06.593925+00:00"}
+[phase6/nemoswitch-authority 266ff8b] NemoSwitch checkpoint test-baseline-96
+ 16 files changed, 5885 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/test/baseline--042.json
+ create mode 100644 phase6/results/batches/test/baseline--042.npz
+ create mode 100644 phase6/results/batches/test/baseline--043.json
+ create mode 100644 phase6/results/batches/test/baseline--043.npz
+ create mode 100644 phase6/results/batches/test/baseline--044.json
+ create mode 100644 phase6/results/batches/test/baseline--044.npz
+ create mode 100644 phase6/results/batches/test/baseline--045.json
+ create mode 100644 phase6/results/batches/test/baseline--045.npz
+ create mode 100644 phase6/results/batches/test/baseline--046.json
+ create mode 100644 phase6/results/batches/test/baseline--046.npz
+ create mode 100644 phase6/results/batches/test/baseline--047.json
+ create mode 100644 phase6/results/batches/test/baseline--047.npz
+{"stage": "test-baseline-96", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 96, "verification": 6}, "at": "2026-11-04T13:18:11.792840+00:00"}
+[phase6/nemoswitch-authority ef6db16] NemoSwitch checkpoint test-baseline-108
+ 16 files changed, 5753 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/test/baseline--048.json
+ create mode 100644 phase6/results/batches/test/baseline--048.npz
+ create mode 100644 phase6/results/batches/test/baseline--049.json
+ create mode 100644 phase6/results/batches/test/baseline--049.npz
+ create mode 100644 phase6/results/batches/test/baseline--050.json
+ create mode 100644 phase6/results/batches/test/baseline--050.npz
+ create mode 100644 phase6/results/batches/test/baseline--051.json
+ create mode 100644 phase6/results/batches/test/baseline--051.npz
+ create mode 100644 phase6/results/batches/test/baseline--052.json
+ create mode 100644 phase6/results/batches/test/baseline--052.npz
+ create mode 100644 phase6/results/batches/test/baseline--053.json
+ create mode 100644 phase6/results/batches/test/baseline--053.npz
+{"stage": "test-baseline-108", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 108, "verification": 6}, "at": "2026-11-04T13:22:04.284259+00:00"}
+[phase6/nemoswitch-authority 899202d] NemoSwitch checkpoint test-baseline-120
+ 16 files changed, 5753 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/test/baseline--054.json
+ create mode 100644 phase6/results/batches/test/baseline--054.npz
+ create mode 100644 phase6/results/batches/test/baseline--055.json
+ create mode 100644 phase6/results/batches/test/baseline--055.npz
+ create mode 100644 phase6/results/batches/test/baseline--056.json
+ create mode 100644 phase6/results/batches/test/baseline--056.npz
+ create mode 100644 phase6/results/batches/test/baseline--057.json
+ create mode 100644 phase6/results/batches/test/baseline--057.npz
+ create mode 100644 phase6/results/batches/test/baseline--058.json
+ create mode 100644 phase6/results/batches/test/baseline--058.npz
+ create mode 100644 phase6/results/batches/test/baseline--059.json
+ create mode 100644 phase6/results/batches/test/baseline--059.npz
+{"stage": "test-baseline-120", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 120, "verification": 6}, "at": "2026-11-04T13:25:46.568654+00:00"}
+[phase6/nemoswitch-authority c4c7576] NemoSwitch checkpoint test-baseline-132
+ 16 files changed, 5780 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/test/baseline--060.json
+ create mode 100644 phase6/results/batches/test/baseline--060.npz
+ create mode 100644 phase6/results/batches/test/baseline--061.json
+ create mode 100644 phase6/results/batches/test/baseline--061.npz
+ create mode 100644 phase6/results/batches/test/baseline--062.json
+ create mode 100644 phase6/results/batches/test/baseline--062.npz
+ create mode 100644 phase6/results/batches/test/baseline--063.json
+ create mode 100644 phase6/results/batches/test/baseline--063.npz
+ create mode 100644 phase6/results/batches/test/baseline--064.json
+ create mode 100644 phase6/results/batches/test/baseline--064.npz
+ create mode 100644 phase6/results/batches/test/baseline--065.json
+ create mode 100644 phase6/results/batches/test/baseline--065.npz
+{"stage": "test-baseline-132", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 132, "verification": 6}, "at": "2026-11-04T13:29:50.321707+00:00"}
+[phase6/nemoswitch-authority 71b4144] NemoSwitch checkpoint test-baseline-144
+ 16 files changed, 5804 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/test/baseline--066.json
+ create mode 100644 phase6/results/batches/test/baseline--066.npz
+ create mode 100644 phase6/results/batches/test/baseline--067.json
+ create mode 100644 phase6/results/batches/test/baseline--067.npz
+ create mode 100644 phase6/results/batches/test/baseline--068.json
+ create mode 100644 phase6/results/batches/test/baseline--068.npz
+ create mode 100644 phase6/results/batches/test/baseline--069.json
+ create mode 100644 phase6/results/batches/test/baseline--069.npz
+ create mode 100644 phase6/results/batches/test/baseline--070.json
+ create mode 100644 phase6/results/batches/test/baseline--070.npz
+ create mode 100644 phase6/results/batches/test/baseline--071.json
+ create mode 100644 phase6/results/batches/test/baseline--071.npz
+{"stage": "test-baseline-144", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 144, "verification": 6}, "at": "2026-11-04T13:33:34.643282+00:00"}
+[phase6/nemoswitch-authority b45e37e] NemoSwitch checkpoint test-zero-12
+ 16 files changed, 6053 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/test/zero--000.json
+ create mode 100644 phase6/results/batches/test/zero--000.npz
+ create mode 100644 phase6/results/batches/test/zero--001.json
+ create mode 100644 phase6/results/batches/test/zero--001.npz
+ create mode 100644 phase6/results/batches/test/zero--002.json
+ create mode 100644 phase6/results/batches/test/zero--002.npz
+ create mode 100644 phase6/results/batches/test/zero--003.json
+ create mode 100644 phase6/results/batches/test/zero--003.npz
+ create mode 100644 phase6/results/batches/test/zero--004.json
+ create mode 100644 phase6/results/batches/test/zero--004.npz
+ create mode 100644 phase6/results/batches/test/zero--005.json
+ create mode 100644 phase6/results/batches/test/zero--005.npz
+{"stage": "test-zero-12", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 156, "verification": 6}, "at": "2026-11-04T13:37:26.833537+00:00"}
+[phase6/nemoswitch-authority 456beae] NemoSwitch checkpoint test-zero-24
+ 16 files changed, 6037 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/test/zero--006.json
+ create mode 100644 phase6/results/batches/test/zero--006.npz
+ create mode 100644 phase6/results/batches/test/zero--007.json
+ create mode 100644 phase6/results/batches/test/zero--007.npz
+ create mode 100644 phase6/results/batches/test/zero--008.json
+ create mode 100644 phase6/results/batches/test/zero--008.npz
+ create mode 100644 phase6/results/batches/test/zero--009.json
+ create mode 100644 phase6/results/batches/test/zero--009.npz
+ create mode 100644 phase6/results/batches/test/zero--010.json
+ create mode 100644 phase6/results/batches/test/zero--010.npz
+ create mode 100644 phase6/results/batches/test/zero--011.json
+ create mode 100644 phase6/results/batches/test/zero--011.npz
+{"stage": "test-zero-24", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 168, "verification": 6}, "at": "2026-11-04T13:41:14.630475+00:00"}
+[phase6/nemoswitch-authority 3e5bd1f] NemoSwitch checkpoint test-zero-36
+ 16 files changed, 6022 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/test/zero--012.json
+ create mode 100644 phase6/results/batches/test/zero--012.npz
+ create mode 100644 phase6/results/batches/test/zero--013.json
+ create mode 100644 phase6/results/batches/test/zero--013.npz
+ create mode 100644 phase6/results/batches/test/zero--014.json
+ create mode 100644 phase6/results/batches/test/zero--014.npz
+ create mode 100644 phase6/results/batches/test/zero--015.json
+ create mode 100644 phase6/results/batches/test/zero--015.npz
+ create mode 100644 phase6/results/batches/test/zero--016.json
+ create mode 100644 phase6/results/batches/test/zero--016.npz
+ create mode 100644 phase6/results/batches/test/zero--017.json
+ create mode 100644 phase6/results/batches/test/zero--017.npz
+{"stage": "test-zero-36", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 180, "verification": 6}, "at": "2026-11-04T13:45:07.770801+00:00"}
+[phase6/nemoswitch-authority 531a737] NemoSwitch checkpoint test-zero-48
+ 16 files changed, 5909 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/test/zero--018.json
+ create mode 100644 phase6/results/batches/test/zero--018.npz
+ create mode 100644 phase6/results/batches/test/zero--019.json
+ create mode 100644 phase6/results/batches/test/zero--019.npz
+ create mode 100644 phase6/results/batches/test/zero--020.json
+ create mode 100644 phase6/results/batches/test/zero--020.npz
+ create mode 100644 phase6/results/batches/test/zero--021.json
+ create mode 100644 phase6/results/batches/test/zero--021.npz
+ create mode 100644 phase6/results/batches/test/zero--022.json
+ create mode 100644 phase6/results/batches/test/zero--022.npz
+ create mode 100644 phase6/results/batches/test/zero--023.json
+ create mode 100644 phase6/results/batches/test/zero--023.npz
+{"stage": "test-zero-48", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 192, "verification": 6}, "at": "2026-11-04T13:49:03.946662+00:00"}
+[phase6/nemoswitch-authority 0cd0d6c] NemoSwitch checkpoint test-zero-60
+ 16 files changed, 5927 insertions(+), 6 deletions(-)
+ create mode 100644 phase6/results/batches/test/zero--024.json
+ create mode 100644 phase6/results/batches/test/zero--024.npz
+ create mode 100644 phase6/results/batches/test/zero--025.json
+ create mode 100644 phase6/results/batches/test/zero--025.npz
+ create mode 100644 phase6/results/batches/test/zero--026.json
+ create mode 100644 phase6/results/batches/test/zero--026.npz
+ create mode 100644 phase6/results/batches/test/zero--027.json
+ create mode 100644 phase6/results/batches/test/zero--027.npz
+ create mode 100644 phase6/results/batches/test/zero--028.json
+ create mode 100644 phase6/results/batches/test/zero--028.npz
+ create mode 100644 phase6/results/batches/test/zero--029.json
+ create mode 100644 phase6/results/batches/test/zero--029.npz
+{"stage": "test-zero-60", "counts": {"training": 48, "screen": 306, "validation": 252, "test": 204, "verification": 6}, "at": "2026-11-04T13:52:54.259569+00:00"}

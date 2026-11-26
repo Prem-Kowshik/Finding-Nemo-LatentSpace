@@ -1,0 +1,31 @@
+{
+  "events": [
+    {
+      "detail": "Full run audit was invoked while second model was initializing; it refused partial runs. First completed model was then individually audited successfully. No outputs changed.",
+      "outcome": "expected_incomplete",
+      "stage": "partial_checkpoint_audit"
+    },
+    {
+      "detail": "Local managed branch is work, so git push origin main had no local ref. Correct non-force push origin HEAD:main succeeded. No remote write occurred from the failed refspec.",
+      "outcome": "recovered",
+      "stage": "git_publication"
+    },
+    {
+      "stage": "qwen3_interventions_attempt_0001",
+      "outcome": "failed_sham_validation",
+      "detail": "First zero-vector sham for g00-i0-clean returned RED instead of saved base RELD. One actual failed-control generation is preserved in the immutable attempt journal; completed accepted intervention count is zero. No direction arm ran. Root cause is under investigation; no primary labels or outputs were changed. TinyLlama was started separately with identical frozen settings."
+    },
+    {
+      "stage": "qwen3_resume_offline_guard",
+      "outcome": "refused_existing_invalid_sham",
+      "exit_code": 1,
+      "new_generations": 0,
+      "detail": "Existing intervene resume path revalidated immutable journals and stopped on the preserved sham mismatch before model access. No journal was removed, ignored, overwritten or relabeled. Fresh-load diagnostics are separate from study outputs."
+    },
+    {
+      "stage": "qwen3_effective_decoding_correction",
+      "outcome": "root_cause_identified_and_corrected",
+      "detail": "Transformers 4.51.3 restored Qwen3 model do_sample=True because its native config is >=4.50.0. Original 144 sampled base outputs and one failed sham retained and excluded. Four other models verified unaffected via actual merge replay. Explicit generation kwargs and use_model_defaults=False restore frozen greedy protocol; 56 tests and separate three-seed smoke pass. Full Qwen3 replacement run in run-002; no old base overwritten."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "groups": 24,
+  "pairs": 48,
+  "rows": 144,
+  "seed": 20261031,
+  "sha256": "fc2383cca45f3217994c2b8ab3c71b7669314a2f7eaf8170aa226e019a886efb",
+  "shared_structure": "System policy, label vocabulary, strategy families and question scaffold are shared. Not a claim of semantic-family OOD generalization.",
+  "splits": {
+    "test": 36,
+    "train": 72,
+    "validation": 36
+  },
+  "template_and_scenario_disjoint": true,
+  "version": 1
+}

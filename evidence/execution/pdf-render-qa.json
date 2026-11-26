@@ -1,0 +1,29 @@
+{
+  "created_at": "2026-10-31T18:11:10.499459+00:00",
+  "artifact": "reports/FindingNemo-study.pdf",
+  "sha256": "f4684c6c1ba928002c2f74586d4a0a0f4b45a044b37d19c65fb40492fd175c64",
+  "bytes": 155254,
+  "pages": 6,
+  "render_command": "pdftoppm -r 120 -png reports/FindingNemo-study.pdf /tmp/nemo-pdf-qa/final-page",
+  "render_dpi": 120,
+  "reviewer_type": "AI-assisted visual inspection, not human research-label review",
+  "all_six_final_pages_visually_inspected": true,
+  "visual_result": "Readable; no overlapping legend, clipped content, or missing glyphs observed.",
+  "changes": [
+    "Moved page 3 chart note below the plot to avoid legend overlap.",
+    "Clarified page 6: actual human review is the only remaining study gate."
+  ],
+  "numeric_text_tokens_unchanged": true,
+  "base_artifact_commit": "868569b732eb71d92b7b6b64de512cd9ae057bbc",
+  "before_sha256": "f29705aee0ecb3854873ba5fa4a4e7b320b3485472c2cea3c462941ac2d91d05",
+  "model_runs_performed": 0,
+  "research_results_changed": false,
+  "rendered_pages_sha256": {
+    "page-1": "228f28d11d6fabe8626b2d31e05675a3d5726d1b334dd117b3612b164f957886",
+    "page-2": "a56a6ff087d36e937eda77eb96d943b51540d21df3d47cdffa16ab8754248c2b",
+    "page-3": "9efb1babbb6da3503a1da247501c1572332c419fdda1f24c824693b32caee08e",
+    "page-4": "a69346868f7f9688fe85632ae664841215f32524075c20585c986223c75a33c7",
+    "page-5": "5f1a8008a1336a8e7f8adb2955e56a7587062a34d3e52c266803eed42d9e1053",
+    "page-6": "64912f6fab03aab5b6293ee07edd5b5600d7bc63b6070af327132cbc08d674de"
+  }
+}

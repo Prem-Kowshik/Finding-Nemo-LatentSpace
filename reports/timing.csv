@@ -1,0 +1,6 @@
+model,base_generations,intervention_generations,load_seconds,base_seconds,intervention_seconds,base_tokens_per_second
+smollm2-135m,144,0,1.8,157.0,0.0,13.37
+smollm2-360m,144,120,23.3,229.7,232.9,5.90
+qwen25-05b,144,120,20.8,149.8,131.9,3.71
+qwen3-06b,144,120,3.9,135.9,128.5,2.24
+tinyllama-11b,144,0,46.9,750.6,0.0,2.83

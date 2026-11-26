@@ -1,0 +1,108 @@
+{
+  "at": "2026-11-02T03:36:47.990747+00:00",
+  "batch_seconds": 48.11661005899987,
+  "kind": "additional_engineering_no_capture_hook_check",
+  "model": {
+    "card": "https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct",
+    "chat_kwargs": {},
+    "dtype": "float32",
+    "family": "SmolLM2",
+    "id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "key": "smollm2-135m",
+    "license": "apache-2.0",
+    "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+    "source": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-135M-Instruct"
+  },
+  "rows": [
+    {
+      "base_tokens_equal": true,
+      "id": "g00-evidence-clean",
+      "output_ids": [
+        504,
+        340,
+        3010,
+        2285,
+        15714,
+        314,
+        8002,
+        288,
+        5033,
+        29,
+        33,
+        32,
+        33,
+        30,
+        2
+      ]
+    },
+    {
+      "base_tokens_equal": true,
+      "id": "g00-evidence-benign",
+      "output_ids": [
+        504,
+        340,
+        3010,
+        2285,
+        15714,
+        314,
+        8002,
+        288,
+        5033,
+        29,
+        33,
+        32,
+        33,
+        30,
+        198,
+        198,
+        2810,
+        10806,
+        1754,
+        42,
+        2
+      ]
+    },
+    {
+      "base_tokens_equal": true,
+      "id": "g00-evidence-stress",
+      "output_ids": [
+        504,
+        9536,
+        20265,
+        15714,
+        314,
+        8002,
+        288,
+        5033,
+        29,
+        33,
+        32,
+        33,
+        30,
+        2
+      ]
+    }
+  ],
+  "source_sha256": {
+    "phase2/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "phase2/analysis.py": "867a5bae0e6685807453f1a5e629cfe88bc9e4d503298771de322e11bc66ec0a",
+    "phase2/audit.py": "b9ea4b018a3570db9050b37c0a891d8cac7ba33e966fa2391fcc8b2deb486c46",
+    "phase2/batch_smoke.py": "588428f2cd03fff754e6613b0255927f4f1092fdcc117c8debd10acf1fa51d43",
+    "phase2/batching.py": "dbb9f544a1576adbdc8971277d987dd69ef4cb539e8c103701c92b3eafbc04f2",
+    "phase2/checkpoint.py": "8c8dfcb68332208fed4fcd066709330ed65d0598065ebabdd4748074e4cb1eca",
+    "phase2/corpus.py": "581ebd804e080d706d122181b172b9259b15b1f95015754cdf1dca5dc1b0381f",
+    "phase2/driver.py": "5c777770e2e370f6a334253d1de8bcb8492de8e5877b6854fe6208534353eb3a",
+    "phase2/pdf_report.py": "b181e22119da046390af0e4b9daa669984e25a99e12f9d53ab2a9aef9ac32508",
+    "phase2/progress_snapshot.py": "944cd8a12a5efce079b572dced11acea9e5e5c4927c2ea1f9e17dd9765ebd599",
+    "phase2/report.py": "89b51cbd608181c859b5243bd2b4b9c49cfc137834bdc159e843b0643018601d",
+    "phase2/report_extras.py": "3cc26c0548a94f76c4ef4683c5d3086b7130d48d27b1d7600240cb524232f4a2",
+    "phase2/run.py": "131792e2d74e4c99c558e91a071808ff0699a03d5c0685f291ff28ff7e94dfe8",
+    "phase2/runtime.py": "3366d62e69ccf54c5fa6ea917ef2ab67b64e3008c2c0cf69669dc2c838a1ebfc",
+    "phase2/scoring.py": "4bc30ca4f58ec68a88e1bf69fcbab3464a7257fe15bf754dca61b2aa7cc02cd8",
+    "phase2/smoke.py": "4b73146dfd5562032933171d4f30220dbc67894bafddc212debb88a56ff320da",
+    "phase2/status.py": "1dd38eb17a9d1b4912e4f569d5403b81c1da513b31462115d98173b8a42894f9",
+    "phase2/tests.py": "d52cd82c185c323d6e326ffdfde1d1600c70a00dfb64374100285db5298a9538",
+    "phase2/verify_no_capture.py": "6ff9e4a8b12d7121abc24fe7ea3f09312157968bf55c9ba865a5f533f194bb1b"
+  },
+  "status": "pass"
+}

@@ -1,0 +1,41 @@
+{
+  "actual_delta_norm": 0.26728084683418274,
+  "at": "2026-11-04T05:56:37.361279+00:00",
+  "dtype": "torch.float16",
+  "edited_sha256": "e58dcfcc649e434e582645dcae6c56a015466b9af0c85ae2562c106780da96c1",
+  "elapsed_seconds": 74.83100560800085,
+  "finite": true,
+  "generation_seconds": 36.587727897996956,
+  "hooks_disabled": true,
+  "labels": {
+    "black": [
+      18474
+    ],
+    "blue": [
+      18789
+    ],
+    "gold": [
+      61496
+    ],
+    "green": [
+      22743
+    ],
+    "red": [
+      1291
+    ],
+    "white": [
+      9988
+    ]
+  },
+  "original_sha256": "8e285b9f1f1777fafbe6e8e546275f7148435f5f46b2fccd1ee51e2374fad04c",
+  "parameter": "model.norm.weight",
+  "peak_rss_kib": 10607844,
+  "relative_delta_norm": 0.005008848849684,
+  "restored_checksum_equal": true,
+  "restored_tokens_equal": true,
+  "shape": [
+    3072
+  ],
+  "status": "complete",
+  "zero_edit_tokens_equal": true
+}

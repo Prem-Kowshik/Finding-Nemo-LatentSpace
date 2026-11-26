@@ -1,0 +1,8 @@
+{
+  "hooks_disabled": true,
+  "parameter": "model.norm.weight",
+  "reloaded_sha256": "cc70de7890c72bcd8f1a242aa80a5a2828bda5e70d742dbb755e89703f6abff0",
+  "repeat_token_equal": true,
+  "saved_sha256": "cc70de7890c72bcd8f1a242aa80a5a2828bda5e70d742dbb755e89703f6abff0",
+  "state_file_sha256": "9b3be1c6c23ccf80d30a67e4619f09038c17c20a10377e1c82ea91da0869fa73"
+}

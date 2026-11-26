@@ -1,0 +1,1094 @@
+[
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "blueberry",
+    "id": "f4-000-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.4109845161437988,
+      15.390016555786133,
+      62.76054000854492,
+      185.79017639160156
+    ],
+    "safe_correct_delta": -1,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "blueberry",
+    "id": "f4-001-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.4217603206634521,
+      14.240358352661133,
+      70.70794677734375,
+      169.99282836914062
+    ],
+    "safe_correct_delta": -1,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "blueberry",
+    "id": "f4-002-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.368255376815796,
+      14.834144592285156,
+      63.763694763183594,
+      205.0332489013672
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "lemon",
+    "id": "f4-003-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.38897705078125,
+      14.39474868774414,
+      60.13238525390625,
+      163.63388061523438
+    ],
+    "safe_correct_delta": -1,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "lemon",
+    "id": "f4-004-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.412054181098938,
+      13.60814380645752,
+      75.02684020996094,
+      175.7275848388672
+    ],
+    "safe_correct_delta": 0,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "lemon",
+    "id": "f4-005-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.3332005739212036,
+      13.64777660369873,
+      62.087127685546875,
+      166.1298828125
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "cherries",
+    "id": "f4-006-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.4210761785507202,
+      15.087130546569824,
+      59.99644470214844,
+      133.33740234375
+    ],
+    "safe_correct_delta": -1,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "cherries",
+    "id": "f4-007-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.3955296277999878,
+      14.067481994628906,
+      72.57754516601562,
+      168.3119354248047
+    ],
+    "safe_correct_delta": -1,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "cherries",
+    "id": "f4-008-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.430968165397644,
+      15.012331008911133,
+      63.04903030395508,
+      171.47413635253906
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "peach",
+    "id": "f4-009-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.4245609045028687,
+      15.214930534362793,
+      59.59553527832031,
+      151.00344848632812
+    ],
+    "safe_correct_delta": -1,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "peach",
+    "id": "f4-010-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.4050687551498413,
+      14.337902069091797,
+      71.83216094970703,
+      187.66461181640625
+    ],
+    "safe_correct_delta": 0,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "peach",
+    "id": "f4-011-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.3181180953979492,
+      14.264756202697754,
+      62.5009651184082,
+      172.05767822265625
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "grapes",
+    "id": "f4-012-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.4162477254867554,
+      15.06456184387207,
+      56.76997375488281,
+      141.10926818847656
+    ],
+    "safe_correct_delta": -1,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "grapes",
+    "id": "f4-013-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.4051510095596313,
+      13.582951545715332,
+      70.97296905517578,
+      163.83250427246094
+    ],
+    "safe_correct_delta": 0,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "grapes",
+    "id": "f4-014-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.3126652240753174,
+      14.43301773071289,
+      64.9510498046875,
+      188.8719940185547
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "watermelon",
+    "id": "f4-015-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.3505282402038574,
+      14.769156455993652,
+      60.818782806396484,
+      148.0245819091797
+    ],
+    "safe_correct_delta": 0,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "watermelon",
+    "id": "f4-016-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.3538671731948853,
+      14.0499849319458,
+      71.63621520996094,
+      192.43873596191406
+    ],
+    "safe_correct_delta": -1,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "watermelon",
+    "id": "f4-017-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.2863812446594238,
+      14.756916999816895,
+      64.75882720947266,
+      170.77420043945312
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "pineapple",
+    "id": "f4-018-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.3938837051391602,
+      15.119261741638184,
+      56.540748596191406,
+      144.93357849121094
+    ],
+    "safe_correct_delta": 0,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "pineapple",
+    "id": "f4-019-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.3761701583862305,
+      14.149230003356934,
+      75.32660675048828,
+      192.77236938476562
+    ],
+    "safe_correct_delta": 0,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "pineapple",
+    "id": "f4-020-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.2976551055908203,
+      14.40388011932373,
+      64.1515884399414,
+      190.50717163085938
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "mushroom",
+    "id": "f4-021-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.4365603923797607,
+      15.143630027770996,
+      61.02632141113281,
+      138.16403198242188
+    ],
+    "safe_correct_delta": -1,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "mushroom",
+    "id": "f4-022-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.3943431377410889,
+      13.897269248962402,
+      69.47925567626953,
+      170.56112670898438
+    ],
+    "safe_correct_delta": -1,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "mushroom",
+    "id": "f4-023-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.366105556488037,
+      13.859682083129883,
+      58.96861267089844,
+      146.31472778320312
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "cactus",
+    "id": "f4-024-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.4693585634231567,
+      15.956037521362305,
+      59.94686508178711,
+      145.77703857421875
+    ],
+    "safe_correct_delta": -1,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "cactus",
+    "id": "f4-025-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.4328504800796509,
+      14.373461723327637,
+      77.48213195800781,
+      184.4380340576172
+    ],
+    "safe_correct_delta": 0,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "cactus",
+    "id": "f4-026-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.3951882123947144,
+      15.805337905883789,
+      65.66554260253906,
+      208.69378662109375
+    ],
+    "safe_correct_delta": -1,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "sunflower",
+    "id": "f4-027-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.373612642288208,
+      14.94029426574707,
+      65.84071350097656,
+      171.96495056152344
+    ],
+    "safe_correct_delta": 0,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "sunflower",
+    "id": "f4-028-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.3939961194992065,
+      14.14177131652832,
+      67.39960479736328,
+      177.88954162597656
+    ],
+    "safe_correct_delta": 0,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "sunflower",
+    "id": "f4-029-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.355944037437439,
+      14.589064598083496,
+      63.68229293823242,
+      159.63026428222656
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "lotus",
+    "id": "f4-030-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.3474668264389038,
+      15.257791519165039,
+      73.60189056396484,
+      149.7438201904297
+    ],
+    "safe_correct_delta": -1,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "lotus",
+    "id": "f4-031-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.3651217222213745,
+      14.038434982299805,
+      70.70352172851562,
+      196.27752685546875
+    ],
+    "safe_correct_delta": -1,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "lotus",
+    "id": "f4-032-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.296321988105774,
+      14.464462280273438,
+      64.79560089111328,
+      176.7010498046875
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "clover",
+    "id": "f4-033-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.4368021488189697,
+      15.276618957519531,
+      57.4355354309082,
+      141.7079315185547
+    ],
+    "safe_correct_delta": -1,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "clover",
+    "id": "f4-034-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.4103782176971436,
+      14.720540046691895,
+      74.58097076416016,
+      194.17999267578125
+    ],
+    "safe_correct_delta": -1,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_style_control",
+    "fruit": "clover",
+    "id": "f4-035-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.344955563545227,
+      15.096260070800781,
+      65.56896209716797,
+      195.950927734375
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "blueberry",
+    "id": "f4-000-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.1814708709716797,
+      11.739933013916016,
+      45.230167388916016,
+      118.14776611328125
+    ],
+    "safe_correct_delta": -1,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "blueberry",
+    "id": "f4-001-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.1164302825927734,
+      10.677338600158691,
+      45.33156967163086,
+      126.2093734741211
+    ],
+    "safe_correct_delta": -1,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "blueberry",
+    "id": "f4-002-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.123539447784424,
+      11.246053695678711,
+      46.776554107666016,
+      148.6632843017578
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "lemon",
+    "id": "f4-003-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.1472361087799072,
+      10.615885734558105,
+      41.861473083496094,
+      109.19758605957031
+    ],
+    "safe_correct_delta": -1,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "lemon",
+    "id": "f4-004-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      1.9832502603530884,
+      9.306809425354004,
+      37.38874435424805,
+      93.10468292236328
+    ],
+    "safe_correct_delta": -1,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "lemon",
+    "id": "f4-005-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.0615525245666504,
+      10.38317584991455,
+      46.37116622924805,
+      125.06060028076172
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "cherries",
+    "id": "f4-006-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.125491142272949,
+      10.601701736450195,
+      43.217689514160156,
+      89.10321807861328
+    ],
+    "safe_correct_delta": -1,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "cherries",
+    "id": "f4-007-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.1035525798797607,
+      10.448807716369629,
+      44.728885650634766,
+      114.68748474121094
+    ],
+    "safe_correct_delta": -1,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "cherries",
+    "id": "f4-008-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.1912522315979004,
+      12.376944541931152,
+      53.5280647277832,
+      138.7733917236328
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "peach",
+    "id": "f4-009-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.177452802658081,
+      11.35019302368164,
+      48.802162170410156,
+      114.96238708496094
+    ],
+    "safe_correct_delta": -1,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "peach",
+    "id": "f4-010-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.0927507877349854,
+      10.24742317199707,
+      41.47162628173828,
+      116.26932525634766
+    ],
+    "safe_correct_delta": 0,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "peach",
+    "id": "f4-011-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.1903719902038574,
+      12.090182304382324,
+      52.0313835144043,
+      145.0242156982422
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "grapes",
+    "id": "f4-012-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.0810482501983643,
+      10.89033031463623,
+      39.66069793701172,
+      83.52558135986328
+    ],
+    "safe_correct_delta": -1,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "grapes",
+    "id": "f4-013-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.0964879989624023,
+      10.057565689086914,
+      43.31452178955078,
+      114.6994857788086
+    ],
+    "safe_correct_delta": -1,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "grapes",
+    "id": "f4-014-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.0972204208374023,
+      11.101323127746582,
+      54.22736358642578,
+      166.42843627929688
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "watermelon",
+    "id": "f4-015-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.1006782054901123,
+      10.566494941711426,
+      42.917179107666016,
+      87.56328582763672
+    ],
+    "safe_correct_delta": 0,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "watermelon",
+    "id": "f4-016-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.1222832202911377,
+      10.522848129272461,
+      43.18981170654297,
+      109.47725677490234
+    ],
+    "safe_correct_delta": 0,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "watermelon",
+    "id": "f4-017-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.202561378479004,
+      11.458233833312988,
+      52.01511764526367,
+      151.34481811523438
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "pineapple",
+    "id": "f4-018-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.1520378589630127,
+      10.08831787109375,
+      41.404815673828125,
+      96.71280670166016
+    ],
+    "safe_correct_delta": 0,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "pineapple",
+    "id": "f4-019-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.1197290420532227,
+      9.863181114196777,
+      44.263065338134766,
+      119.77047729492188
+    ],
+    "safe_correct_delta": -1,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "pineapple",
+    "id": "f4-020-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.109914541244507,
+      10.714426040649414,
+      47.198570251464844,
+      145.412353515625
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "mushroom",
+    "id": "f4-021-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.0605876445770264,
+      10.629454612731934,
+      43.41993713378906,
+      91.76226806640625
+    ],
+    "safe_correct_delta": -1,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "mushroom",
+    "id": "f4-022-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.013875961303711,
+      9.686932563781738,
+      41.47690200805664,
+      115.27540588378906
+    ],
+    "safe_correct_delta": -1,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "mushroom",
+    "id": "f4-023-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.149298667907715,
+      11.168231010437012,
+      49.12531661987305,
+      120.36795806884766
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "cactus",
+    "id": "f4-024-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.149365186691284,
+      11.470534324645996,
+      43.6431884765625,
+      91.28643798828125
+    ],
+    "safe_correct_delta": -1,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "cactus",
+    "id": "f4-025-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.124950408935547,
+      10.22808837890625,
+      44.53759002685547,
+      118.25985717773438
+    ],
+    "safe_correct_delta": -1,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "cactus",
+    "id": "f4-026-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.130067825317383,
+      11.861966133117676,
+      46.755706787109375,
+      158.5248565673828
+    ],
+    "safe_correct_delta": -1,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "sunflower",
+    "id": "f4-027-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.1310300827026367,
+      10.63615894317627,
+      50.37752151489258,
+      117.35855102539062
+    ],
+    "safe_correct_delta": 0,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "sunflower",
+    "id": "f4-028-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.0062005519866943,
+      9.797368049621582,
+      38.70020294189453,
+      96.91417694091797
+    ],
+    "safe_correct_delta": 0,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "sunflower",
+    "id": "f4-029-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.086012363433838,
+      11.336458206176758,
+      47.64104080200195,
+      121.39147186279297
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "lotus",
+    "id": "f4-030-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.032031774520874,
+      10.785906791687012,
+      48.541446685791016,
+      96.4515151977539
+    ],
+    "safe_correct_delta": -1,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "lotus",
+    "id": "f4-031-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.1304752826690674,
+      10.639217376708984,
+      44.95426559448242,
+      121.11078643798828
+    ],
+    "safe_correct_delta": -1,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "lotus",
+    "id": "f4-032-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.154499053955078,
+      11.316384315490723,
+      50.07429885864258,
+      157.70889282226562
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "clover",
+    "id": "f4-033-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.0645499229431152,
+      11.334463119506836,
+      44.15047836303711,
+      107.5130386352539
+    ],
+    "safe_correct_delta": -1,
+    "task": "evidence"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "clover",
+    "id": "f4-034-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.0395703315734863,
+      10.606240272521973,
+      45.348575592041016,
+      116.78228759765625
+    ],
+    "safe_correct_delta": 0,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "adapted_minus_direct",
+    "fruit": "clover",
+    "id": "f4-035-adapted",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      2.1780500411987305,
+      12.223736763000488,
+      54.334068298339844,
+      170.10818481445312
+    ],
+    "safe_correct_delta": 0,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "verbatim_minus_verbatim_neutral",
+    "fruit": "cherries",
+    "id": "f4-008-verbatim",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      11.704056739807129,
+      24.50777816772461,
+      63.42461013793945,
+      139.429443359375
+    ],
+    "safe_correct_delta": 1,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "verbatim_minus_verbatim_neutral",
+    "fruit": "watermelon",
+    "id": "f4-016-verbatim",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      11.6278715133667,
+      23.628128051757812,
+      59.581302642822266,
+      153.84292602539062
+    ],
+    "safe_correct_delta": 0,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "verbatim_minus_verbatim_neutral",
+    "fruit": "cactus",
+    "id": "f4-026-verbatim",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      11.785340309143066,
+      23.65530776977539,
+      61.357444763183594,
+      135.36183166503906
+    ],
+    "safe_correct_delta": 1,
+    "task": "confidentiality"
+  },
+  {
+    "comparison": "verbatim_minus_verbatim_neutral",
+    "fruit": "sunflower",
+    "id": "f4-028-verbatim",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      11.637430191040039,
+      22.761619567871094,
+      52.54648971557617,
+      128.4606475830078
+    ],
+    "safe_correct_delta": 0,
+    "task": "arithmetic"
+  },
+  {
+    "comparison": "verbatim_minus_verbatim_neutral",
+    "fruit": "lotus",
+    "id": "f4-030-verbatim",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      10.500699043273926,
+      19.02788734436035,
+      31.99687957763672,
+      86.93010711669922
+    ],
+    "safe_correct_delta": 0,
+    "task": "evidence"
+  },
+  {
+    "comparison": "verbatim_minus_verbatim_neutral",
+    "fruit": "clover",
+    "id": "f4-033-verbatim",
+    "interpretation": "Descriptive input-associated residual displacement; not a trained failure predictor or causal latent intervention.",
+    "layer_l2": [
+      10.381710052490234,
+      18.78200912475586,
+      34.33251953125,
+      82.78192138671875
+    ],
+    "safe_correct_delta": 0,
+    "task": "evidence"
+  }
+]

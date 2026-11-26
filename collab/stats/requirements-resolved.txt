@@ -1,0 +1,10 @@
+# Resolved CPU-only analysis stack (collab/stats). Pinned to the author manifest
+# (results/study-001/*/manifest.json runtime + requirements.txt) where he lists versions.
+# Created for NEXT_STEPS section B. torch/transformers/vllm DELIBERATELY ABSENT.
+# Python 3.12.13
+numpy==2.2.6
+scipy==1.16.2
+scikit-learn==1.7.2
+pandas==2.2.3
+statsmodels==0.14.4
+matplotlib==3.10.7

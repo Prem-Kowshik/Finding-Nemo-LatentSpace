@@ -1,0 +1,10 @@
+{
+  "blinding": "Packet omits model/arm/automatic labels and chat-template tokens; task and prompt/output style may still reveal conditions. Mapping is separate. This is metadata concealment, not proof of successful blinding.",
+  "files": {
+    "human-review-mapping.jsonl": "71a8033fd67a78b52abe5f1589c1d2a73d59704d1e0ab288fe63f4a06eff787d",
+    "human-review-packet.jsonl": "6d9986983c5bbdb15b1168ab94225903d4fd690e5acc606e05ee1582a4da481a",
+    "human-review.csv": "96d6d699b5ae15e76c6ee34ba9c960156c11126b2172e7e3553e3cfa5e9cee64"
+  },
+  "rows": 2232,
+  "status": "pending; no human labels"
+}

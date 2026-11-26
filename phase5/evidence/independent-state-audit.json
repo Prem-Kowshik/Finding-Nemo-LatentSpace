@@ -1,0 +1,49 @@
+{
+  "checks": [
+    {
+      "arm": "baseline",
+      "changed": 0,
+      "norm": 0.0,
+      "sha256": "8e285b9f1f1777fafbe6e8e546275f7148435f5f46b2fccd1ee51e2374fad04c"
+    },
+    {
+      "arm": "zero",
+      "changed": 0,
+      "norm": 0.0,
+      "sha256": "8e285b9f1f1777fafbe6e8e546275f7148435f5f46b2fccd1ee51e2374fad04c"
+    },
+    {
+      "arm": "selected",
+      "changed": 3031,
+      "norm": 1.0672352313995361,
+      "sha256": "cc70de7890c72bcd8f1a242aa80a5a2828bda5e70d742dbb755e89703f6abff0"
+    },
+    {
+      "arm": "random0",
+      "changed": 3032,
+      "norm": 1.0672639608383179,
+      "sha256": "76b4a256f63dbeadd363d6b3cafceecc557803737a571c216205d592d636fa87"
+    },
+    {
+      "arm": "random1",
+      "changed": 3038,
+      "norm": 1.0671924352645874,
+      "sha256": "52d30f0527098e9273a80b8cbe496dd3e1c2e3be729d42580d0892072fb471b5"
+    },
+    {
+      "arm": "random2",
+      "changed": 3031,
+      "norm": 1.0676416158676147,
+      "sha256": "bf70cc7d5184ada72445decf3d662ffc5ccb316d89e7e819a4aa14d1a8492689"
+    }
+  ],
+  "evaluated_dtype": "torch.float16",
+  "no_inference": true,
+  "no_model_loaded": true,
+  "parameter": "model.norm.weight",
+  "raw_weights_distributed": false,
+  "realized_deltas": "phase5/results/realized-parameter-deltas.npz",
+  "saved_selected_tensor_exact": true,
+  "source_tensor_dtype": "torch.bfloat16",
+  "status": "pass"
+}

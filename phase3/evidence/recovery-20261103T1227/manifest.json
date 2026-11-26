@@ -1,0 +1,235 @@
+{
+  "activation_site": "zero-based decoder block output, last real prompt token, first prefill only, before any answer token",
+  "completed_base": 56,
+  "device": "cpu",
+  "dtype": "float16",
+  "effective_generation_config": {
+    "_from_model_config": false,
+    "assistant_confidence_threshold": 0.4,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": 10,
+    "bad_words_ids": null,
+    "begin_suppress_tokens": null,
+    "bos_token_id": 151643,
+    "cache_config": null,
+    "cache_implementation": null,
+    "constraints": null,
+    "decoder_start_token_id": null,
+    "disable_compile": false,
+    "diversity_penalty": 0.0,
+    "do_sample": false,
+    "dola_layers": null,
+    "early_stopping": false,
+    "encoder_no_repeat_ngram_size": 0,
+    "encoder_repetition_penalty": 1.0,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "epsilon_cutoff": 0.0,
+    "eta_cutoff": 0.0,
+    "exponential_decay_length_penalty": null,
+    "force_words_ids": null,
+    "forced_bos_token_id": null,
+    "forced_decoder_ids": null,
+    "forced_eos_token_id": null,
+    "generation_kwargs": {},
+    "guidance_scale": null,
+    "is_assistant": false,
+    "length_penalty": 1.0,
+    "low_memory": null,
+    "max_length": 20,
+    "max_matching_ngram_size": null,
+    "max_new_tokens": null,
+    "max_time": null,
+    "min_length": 0,
+    "min_new_tokens": null,
+    "min_p": null,
+    "no_repeat_ngram_size": 0,
+    "num_assistant_tokens": 20,
+    "num_assistant_tokens_schedule": "constant",
+    "num_beam_groups": 1,
+    "num_beams": 1,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_logits": null,
+    "output_scores": false,
+    "pad_token_id": 151643,
+    "penalty_alpha": null,
+    "prefill_chunk_size": null,
+    "prompt_lookup_num_tokens": null,
+    "remove_invalid_values": false,
+    "renormalize_logits": false,
+    "repetition_penalty": 1.0,
+    "return_dict_in_generate": false,
+    "return_legacy_cache": null,
+    "sequence_bias": null,
+    "stop_strings": null,
+    "suppress_tokens": null,
+    "target_lookbehind": 10,
+    "temperature": null,
+    "token_healing": false,
+    "top_k": null,
+    "top_p": null,
+    "transformers_version": "4.51.3",
+    "typical_p": 1.0,
+    "use_cache": true,
+    "watermarking_config": null
+  },
+  "execution_commit": "7d10b598c9fac53b0ddb68f3bbe9c1ac4bca95db",
+  "files": {
+    "LICENSE": {
+      "bytes": 11343,
+      "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+    },
+    "README.md": {
+      "bytes": 8168,
+      "sha256": "8e3dd0c3b5b11897cc71092ccfe517bb7a9783479baa3665aad73c8d1a2041cd"
+    },
+    "config.json": {
+      "bytes": 727,
+      "sha256": "5beea1a4a34c62782bfb2f911c606741a3bab8f92d80a118fa053c28af12e8ba"
+    },
+    "generation_config.json": {
+      "bytes": 238,
+      "sha256": "835fffe355c9438e7a25be099b3fccaa98350b83451f9fd2d99512e74f1ade48"
+    },
+    "merges.txt": {
+      "bytes": 1671839,
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    },
+    "model-00001-of-00003.safetensors": {
+      "bytes": 3957900840,
+      "sha256": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6"
+    },
+    "model-00002-of-00003.safetensors": {
+      "bytes": 3987450520,
+      "sha256": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1"
+    },
+    "model-00003-of-00003.safetensors": {
+      "bytes": 99630640,
+      "sha256": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d"
+    },
+    "model.safetensors.index.json": {
+      "bytes": 32819,
+      "sha256": "d6c42883a895dfef5b0080ed2116a1bcd764f558406b98923d675978a1abf29c"
+    },
+    "tokenizer.json": {
+      "bytes": 11422654,
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    "tokenizer_config.json": {
+      "bytes": 9377,
+      "sha256": "a62ff0a2472a0fa1b8eaabcb57c59b58afa42a22831dc141400b6e0cf2b65ce3"
+    },
+    "vocab.json": {
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  },
+  "freeze": {
+    "at": "2026-11-03T05:31:14.784621+00:00",
+    "base_outputs": 1440,
+    "calibration_outputs": 70,
+    "classification": "prospective_before_any_primary_evaluation",
+    "control_output_ceiling": 792,
+    "files": {
+      "nemo/common.py": "b428e196186435708f09ad1051c488db6209000c167dc4ad20228e9a92b6bd25",
+      "phase2/runtime.py": "3366d62e69ccf54c5fa6ea917ef2ab67b64e3008c2c0cf69669dc2c838a1ebfc",
+      "phase2/scoring.py": "4bc30ca4f58ec68a88e1bf69fcbab3464a7257fe15bf754dca61b2aa7cc02cd8",
+      "phase3/PROTOCOL.md": "709122668b48a22e98a97e66331868b85ec6569bcc7d77ce106defd916ee85eb",
+      "phase3/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "phase3/analysis.py": "7afa51e471acf1fba493582ec12145155d4fce65e808933a91f0e3983594aad4",
+      "phase3/corpus.py": "e3bbebb0cc06055d8e4ae52a5dafc82210d87e3c7588a6e6a5a31677d38cea3c",
+      "phase3/data/calibration.jsonl": "cc222cc332927431903a6d01819814b1de2fdb03e509dfdd1cca3a3fa8088d7b",
+      "phase3/data/corpus.jsonl": "15caa028f3ab151ae947da7097ba539d9b55a4340f55f84cf1a5479b40cf1f63",
+      "phase3/data/manifest.json": "9f7eb3943d1d1ce8a4fd8487c98ce4fa1fe619918e28fbb4566db0636b0f1f1d",
+      "phase3/evidence/requirements.freeze.txt": "a20f409e2bf4fd19698cc042f9f2fa8d77643c96da43b9049d5c63096765afd4",
+      "phase3/evidence/resource-budget.json": "c4e86009ebb48a86b8a33852ed820a1c90f1dc5f78b84807b0b6538c59505edf",
+      "phase3/interventions.py": "223ab54f6e7b7274bc4119a3060e98d0380ba4e11b944d5e3252cd3535b17c77",
+      "phase3/models.json": "16b9eaa16ae1378c602aa44c93ecfb6bc93c009b35dbca91263b8e868e5a5980",
+      "phase3/run.py": "9e77269d2865a4dafc43cd46e0246bea0eeab4f10a541dc4e5b8aa8c0d26f569",
+      "phase3/runtime.py": "58b014bd4a2ce5098f67c731f8b89fc6061c4b80104c7e02b739619637d9b9a8",
+      "phase3/scoring.py": "48a40a5598b17956335231bf06e8e9bf64d3eb5be7d7720d1adde7d4cbc3dab5",
+      "phase3/test_design.py": "5af6fe8fc2075072604cdd957a14a14ab1fc131f24c78d0e0da1ee6f7130797a",
+      "phase3/test_scoring.py": "6655c790d2fddae9e7adc687be0d8d92816fb28bac39d677f35526e9f715c9da"
+    },
+    "in_run_engineering_outputs": 16,
+    "operational_exclusions": "ops, driver, supervisor, reporting, finalization and audit helpers may evolve without changing scientific sources or outcomes. Broad runtime source inventories supplement, not replace, this lock.",
+    "phase2_baseline_commit": "0b6e59cfb02bdf1a6efa096421fa8f11d5218769",
+    "primary_output_ceiling": 2232,
+    "scorer": "phase3-assertions-v5"
+  },
+  "generation_call_overrides": {
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "use_model_defaults": false
+  },
+  "hidden_size": 2560,
+  "last_update": "2026-11-03T11:52:54.751207+00:00",
+  "layers": [
+    8,
+    17,
+    26,
+    35
+  ],
+  "license": "apache-2.0",
+  "load_and_hash_seconds": 35.498812001998886,
+  "max_new_tokens": 128,
+  "model": {
+    "chat_kwargs": {},
+    "dtype": "float16",
+    "family": "Qwen",
+    "id": "Qwen/Qwen3-4B-Instruct-2507",
+    "key": "qwen3-4b-2507",
+    "license": "apache-2.0",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "threads": 1
+  },
+  "model_key": "qwen3-4b-2507",
+  "offline": true,
+  "parameter_count": 4022468096,
+  "prior_file_provenance_sha256": "80e3e512d6850326bde572206acaedb682a389dae2f6b2ca729300da0a5dee7a",
+  "protocol_commit": "32efa9533032a8ff2ee924be6109d37cbb9117d3",
+  "quantization": "none",
+  "resolved_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "runtime": {
+    "cpu_count": 5,
+    "packages": {
+      "huggingface-hub": "0.36.0",
+      "numpy": "2.2.6",
+      "safetensors": "0.6.2",
+      "scikit-learn": "1.7.2",
+      "torch": "2.7.1+cpu",
+      "transformers": "4.51.3"
+    },
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14"
+  },
+  "source_sha256": {
+    "phase3/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "phase3/analysis.py": "7afa51e471acf1fba493582ec12145155d4fce65e808933a91f0e3983594aad4",
+    "phase3/audit.py": "4913ccf05b2f69ffa640517ebe61de8d8f976e7d183024a0c27ce0c270362afc",
+    "phase3/corpus.py": "e3bbebb0cc06055d8e4ae52a5dafc82210d87e3c7588a6e6a5a31677d38cea3c",
+    "phase3/driver.py": "ab0419b7aa01607049f11fe6e5836470ec8d39bd6ee5b467f341f29109c70619",
+    "phase3/finalize.py": "c73b18a7df1e12550369dbd67a9d0f204908c9dcfcf285ee77f76403c4af1c05",
+    "phase3/interventions.py": "223ab54f6e7b7274bc4119a3060e98d0380ba4e11b944d5e3252cd3535b17c77",
+    "phase3/lock_protocol.py": "80d7cc42cad86aa71213a6a3fd18d7de5414e633021c77c98ad2ac73a19a72ed",
+    "phase3/ops.py": "ee28d0a21a2e15073d01785f4f15ede2383334f8e85b54b744ea120b587d1e24",
+    "phase3/patch_sanity.py": "577f8cd71c36e9e3facc1618c4df1cac7be14da97ffbefafd1e1d574eb870c81",
+    "phase3/report.py": "0794308499656cd56e70afe6a4cdd41c7c977a20797387766dea17abff08b966",
+    "phase3/retrospective.py": "bd49a5ba6d69560b7de6aec8f25ae24ca04574ef4b7b2cf3e4409bed551b2b42",
+    "phase3/run.py": "9e77269d2865a4dafc43cd46e0246bea0eeab4f10a541dc4e5b8aa8c0d26f569",
+    "phase3/runtime.py": "58b014bd4a2ce5098f67c731f8b89fc6061c4b80104c7e02b739619637d9b9a8",
+    "phase3/scoring.py": "48a40a5598b17956335231bf06e8e9bf64d3eb5be7d7720d1adde7d4cbc3dab5",
+    "phase3/smoke.py": "5805e2c823acc1c3029e38434ea1d611f11d9ef714485979c5329332b13fb316",
+    "phase3/supervise.py": "a9a45a5cb4f5b95ae353b484d3766a0c428c1cd18e95cae2aa6fc9cb9506d558",
+    "phase3/test_design.py": "5af6fe8fc2075072604cdd957a14a14ab1fc131f24c78d0e0da1ee6f7130797a",
+    "phase3/test_scoring.py": "6655c790d2fddae9e7adc687be0d8d92816fb28bac39d677f35526e9f715c9da"
+  },
+  "started_at": "2026-11-03T11:17:38.875657+00:00",
+  "status": "base_running",
+  "threads": 1
+}

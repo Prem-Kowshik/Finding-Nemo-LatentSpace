@@ -1,0 +1,11 @@
+{
+  "allocated_base_generation_seconds": 7154.852996147994,
+  "at": "2026-11-02T17:56:46.204581+00:00",
+  "base": 183,
+  "interventions": 0,
+  "model": "phi4-mini",
+  "note": "Consistent completed-batch prefix captured directly in Git index. Live inference files are not changed.",
+  "protocol_commit": "2cbe1f8f72ea5cef2b97c6e2e6a852defb5599d2",
+  "status": "base_running",
+  "wall_seconds": 7389.283455
+}

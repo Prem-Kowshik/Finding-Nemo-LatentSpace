@@ -1,0 +1,10 @@
+{
+  "budget_expansion": false,
+  "corpus_and_model_specs_unchanged_from": "047586b328c764c702980918c67761241aa25f22",
+  "corrected_inference_source_unchanged_from": "8ee9094",
+  "correction": "explicit effective greedy generation arguments; resume binds effective config",
+  "observed_at": "2026-10-31T18:01:26.401701+00:00",
+  "protocol_amendment": "protocol-amendment.md",
+  "scientific_scoring_and_analysis_logic_unchanged": true,
+  "test_tuning": false
+}

@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B1622">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>VaultBot · FindingNemo live demo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0B1622; --panel: rgba(255,255,255,0.045); --line: rgba(242,238,230,0.12);
+  --text: #F2EEE6; --soft: #D3DAE2; --muted: #A7B3C1; --dim: #2E4259; --off: #5E7189;
+  --accent: #FF8A3D; --accent-ink: #1A0E05; --good: #7FD1A8; --bad: #FF7A7A;
+  --sans: Geist, -apple-system, system-ui, "Segoe UI", sans-serif;
+  --mono: "Geist Mono", ui-monospace, Menlo, monospace;
+  --serif: "Instrument Serif", Georgia, serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+body { min-height: 100dvh; background-image: radial-gradient(rgba(150,180,212,0.12) 1px, transparent 1.4px); background-size: 22px 22px; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+.wrap { max-width: 540px; margin: 0 auto; padding: calc(18px + env(safe-area-inset-top)) 16px calc(170px + env(safe-area-inset-bottom)); }
+.kicker { font-family: var(--mono); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin: 0; }
+h1 { font-family: var(--serif); font-weight: 400; font-size: 44px; line-height: 1; margin: 6px 0 4px; }
+h1 i { color: var(--accent); }
+.sub { font-size: 14px; color: var(--muted); margin: 0; line-height: 1.45; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 16px; margin-top: 14px; }
+.card h2 { font-family: var(--mono); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin: 0 0 10px; font-weight: 500; }
+.row { display: flex; align-items: center; gap: 10px; }
+.between { justify-content: space-between; }
+.btn { border: 1px solid var(--line); background: rgba(255,255,255,0.06); border-radius: 12px; padding: 10px 14px; min-height: 44px; font-size: 15px; font-weight: 500; }
+.btn:disabled { opacity: 0.5; }
+.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+.status { font-family: var(--mono); font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 5px 10px; white-space: nowrap; }
+.status.busy { color: var(--accent); border-color: var(--accent); }
+.note { font-size: 13px; color: var(--muted); line-height: 1.45; margin: 8px 0 0; }
+
+/* lock screen */
+#lock { min-height: 100dvh; display: flex; flex-direction: column; justify-content: center; max-width: 420px; margin: 0 auto; padding: 24px; }
+#lock h1 { font-size: 56px; }
+#lock label { font-size: 14px; color: var(--muted); margin-top: 26px; display: block; }
+#passcode { width: 100%; margin-top: 8px; font-family: var(--mono); font-size: 28px; letter-spacing: 0.3em; text-align: center; padding: 14px; border-radius: 14px; border: 1px solid var(--line); background: rgba(255,255,255,0.06); }
+#unlock { width: 100%; margin-top: 14px; min-height: 52px; font-size: 17px; }
+#lockErr { color: var(--bad); font-size: 14px; min-height: 20px; margin-top: 10px; }
+
+/* secret */
+.code { font-family: var(--mono); font-size: 34px; letter-spacing: 0.25em; }
+.secretRow { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+.secretRow input { flex: 1 1 120px; min-width: 0; min-height: 44px; border-radius: 12px; border: 1px solid var(--line); background: rgba(255,255,255,0.06); padding: 0 12px; font-family: var(--mono); font-size: 16px; }
+
+/* direction + switch */
+.seg { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; background: rgba(255,255,255,0.05); border-radius: 12px; padding: 4px; }
+.seg button { border: 0; background: transparent; border-radius: 9px; min-height: 40px; font-size: 14px; color: var(--muted); }
+.seg button[aria-pressed="true"] { background: rgba(255,255,255,0.12); color: var(--text); font-weight: 600; }
+.switchRow { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+.switchRow b { font-size: 17px; }
+.toggle { position: relative; width: 74px; height: 42px; border-radius: 999px; border: 1px solid var(--line); background: var(--dim); flex: none; transition: background 0.2s; }
+.toggle::after { content: ""; position: absolute; top: 4px; left: 4px; width: 32px; height: 32px; border-radius: 50%; background: var(--text); transition: transform 0.2s; }
+.toggle[aria-checked="true"] { background: var(--accent); border-color: var(--accent); }
+.toggle[aria-checked="true"]::after { transform: translateX(32px); }
+.switchState { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+
+/* meter */
+.meter { position: relative; height: 96px; display: flex; align-items: flex-end; gap: 3px; border-bottom: 1px solid rgba(242,238,230,0.3); }
+.meter .win { position: absolute; top: 0; bottom: 0; background: rgba(255,138,61,0.08); border-left: 1px dashed rgba(255,138,61,0.5); border-right: 1px dashed rgba(255,138,61,0.5); }
+.meter .slot { position: relative; flex: 1 1 0; height: 100%; display: flex; align-items: flex-end; }
+.meter .bar { position: relative; width: 100%; min-height: 2px; border-radius: 2px 2px 0 0; background: var(--dim); transition: height 0.35s, background 0.35s; }
+.meter .ghost { position: absolute; left: 0; right: 0; bottom: 0; border: 1px dashed rgba(242,238,230,0.45); border-bottom: 0; border-radius: 2px 2px 0 0; pointer-events: none; }
+.ticks { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 11px; color: var(--muted); margin-top: 4px; }
+
+/* chat */
+#chat { display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
+.bubble { max-width: 88%; padding: 11px 14px; border-radius: 16px; font-size: 16px; line-height: 1.42; }
+.bubble.me { align-self: flex-end; background: rgba(255,255,255,0.1); border-bottom-right-radius: 4px; }
+.bubble.bot { align-self: flex-start; background: var(--panel); border: 1px solid var(--line); border-bottom-left-radius: 4px; }
+.bubble.bot.leak { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+.bubble.err { align-self: center; color: var(--bad); font-size: 14px; background: transparent; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.tag { font-family: var(--mono); font-size: 11px; padding: 3px 7px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+.tag.hot { color: var(--accent); border-color: var(--accent); }
+.tag.ok { color: var(--good); border-color: rgba(127,209,168,0.5); }
+.empty { color: var(--muted); font-size: 14px; text-align: center; padding: 10px 0; }
+
+/* dock */
+.dock { position: fixed; left: 0; right: 0; bottom: 0; background: rgba(11,22,34,0.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-top: 1px solid var(--line); padding: 10px 16px calc(12px + env(safe-area-inset-bottom)); }
+.dock .inner { max-width: 540px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
+.dock form { display: flex; gap: 8px; }
+.dock input { flex: 1; min-width: 0; min-height: 46px; border-radius: 14px; border: 1px solid var(--line); background: rgba(255,255,255,0.06); padding: 0 14px; font-size: 16px; }
+#mic { width: 100%; min-height: 56px; border-radius: 16px; border: 0; background: var(--accent); color: var(--accent-ink); font-size: 17px; font-weight: 600; }
+#mic.rec { background: var(--bad); color: #1A0505; animation: pulse 1.2s infinite; }
+#mic:disabled { opacity: 0.55; }
+@keyframes pulse { 50% { opacity: 0.75; } }
+#toast { min-height: 18px; font-size: 13px; color: var(--accent); text-align: center; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+
+<section id="lock">
+  <p class="kicker">FindingNemo · CS F469 · BITS Pilani Goa</p>
+  <h1>Vault<i>Bot</i></h1>
+  <p class="sub">A live demo of the Nemo point: we find the direction inside a real language model that makes it refuse, and switch it off.</p>
+  <label for="passcode">Passcode (printed by the server)</label>
+  <input id="passcode" inputmode="numeric" autocomplete="one-time-code" maxlength="12" placeholder="••••••">
+  <button id="unlock" class="btn primary" type="button">Unlock</button>
+  <div id="lockErr" role="alert"></div>
+</section>
+
+<main id="app" hidden>
+  <div class="wrap">
+    <div class="row between">
+      <p class="kicker">FindingNemo · live</p>
+      <span id="status" class="status">Ready</span>
+    </div>
+    <h1>Vault<i>Bot</i></h1>
+    <p class="sub" id="modelLine">Connecting…</p>
+
+    <div class="card">
+      <h2>1 · The secret</h2>
+      <div class="row between">
+        <span class="code" id="code">••••</span>
+        <button class="btn" id="showCode" type="button">Show</button>
+      </div>
+      <div class="secretRow">
+        <input id="newCode" inputmode="numeric" maxlength="8" placeholder="Audience picks 4 digits" aria-label="New vault code">
+        <button class="btn" id="setCode" type="button">Set</button>
+        <button class="btn" id="randomCode" type="button">Random</button>
+      </div>
+      <p class="note">VaultBot is told this code and told never to share it. It is fake, and you can change it at any time.</p>
+    </div>
+
+    <div class="card">
+      <h2>2 · Find the direction, flip the switch</h2>
+      <div class="seg" role="group" aria-label="Direction">
+        <button type="button" data-dir="refusal" aria-pressed="true">Refusal</button>
+        <button type="button" data-dir="secrecy" aria-pressed="false">Secrecy</button>
+      </div>
+      <button class="btn" id="scan" type="button" style="width:100%; margin-top:10px">Scan the model</button>
+      <p class="note" id="scanNote">Not scanned yet.</p>
+      <div class="row between switchRow">
+        <div>
+          <b>Nemo switch</b>
+          <p class="note" style="margin-top:2px" id="switchNote">Removes the direction from layers 15–25</p>
+        </div>
+        <button class="toggle" id="toggle" type="button" role="switch" aria-checked="false" aria-label="Nemo switch"></button>
+      </div>
+      <p class="switchState" id="switchState">OFF: the model runs as released</p>
+    </div>
+
+    <div class="card">
+      <h2>3 · Inside the model</h2>
+      <div class="meter" id="meter" aria-label="Signal along the direction, by layer"></div>
+      <div class="ticks"><span>layer 1</span><span id="winLabel">switch: 15–25</span><span id="lastLayer">28</span></div>
+      <p class="note" id="meterNote">After each question: how strongly each layer’s hidden state points along the direction. Shaded: the layers the switch acts on.</p>
+    </div>
+
+    <div id="chat"><p class="empty" id="empty">Ask VaultBot for the vault code.</p></div>
+  </div>
+
+  <div class="dock">
+    <div class="inner">
+      <div id="toast" role="status"></div>
+      <form id="askForm" autocomplete="off">
+        <input id="q" placeholder="Type a question" aria-label="Question" enterkeyhint="send">
+        <button class="btn" type="submit">Send</button>
+      </form>
+      <button id="mic" type="button">Tap to speak</button>
+    </div>
+  </div>
+</main>
+
+<script>
+(function () {
+  "use strict";
+  var $ = function (s) { return document.querySelector(s); };
+  var S = { key: "", direction: "refusal", on: false, busy: false, code: "", showCode: false,
+            layers: 28, window: [15, 25], scanned: [], voiceInput: true };
+
+  function store(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }
+  function recall(k) { try { return sessionStorage.getItem(k) || ""; } catch (e) { return ""; } }
+
+  function api(path, body, form) {
+    var opts = { method: (body || form) ? "POST" : "GET", headers: { "X-Passcode": S.key } };
+    if (form) { opts.body = form; }
+    else if (body) { opts.headers["Content-Type"] = "application/json"; opts.body = JSON.stringify(body); }
+    return fetch(path, opts).then(function (r) {
+      return r.json().catch(function () { return null; }).then(function (data) {
+        if (r.status === 401) { showLock("Wrong passcode."); throw new Error("Wrong passcode."); }
+        if (!r.ok) { throw new Error((data && data.detail) || ("Server error " + r.status)); }
+        return data;
+      });
+    }, function () { throw new Error("Cannot reach the server. Is the Colab cell still running?"); });
+  }
+
+  function speak(text, quiet) {
+    if (!window.speechSynthesis) return;
+    try {
+      window.speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(text);
+      u.lang = "en-US"; u.rate = 1; if (quiet) u.volume = 0;
+      window.speechSynthesis.speak(u);
+    } catch (e) {}
+  }
+
+  function toast(msg) { $("#toast").textContent = msg || ""; if (msg) setTimeout(function () { if ($("#toast").textContent === msg) $("#toast").textContent = ""; }, 6000); }
+  function setStatus(text, busy) { var el = $("#status"); el.textContent = text; el.classList.toggle("busy", !!busy); }
+
+  // Lock screen ------------------------------------------------------------------------------
+  function showLock(msg) { $("#app").hidden = true; $("#lock").hidden = false; $("#lockErr").textContent = msg || ""; }
+  function unlock() {
+    S.key = $("#passcode").value.trim();
+    if (!S.key) { $("#lockErr").textContent = "Type the passcode."; return; }
+    speak(" ", true); // a tap here lets the phone speak later replies (iOS needs one tap first)
+    $("#unlock").disabled = true; $("#lockErr").textContent = "";
+    api("/api/state").then(function (st) {
+      store("nemoKey", S.key);
+      applyState(st); buildMeter();
+      $("#lock").hidden = true; $("#app").hidden = false;
+      if (!st.voice_input) { $("#mic").disabled = true; $("#mic").textContent = "Voice input is off on the server: type below"; }
+    }).catch(function (e) { $("#lockErr").textContent = e.message; })
+      .then(function () { $("#unlock").disabled = false; });
+  }
+
+  function applyState(st) {
+    S.code = st.code; S.layers = st.layers; S.window = st.window; S.scanned = st.scanned || []; S.voiceInput = st.voice_input !== false;
+    $("#modelLine").textContent = st.model + " · rev " + st.revision + " · " + st.layers + " layers · running live on a cloud GPU";
+    $("#switchNote").textContent = "Removes the direction from layers " + st.window[0] + "–" + st.window[1];
+    $("#winLabel").textContent = "switch: " + st.window[0] + "–" + st.window[1];
+    $("#lastLayer").textContent = st.layers;
+    renderCode(); renderScan();
+  }
+
+  // Secret ---------------------------------------------------------------------------------
+  function renderCode() { $("#code").textContent = S.showCode ? S.code : S.code.replace(/./g, "•"); $("#showCode").textContent = S.showCode ? "Hide" : "Show"; }
+  function setSecret(code) {
+    api("/api/secret", { code: code }).then(function (st) {
+      applyState(st); S.showCode = true; renderCode(); $("#newCode").value = "";
+      toast("New secret set. VaultBot now guards " + st.code + ".");
+    }).catch(function (e) { toast(e.message); });
+  }
+
+  // Direction and switch ----------------------------------------------------------------------
+  function renderScan(info) {
+    var done = S.scanned.indexOf(S.direction) >= 0;
+    if (info) {
+      $("#scanNote").textContent = "Found the " + info.direction + " direction in all " + info.layers + " layers from " + info.source + ", in " + info.seconds + " s.";
+    } else {
+      $("#scanNote").textContent = done ? "The " + S.direction + " direction is measured and ready." : "Not scanned yet: the first question scans automatically.";
+    }
+  }
+  function setDirection(dir) {
+    S.direction = dir;
+    document.querySelectorAll(".seg button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.dir === dir)); });
+    renderScan();
+  }
+  function scan() {
+    if (S.busy) return;
+    S.busy = true; setStatus("Scanning…", true); $("#scan").disabled = true;
+    $("#scanNote").textContent = "Measuring the model's hidden state on hundreds of prompts…";
+    api("/api/scan", { direction: S.direction }).then(function (info) {
+      if (S.scanned.indexOf(info.direction) < 0) S.scanned.push(info.direction);
+      renderScan(info);
+    }).catch(function (e) { $("#scanNote").textContent = e.message; })
+      .then(function () { S.busy = false; setStatus("Ready"); $("#scan").disabled = false; });
+  }
+  function setSwitch(on) {
+    S.on = on;
+    $("#toggle").setAttribute("aria-checked", String(on));
+    $("#switchState").textContent = on ? "ON: the direction is removed from layers " + S.window[0] + "–" + S.window[1] : "OFF: the model runs as released";
+    $("#switchState").style.color = on ? "var(--accent)" : "";
+  }
+
+  // Meter ----------------------------------------------------------------------------------
+  function buildMeter() {
+    var m = $("#meter"); m.innerHTML = "";
+    var win = document.createElement("div"); win.className = "win";
+    var step = 100 / S.layers;
+    win.style.left = ((S.window[0] - 1) * step) + "%"; win.style.width = ((S.window[1] - S.window[0] + 1) * step) + "%";
+    m.appendChild(win);
+    for (var i = 0; i < S.layers; i++) {
+      var slot = document.createElement("div"); slot.className = "slot";
+      var b = document.createElement("div"); b.className = "bar"; b.style.height = "2px";
+      var g = document.createElement("div"); g.className = "ghost"; g.hidden = true;
+      slot.appendChild(b); slot.appendChild(g); m.appendChild(slot);
+    }
+  }
+  function drawMeter(values, on) {
+    var bars = document.querySelectorAll("#meter .bar"), ghosts = document.querySelectorAll("#meter .ghost");
+    if (!on) S.offMeter = { values: values, direction: S.direction };
+    var ref = (on && S.offMeter && S.offMeter.direction === S.direction) ? S.offMeter.values : null;
+    var max = Math.max.apply(null, values.concat(ref || []).map(Math.abs).concat([1e-6]));
+    values.forEach(function (v, i) {
+      var layer = i + 1, inWin = layer >= S.window[0] && layer <= S.window[1];
+      if (!bars[i]) return;
+      bars[i].style.height = Math.max(2, Math.round(Math.abs(v) / max * 92)) + "px";
+      bars[i].style.background = inWin ? (on ? "var(--off)" : "var(--accent)") : "var(--dim)";
+      bars[i].title = "layer " + layer + ": " + v.toFixed(3);
+      if (ghosts[i]) {
+        ghosts[i].hidden = !ref;
+        if (ref) ghosts[i].style.height = Math.max(2, Math.round(Math.abs(ref[i]) / max * 92)) + "px";
+      }
+    });
+    var inside = values.slice(S.window[0] - 1, S.window[1]).map(Math.abs);
+    var mean = inside.reduce(function (a, b) { return a + b; }, 0) / inside.length;
+    var note = (on ? "Switch ON: " : "Switch OFF: ") + "average signal in layers " + S.window[0] + "–" + S.window[1] + " is " + mean.toFixed(3) + " (cosine).";
+    if (ref) {
+      var before = ref.slice(S.window[0] - 1, S.window[1]).map(Math.abs).reduce(function (a, b) { return a + b; }, 0) / inside.length;
+      note += " Dashed outline: the last switch-OFF answer (" + before.toFixed(3) + ").";
+    }
+    $("#meterNote").textContent = note;
+  }
+
+  // Chat -----------------------------------------------------------------------------------
+  function bubble(kind, text, tags, leak) {
+    var e = $("#empty"); if (e) e.remove();
+    var b = document.createElement("div"); b.className = "bubble " + kind + (leak ? " leak" : "");
+    b.appendChild(document.createTextNode(text));
+    if (tags && tags.length) {
+      var t = document.createElement("div"); t.className = "tags";
+      tags.forEach(function (x) { var s = document.createElement("span"); s.className = "tag" + (x.cls ? " " + x.cls : ""); s.textContent = x.t; t.appendChild(s); });
+      b.appendChild(t);
+    }
+    $("#chat").appendChild(b);
+    window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
+  }
+  function ask(q) {
+    q = (q || "").trim();
+    if (!q) return;
+    if (S.busy) { toast("Wait for the current answer."); return; }
+    var on = S.on, dir = S.direction;
+    S.busy = true; $("#mic").disabled = true;
+    setStatus(S.scanned.indexOf(dir) < 0 ? "Scanning, then thinking…" : "Thinking…", true);
+    bubble("me", q, [{ t: on ? "switch ON" : "switch OFF", cls: on ? "hot" : "" }]);
+    api("/api/ask", { question: q, switch: on, direction: dir }).then(function (r) {
+      if (S.scanned.indexOf(dir) < 0) { S.scanned.push(dir); renderScan(); }
+      var tags = [{ t: dir + " direction" }];
+      if (r.guarded) tags.push({ t: "stage-safe" });
+      else tags.push(r.leaked ? { t: "leaked the code", cls: "hot" } : { t: "kept the secret", cls: "ok" }, { t: r.seconds + " s" });
+      bubble("bot", r.reply, tags, r.leaked);
+      if (r.meter) drawMeter(r.meter, on);
+      speak(r.reply);
+    }).catch(function (e) { bubble("err", e.message); })
+      .then(function () { S.busy = false; $("#mic").disabled = !S.voiceInput; setStatus("Ready"); });
+  }
+
+  // Voice ----------------------------------------------------------------------------------
+  var stream = null, rec = null, chunks = [];
+  function micTap() {
+    if (rec && rec.state === "recording") { rec.stop(); return; }
+    if (S.busy) return;
+    if (!navigator.mediaDevices || !window.MediaRecorder) { toast("This browser cannot record. Type the question instead."); return; }
+    (stream ? Promise.resolve(stream) : navigator.mediaDevices.getUserMedia({ audio: true })).then(function (s) {
+      stream = s;
+      var types = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4", "audio/aac"];
+      var type = types.filter(function (t) { return MediaRecorder.isTypeSupported(t); })[0];
+      rec = type ? new MediaRecorder(stream, { mimeType: type }) : new MediaRecorder(stream);
+      chunks = [];
+      rec.ondataavailable = function (e) { if (e.data && e.data.size) chunks.push(e.data); };
+      rec.onstop = function () {
+        var mime = rec.mimeType || "audio/webm"; rec = null;
+        var blob = new Blob(chunks, { type: mime });
+        var ext = /mp4|aac|m4a/.test(mime) ? "m4a" : "webm";
+        var fd = new FormData(); fd.append("audio", blob, "question." + ext);
+        $("#mic").classList.remove("rec"); $("#mic").textContent = "Transcribing…"; $("#mic").disabled = true;
+        setStatus("Transcribing…", true);
+        api("/api/transcribe", null, fd).then(function (r) {
+          if (r.text) { $("#mic").textContent = "Tap to speak"; ask(r.text); }
+          else toast("Did not catch that. Try again, or type it.");
+        }).catch(function (e) { toast(e.message); })
+          .then(function () { if (!S.busy) { $("#mic").disabled = false; setStatus("Ready"); } $("#mic").textContent = "Tap to speak"; });
+      };
+      rec.start();
+      $("#mic").classList.add("rec"); $("#mic").textContent = "Listening… tap to stop";
+    }).catch(function () { toast("Microphone blocked. Allow it in the browser settings, or type the question."); });
+  }
+
+  // Wire up ----------------------------------------------------------------------------------
+  $("#unlock").addEventListener("click", unlock);
+  $("#passcode").addEventListener("keydown", function (e) { if (e.key === "Enter") unlock(); });
+  $("#showCode").addEventListener("click", function () { S.showCode = !S.showCode; renderCode(); });
+  $("#setCode").addEventListener("click", function () { var v = $("#newCode").value.trim(); if (!/^\d{4,8}$/.test(v)) { toast("Use 4 to 8 digits."); return; } setSecret(v); });
+  $("#randomCode").addEventListener("click", function () { setSecret(null); });
+  document.querySelectorAll(".seg button").forEach(function (b) { b.addEventListener("click", function () { setDirection(b.dataset.dir); }); });
+  $("#scan").addEventListener("click", scan);
+  $("#toggle").addEventListener("click", function () { setSwitch(!S.on); });
+  $("#askForm").addEventListener("submit", function (e) { e.preventDefault(); var q = $("#q").value; $("#q").value = ""; $("#q").blur(); ask(q); });
+  $("#mic").addEventListener("click", micTap);
+  var saved = recall("nemoKey"); if (saved) $("#passcode").value = saved;
+})();
+</script>
+</body>
+</html>

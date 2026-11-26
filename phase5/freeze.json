@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-04T06:00:11.996264+00:00",
+  "calibration_pass": true,
+  "classification": "prospective_before_training_validation_or_test",
+  "files": {
+    "phase2/runtime.py": "3366d62e69ccf54c5fa6ea917ef2ab67b64e3008c2c0cf69669dc2c838a1ebfc",
+    "phase3/analysis.py": "7afa51e471acf1fba493582ec12145155d4fce65e808933a91f0e3983594aad4",
+    "phase3/runtime.py": "58b014bd4a2ce5098f67c731f8b89fc6061c4b80104c7e02b739619637d9b9a8",
+    "phase3/scoring.py": "48a40a5598b17956335231bf06e8e9bf64d3eb5be7d7720d1adde7d4cbc3dab5",
+    "phase5/PROTOCOL.md": "465d46c6c15ae6aabffb557fcd55dc2eaa129420aa75a3f6ed01658274f74963",
+    "phase5/analyze.py": "b08e4621798fabbdcdaa68e1b492ca556c0da9e4dd53cb217c1b8af016a71dbe",
+    "phase5/calibrate.py": "76670034eac075e895e68b7c0abfbc24166c625e51710ede68f3b5316ba2bc95",
+    "phase5/corpus.jsonl": "3eed80b7803ebe97afa0d7429287e21c0e134d9513406edfed2fdb17aa0f4e06",
+    "phase5/corpus.py": "9b028c3a84d2275403919043c6303236b7def71f0049e998b780630d641c8d46",
+    "phase5/model.json": "c2e8a882405ad472c8b0a3e47e5dc1fc6b4bd2e165d1b0667381278bca931236",
+    "phase5/run.py": "7d1511c848f4edbc381700acaf8087f248c10430b7d52b8516da5017736ede38",
+    "phase5/test_design.py": "e2f017b6880fdaa77be71e6b0e44c46571668e54d63b43fdd7cb239171fe330f"
+  },
+  "preflight_tests": 47,
+  "test_and_retention_outputs": 672,
+  "total_generated_ceiling": 840,
+  "training_forward_rows": 128,
+  "validation_outputs": 144
+}

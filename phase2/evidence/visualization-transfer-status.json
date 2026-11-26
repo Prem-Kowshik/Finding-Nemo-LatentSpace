@@ -1,0 +1,18 @@
+{
+  "alternate_route_or_retry_used": false,
+  "at": "2026-11-02T16:20:29.938257+00:00",
+  "attempt": "Supported Library materialization and current Library transfer helper; one transfer invocation",
+  "bundle_name": "FindingNemo-activation-viewer.zip",
+  "cause_note": "Host exclusion is verified from the enforced policy; the helper did not expose a more specific failure reason. No HTTP denial code was independently available.",
+  "download_host": "sdmntprnorthcentralus.oaiusercontent.com",
+  "expected_bytes": 829897,
+  "helper_error": "library file transfer failed: download failed",
+  "host_in_effective_allowlist": false,
+  "local_visualization_qa": "not_run_bytes_unavailable",
+  "network_policy": "restricted, enforced",
+  "network_policy_changed": false,
+  "note": "Renderer-reported QA is separate from local verification. No signed transfer URL, Library identifier, credentials, or bundle bytes are committed here.",
+  "provider_diagnostic_capture_available": false,
+  "scientific_inference": "continues unchanged",
+  "status": "download_failed_no_local_bundle"
+}

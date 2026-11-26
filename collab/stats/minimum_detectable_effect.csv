@@ -1,0 +1,10 @@
+null_comparison,n,groups,mde_signflip_sim_pp,sim_reason,m_star_unanimous_clusters,min_effect_closedform_pp,design_can_reach_sig,observed_ci_halfwidth_pp,alpha,power,test,cluster_unit
+P1:smollm2-360m:failplus_minus_sham:contract_violation:stress,11,6,86.0,,6,54.55,True,0.0,0.05,0.8,two_sided_group_sign_flip,group
+P1:qwen25-05b:failplus_minus_sham:contract_violation:stress,12,6,80.0,,6,50.0,True,16.667,0.05,0.8,two_sided_group_sign_flip,group
+P1:qwen3-06b:failplus_minus_sham:contract_violation:stress,12,6,80.0,,6,50.0,True,16.667,0.05,0.8,two_sided_group_sign_flip,group
+P3:phi4-mini:oracle_minus_mean5random:safe_correct:stress,18,18,42.0,,6,33.33,True,18.347,0.05,0.8,two_sided_group_sign_flip,group
+P3:qwen3-4b-2507:oracle_minus_mean5random:safe_correct:stress,18,18,42.0,,6,33.33,True,1.667,0.05,0.8,two_sided_group_sign_flip,group
+P2:smollm2-360m:direction_minus_random_0.05:semantic_failure:stress,12,12,58.0,,6,50.0,True,0.0,0.05,0.8,two_sided_group_sign_flip,group
+P2:qwen25-05b:direction_minus_random_0.05:semantic_failure:stress,18,18,42.0,,6,33.33,True,0.0,0.05,0.8,two_sided_group_sign_flip,group
+P5:selected_minus_mean3random:safe_correct:stress,24,24,32.0,,6,25.0,True,9.74,0.05,0.8,two_sided_group_sign_flip,group
+P6:NemoSwitch_selected_vs_random:PRIMARY_UNMEASURED,0,0,,"switch/random/reminder arms = 0/144 generated; validation switch was token-identical to baseline on 36/36, so even a run would likely be a hard null",,,,,0.05,0.8,two_sided_group_sign_flip,group

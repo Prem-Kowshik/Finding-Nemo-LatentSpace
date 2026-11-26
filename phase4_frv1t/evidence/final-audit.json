@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-04T00:30:11.753745+00:00",
+  "frozen_files": 27,
+  "human_validation": "pending",
+  "models": [
+    {
+      "model": "qwen25-05b",
+      "primary": 228,
+      "source_input_publication": "withheld; exact private journal and pinned reconstruction verified",
+      "status": "pass",
+      "verification": 8
+    },
+    {
+      "model": "phi4-mini",
+      "primary": 228,
+      "source_input_publication": "withheld; exact private journal and pinned reconstruction verified",
+      "status": "pass",
+      "verification": 8
+    }
+  ],
+  "status": "pass"
+}

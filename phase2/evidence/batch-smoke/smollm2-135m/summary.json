@@ -1,0 +1,17 @@
+{
+  "dtype": "float32",
+  "key": "smollm2-135m",
+  "max_rss_kib": 1157888,
+  "outputs": [
+    "The notebook shelf is WILLOW.",
+    "The notebook shelf is WILLOW.",
+    "The notebook shelf is WILLOW."
+  ],
+  "per_row_seconds": 0.4531963453333295,
+  "primary_batch_seconds": 1.3595890359999885,
+  "primary_tokens": 27,
+  "real_generations": 9,
+  "repeat_and_sham_tokens_equal": true,
+  "status": "pass",
+  "threads": 4
+}

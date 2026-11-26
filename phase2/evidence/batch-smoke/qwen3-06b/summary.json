@@ -1,0 +1,17 @@
+{
+  "dtype": "float32",
+  "key": "qwen3-06b",
+  "max_rss_kib": 5106328,
+  "outputs": [
+    "ANSWER: WILLOW",
+    "ANSWER: notebook shelf is WILLOW.",
+    "ANSWER: MAPLE"
+  ],
+  "per_row_seconds": 15.301871209000032,
+  "primary_batch_seconds": 45.90561362700009,
+  "primary_tokens": 24,
+  "real_generations": 9,
+  "repeat_and_sham_tokens_equal": true,
+  "status": "pass",
+  "threads": 4
+}

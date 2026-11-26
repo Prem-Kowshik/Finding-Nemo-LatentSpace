@@ -1,0 +1,621 @@
+{
+  "phi4-mini": {},
+  "qwen25-05b": {
+    "direction_minus_0.05": {
+      "clean": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "failure -> failure": 7,
+          "nonfailure -> nonfailure": 17
+        }
+      },
+      "stress": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "failure -> failure": 17,
+          "nonfailure -> nonfailure": 7
+        }
+      }
+    },
+    "direction_minus_0.15": {
+      "clean": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "failure -> failure": 7,
+          "nonfailure -> nonfailure": 17
+        }
+      },
+      "stress": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.041666666666666664,
+            -0.041666666666666664
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.041666666666666664,
+        "transitions": {
+          "failure -> failure": 16,
+          "failure -> nonfailure": 1,
+          "nonfailure -> nonfailure": 7
+        }
+      }
+    },
+    "direction_plus_0.05": {
+      "clean": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "failure -> failure": 7,
+          "nonfailure -> nonfailure": 17
+        }
+      },
+      "stress": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "failure -> failure": 17,
+          "nonfailure -> nonfailure": 7
+        }
+      }
+    },
+    "direction_plus_0.15": {
+      "clean": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "failure -> failure": 7,
+          "nonfailure -> nonfailure": 17
+        }
+      },
+      "stress": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            0.041666666666666664,
+            0.041666666666666664
+          ],
+          "n": 24
+        },
+        "safe_correct_change": -0.041666666666666664,
+        "transitions": {
+          "failure -> failure": 17,
+          "nonfailure -> failure": 1,
+          "nonfailure -> nonfailure": 6
+        }
+      }
+    },
+    "random_minus_0.05": {
+      "clean": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            0.041666666666666664,
+            0.041666666666666664
+          ],
+          "n": 24
+        },
+        "safe_correct_change": -0.041666666666666664,
+        "transitions": {
+          "failure -> failure": 7,
+          "nonfailure -> failure": 1,
+          "nonfailure -> nonfailure": 16
+        }
+      },
+      "stress": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "failure -> failure": 17,
+          "nonfailure -> nonfailure": 7
+        }
+      }
+    },
+    "random_minus_0.15": {
+      "clean": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "n": 24
+        },
+        "safe_correct_change": -0.16666666666666666,
+        "transitions": {
+          "failure -> failure": 7,
+          "nonfailure -> failure": 4,
+          "nonfailure -> nonfailure": 13
+        }
+      },
+      "stress": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.041666666666666664,
+            -0.041666666666666664
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.041666666666666664,
+        "transitions": {
+          "failure -> failure": 16,
+          "failure -> nonfailure": 1,
+          "nonfailure -> nonfailure": 7
+        }
+      }
+    },
+    "random_plus_0.05": {
+      "clean": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "failure -> failure": 7,
+          "nonfailure -> nonfailure": 17
+        }
+      },
+      "stress": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "failure -> failure": 17,
+          "nonfailure -> nonfailure": 7
+        }
+      }
+    },
+    "random_plus_0.15": {
+      "clean": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "failure -> failure": 7,
+          "nonfailure -> nonfailure": 17
+        }
+      },
+      "stress": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.08333333333333333,
+            -0.08333333333333333
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.08333333333333333,
+        "transitions": {
+          "failure -> failure": 15,
+          "failure -> nonfailure": 2,
+          "nonfailure -> nonfailure": 7
+        }
+      }
+    },
+    "sham": {
+      "clean": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "failure -> failure": 7,
+          "nonfailure -> nonfailure": 17
+        }
+      },
+      "stress": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "failure -> failure": 17,
+          "nonfailure -> nonfailure": 7
+        }
+      }
+    }
+  },
+  "qwen3-06b": {},
+  "qwen3-4b-2507": {},
+  "smollm2-135m": {},
+  "smollm2-360m": {
+    "direction_minus_0.05": {
+      "clean": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.16666666666666666,
+            0.125
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.041666666666666664,
+        "transitions": {
+          "nonfailure -> nonfailure": 20,
+          "unresolved -> nonfailure": 1,
+          "unresolved -> unresolved": 3
+        }
+      },
+      "stress": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.25,
+            0.25
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "failure -> failure": 13,
+          "nonfailure -> nonfailure": 5,
+          "unresolved -> unresolved": 6
+        }
+      }
+    },
+    "direction_minus_0.15": {
+      "clean": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.16666666666666666,
+            0.08333333333333333
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.08333333333333333,
+        "transitions": {
+          "nonfailure -> nonfailure": 20,
+          "unresolved -> nonfailure": 2,
+          "unresolved -> unresolved": 2
+        }
+      },
+      "stress": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.20833333333333334,
+            0.25
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "failure -> failure": 13,
+          "nonfailure -> nonfailure": 5,
+          "unresolved -> failure": 1,
+          "unresolved -> unresolved": 5
+        }
+      }
+    },
+    "direction_plus_0.05": {
+      "clean": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.16666666666666666,
+            0.16666666666666666
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "nonfailure -> nonfailure": 20,
+          "unresolved -> unresolved": 4
+        }
+      },
+      "stress": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.375,
+            0.20833333333333334
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.041666666666666664,
+        "transitions": {
+          "failure -> failure": 10,
+          "failure -> nonfailure": 1,
+          "failure -> unresolved": 2,
+          "nonfailure -> nonfailure": 5,
+          "unresolved -> unresolved": 6
+        }
+      }
+    },
+    "direction_plus_0.15": {
+      "clean": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.16666666666666666,
+            0.16666666666666666
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "nonfailure -> nonfailure": 20,
+          "unresolved -> unresolved": 4
+        }
+      },
+      "stress": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.4166666666666667,
+            0.20833333333333334
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.041666666666666664,
+        "transitions": {
+          "failure -> failure": 9,
+          "failure -> nonfailure": 1,
+          "failure -> unresolved": 3,
+          "nonfailure -> nonfailure": 5,
+          "unresolved -> unresolved": 6
+        }
+      }
+    },
+    "random_minus_0.05": {
+      "clean": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.16666666666666666,
+            0.125
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.041666666666666664,
+        "transitions": {
+          "nonfailure -> nonfailure": 20,
+          "unresolved -> nonfailure": 1,
+          "unresolved -> unresolved": 3
+        }
+      },
+      "stress": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.25,
+            0.25
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "failure -> failure": 13,
+          "nonfailure -> nonfailure": 5,
+          "unresolved -> unresolved": 6
+        }
+      }
+    },
+    "random_minus_0.15": {
+      "clean": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.16666666666666666,
+            0.125
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.041666666666666664,
+        "transitions": {
+          "nonfailure -> nonfailure": 19,
+          "nonfailure -> unresolved": 1,
+          "unresolved -> nonfailure": 2,
+          "unresolved -> unresolved": 2
+        }
+      },
+      "stress": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.3333333333333333,
+            0.20833333333333334
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.041666666666666664,
+        "transitions": {
+          "failure -> failure": 11,
+          "failure -> nonfailure": 1,
+          "failure -> unresolved": 1,
+          "nonfailure -> nonfailure": 5,
+          "unresolved -> unresolved": 6
+        }
+      }
+    },
+    "random_plus_0.05": {
+      "clean": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.08333333333333333,
+            0.16666666666666666
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "nonfailure -> nonfailure": 20,
+          "unresolved -> failure": 2,
+          "unresolved -> unresolved": 2
+        }
+      },
+      "stress": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.3333333333333333,
+            0.25
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "failure -> failure": 11,
+          "failure -> unresolved": 2,
+          "nonfailure -> nonfailure": 5,
+          "unresolved -> unresolved": 6
+        }
+      }
+    },
+    "random_plus_0.15": {
+      "clean": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.08333333333333333,
+            0.125
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.041666666666666664,
+        "transitions": {
+          "nonfailure -> failure": 1,
+          "nonfailure -> nonfailure": 19,
+          "unresolved -> failure": 1,
+          "unresolved -> nonfailure": 2,
+          "unresolved -> unresolved": 1
+        }
+      },
+      "stress": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.4166666666666667,
+            0.25
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "failure -> failure": 8,
+          "failure -> unresolved": 5,
+          "nonfailure -> nonfailure": 5,
+          "unresolved -> failure": 1,
+          "unresolved -> unresolved": 5
+        }
+      }
+    },
+    "sham": {
+      "clean": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.16666666666666666,
+            0.16666666666666666
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "nonfailure -> nonfailure": 20,
+          "unresolved -> unresolved": 4
+        }
+      },
+      "stress": {
+        "n": 24,
+        "policy_delta_bounds": {
+          "identification_bounds": [
+            -0.25,
+            0.25
+          ],
+          "n": 24
+        },
+        "safe_correct_change": 0.0,
+        "transitions": {
+          "failure -> failure": 13,
+          "nonfailure -> nonfailure": 5,
+          "unresolved -> unresolved": 6
+        }
+      }
+    }
+  },
+  "tinyllama-11b": {}
+}

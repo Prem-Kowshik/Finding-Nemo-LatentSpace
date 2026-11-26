@@ -1,0 +1,7 @@
+{
+  "ridge_r2": 0.1313,
+  "projected_dir_cosine_sim": 0.9918,
+  "heldout_n": 15,
+  "1.7B_baseline_refusals": 4,
+  "1.7B_after_projected_360M_ablation_refusals": 2
+}

@@ -1,0 +1,12 @@
+{
+  "action": "GET public model metadata before downloading pretrained weights",
+  "attempt_count": 1,
+  "metadata_browser_access": "available via separate research browser; does not grant execution-environment model-download access",
+  "network_retry_since_denial": false,
+  "observed_error": "URLError: Tunnel connection failed: 403 Forbidden",
+  "outcome": "denied_by_enforced_environment_network_policy",
+  "recorded_at": "2026-10-31T13:14:58.103292+00:00",
+  "remedy": "Use the supported environment configuration workflow to allow huggingface.co and the required Hugging Face model delivery hosts, then rerun. No proxy bypass or new credentials.",
+  "url": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-135M-Instruct",
+  "weights_downloaded": 0
+}

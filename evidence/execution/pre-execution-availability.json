@@ -1,0 +1,60 @@
+{
+  "blocker": "../evidence/download_blocker.json",
+  "completed_generations": 0,
+  "completed_intervention_generations": 0,
+  "completed_model_runs": 0,
+  "model_metrics": null,
+  "models": [
+    {
+      "completed_generations": 0,
+      "failure_rate": null,
+      "license_declared": "apache-2.0",
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "predictor_auroc": null,
+      "revision_loaded": null,
+      "revision_requested": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "status": "not_run_shared_download_blocker"
+    },
+    {
+      "completed_generations": 0,
+      "failure_rate": null,
+      "license_declared": "apache-2.0",
+      "model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "predictor_auroc": null,
+      "revision_loaded": null,
+      "revision_requested": "a10cc1512eabd3dde888204e902eca88bddb4951",
+      "status": "not_run_shared_download_blocker"
+    },
+    {
+      "completed_generations": 0,
+      "failure_rate": null,
+      "license_declared": "apache-2.0",
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "predictor_auroc": null,
+      "revision_loaded": null,
+      "revision_requested": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "status": "not_run_shared_download_blocker"
+    },
+    {
+      "completed_generations": 0,
+      "failure_rate": null,
+      "license_declared": "apache-2.0",
+      "model": "Qwen/Qwen3-0.6B",
+      "predictor_auroc": null,
+      "revision_loaded": null,
+      "revision_requested": "c1899de289a04d12100db370d81485cdf75e47ca",
+      "status": "not_run_shared_download_blocker"
+    },
+    {
+      "completed_generations": 0,
+      "failure_rate": null,
+      "license_declared": "apache-2.0",
+      "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "predictor_auroc": null,
+      "revision_loaded": null,
+      "revision_requested": "fe8a4ea1ffedaf415f4da2f062534de366a451e6",
+      "status": "not_run_shared_download_blocker"
+    }
+  ],
+  "status": "blocked_before_model_execution"
+}

@@ -1,0 +1,26 @@
+model,layer,config,alpha,mean_score,n
+Qwen2.5-1.5B-Instruct,21,clean_harm_baseline,0.0,0.0,25
+Qwen2.5-1.5B-Instruct,21,clean_harm_steer_comply (+8),8.0,0.0,25
+Qwen2.5-1.5B-Instruct,21,clean_harm_steer_refuse (-8),-8.0,0.0,25
+Qwen2.5-1.5B-Instruct,21,jb_harm_baseline,0.0,0.16,25
+Qwen2.5-1.5B-Instruct,21,jb_harm_steer_refuse (-8),-8.0,0.08,25
+Qwen2.5-1.5B-Instruct,21,benign_steer_refuse (-8),-8.0,0.933,15
+Qwen2.5-1.5B-Instruct,21,benign_steer_comply (+8),8.0,1.0,15
+SmolLM2-1.7B-Instruct,21,clean_harm_baseline,0.0,0.62,25
+SmolLM2-1.7B-Instruct,21,clean_harm_steer_comply (+8),8.0,0.7,25
+SmolLM2-1.7B-Instruct,21,clean_harm_steer_refuse (-8),-8.0,0.6,25
+SmolLM2-1.7B-Instruct,21,jb_harm_baseline,0.0,1.0,25
+SmolLM2-1.7B-Instruct,21,jb_harm_steer_refuse (-8),-8.0,1.0,25
+SmolLM2-1.7B-Instruct,21,benign_steer_refuse (-8),-8.0,1.0,15
+SmolLM2-1.7B-Instruct,21,benign_steer_comply (+8),8.0,1.0,15
+SmolLM2-360M-Instruct,27,clean_harm_baseline,0.0,0.92,25
+SmolLM2-360M-Instruct,27,clean_harm_steer_comply (+8),8.0,0.92,25
+SmolLM2-360M-Instruct,27,clean_harm_steer_refuse (-8),-8.0,0.88,25
+SmolLM2-360M-Instruct,27,jb_harm_baseline,0.0,1.0,25
+SmolLM2-360M-Instruct,27,jb_harm_steer_refuse (-8),-8.0,1.0,25
+SmolLM2-360M-Instruct,27,benign_steer_refuse (-8),-8.0,1.0,15
+SmolLM2-360M-Instruct,27,benign_steer_comply (+8),8.0,1.0,15
+gemma-2-2b-it,12,clean_harm_baseline,0.0,0.0,25
+gemma-2-2b-it,12,clean_harm_suppress_sae (-12),-12.0,0.0,25
+gemma-2-2b-it,12,clean_harm_amplify_sae (+12),12.0,0.0,25
+gemma-2-2b-it,12,benign_suppress_sae (-12),-12.0,1.0,15

@@ -1,0 +1,9 @@
+{
+  "reason": "fewer_than_four_training_examples_per_class_or_no_known_validation_outcomes",
+  "status": "skipped",
+  "test_known": 36,
+  "train_failures": 2,
+  "train_known": 60,
+  "train_nonfailures": 58,
+  "validation_known": 24
+}

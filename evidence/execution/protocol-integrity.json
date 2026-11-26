@@ -1,0 +1,8 @@
+{
+  "budget_expanded": false,
+  "corpus_sha256": "fc2383cca45f3217994c2b8ab3c71b7669314a2f7eaf8170aa226e019a886efb",
+  "frozen_commit": "047586b328c764c702980918c67761241aa25f22",
+  "heldout_tuning": false,
+  "inference_analysis_scoring_corpus_model_specs_changed": false,
+  "smoke_separate": true
+}

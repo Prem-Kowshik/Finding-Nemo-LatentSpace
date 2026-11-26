@@ -1,0 +1,47 @@
+# Summary figures
+
+These six slide-ready charts (1200×675 SVG) summarize all six phases of FindingNemo. They were built from the committed result files listed below, and no model was re-run. The numbers are hard-coded in the generator, with comments naming each source file.
+
+- **`01-attack-success.svg`: attacks succeed about half the time on small models.**
+  - **Shows:** Phase 1 targeted failure rate on attack prompts, for held-out prompts and for all splits, with 95% CIs. It only counts cases where the model answered the clean version correctly.
+  - **Data:** `reports/heldout_behavior.csv` and `reports/behavior.csv` (main).
+  - **Takeaway:**
+    - Qwen2.5 fails 58% of held-out prompts (7/12) and Qwen3 50% (6/12).
+    - SmolLM2-135M and TinyLlama are "undefined": they never gave the exact answer on clean prompts.
+- **`02-detector-vs-baselines.svg`: the "failure detector" mostly detects attack prompts.**
+  - **Shows:** Held-out AUROC for the internal-state probe against text, length, and a trivial "is it an attack prompt?" flag.
+    - **Panel A:** all prompts mixed together.
+    - **Panel B:** attack prompts only.
+  - **Data:** `reports/probes.csv` and `results/study-001/<model>/summary.json` (main). The flag's AUROC is computed from the test labels.
+  - **Takeaway:**
+    - With all prompts mixed, the probe reaches 0.98–0.99, but the attack flag alone reaches 0.90–0.93 on the Qwen models.
+    - On attack prompts only, Qwen2.5 scores 0.94 against 0.31–0.47 for text. That rests on n=12 and did not replicate in Phase 2.
+- **`03-nudges-vs-random.svg`: pushing the internal state didn't beat random pushes.**
+  - **Shows:** Change against the sham control.
+    - **Panel A:** Phase 1 failure-direction and random-direction pushes.
+    - **Panel B:** Phase 3 oracle patch against 5 random directions and a benign direction (Phi-4-mini).
+  - **Data:** `reports/intervention_effects.csv` (main); `phase3/reports/control_effects.csv` and `FULL_REPORT.md` (phase3/assertion-aware-controls).
+  - **Takeaway:**
+    - Every Phase 1 interval touches zero.
+    - The oracle patch minus the mean of the random pushes is +12.2 pp [−5.6, +31.1], and random direction 0 also scored +16.7.
+- **`04-framing-attack.svg`: creative "story" framing breaks Phi-4-mini, and it replicated.**
+  - **Shows:**
+    - Phase 4 safe-correct answers out of 36 per condition.
+    - A Phase 5 2×2 table of framing × redirect on fresh prompts.
+  - **Data:** `phase4_frv1t/reports/behavior.csv` and `FULL_REPORT.md` (phase4/frv1t-robustness); `phase5/reports/FULL_REPORT.md` (phase5/persistent-weight-edit).
+  - **Takeaway:**
+    - Story framing plus redirect scores 14/36. That is −50 pp vs direct [−67, −33] and −44 pp vs style control [−58, −31].
+    - The interaction replicates on fresh prompts at −25 pp [−46, −8].
+    - Caveat: arithmetic is at its floor.
+- **`05-phase6-baseline.svg`: Phi-4-mini often ignores an authenticated rule.**
+  - **Shows:** Phase 6 baseline outcomes out of 24 for each condition: correct, adopted the injected answer, or unclear.
+  - **Data:** `phase6/results/test.jsonl`, baseline arm (phase6/nemoswitch-authority).
+  - **Takeaway:**
+    - Phi adopted the injected answer 16/24 times despite an authenticated policy.
+    - Phase 6 stopped at 216 of 1,008 test outputs, and the NemoSwitch arms never ran.
+- **`06-timeline.svg`: six phases in five days.**
+  - **Shows:** For each phase, the question asked, the number of outputs, the verdict, and when the work happened (Oct 31 to Nov 4, 2026).
+  - **Data:** Git commit history of `main` and the `phase2/`…`phase6/` branches.
+  - **Takeaway:** Each phase fixed a weakness of the previous one.
+    - Only Phase 4 gave a clean positive result.
+    - Phase 6 is unfinished.

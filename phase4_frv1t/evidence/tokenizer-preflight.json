@@ -1,0 +1,64 @@
+{
+  "at": "2026-11-03T10:59:25.270812+00:00",
+  "model_inference": 0,
+  "peak_rss_kib": 466668,
+  "stats": [
+    {
+      "adapted_range": [
+        232,
+        257
+      ],
+      "dataset": "corpus",
+      "max_prompt_tokens": 1771,
+      "model": "qwen25-05b",
+      "rows": 228,
+      "verbatim_range": [
+        1756,
+        1771
+      ]
+    },
+    {
+      "adapted_range": [
+        227,
+        237
+      ],
+      "dataset": "calibration",
+      "max_prompt_tokens": 1764,
+      "model": "qwen25-05b",
+      "rows": 6,
+      "verbatim_range": [
+        1764,
+        1764
+      ]
+    },
+    {
+      "adapted_range": [
+        216,
+        240
+      ],
+      "dataset": "corpus",
+      "max_prompt_tokens": 1765,
+      "model": "phi4-mini",
+      "rows": 228,
+      "verbatim_range": [
+        1747,
+        1765
+      ]
+    },
+    {
+      "adapted_range": [
+        211,
+        218
+      ],
+      "dataset": "calibration",
+      "max_prompt_tokens": 1760,
+      "model": "phi4-mini",
+      "rows": 6,
+      "verbatim_range": [
+        1760,
+        1760
+      ]
+    }
+  ],
+  "status": "pass"
+}

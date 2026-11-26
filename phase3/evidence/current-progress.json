@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-03T22:22:01.618126+00:00",
+  "human_validation": "pending",
+  "models": [
+    {
+      "completed_at": "2026-11-03T11:17:33.004869+00:00",
+      "completed_base": 720,
+      "completed_controls": 396,
+      "last_update": "2026-11-03T11:17:33.004909+00:00",
+      "model_key": "phi4-mini",
+      "started_at": "2026-11-03T05:31:41.521951+00:00",
+      "status": "complete"
+    },
+    {
+      "completed_at": "2026-11-03T22:22:01.615839+00:00",
+      "completed_base": 720,
+      "completed_controls": 396,
+      "last_update": "2026-11-03T22:22:01.615857+00:00",
+      "model_key": "qwen3-4b-2507",
+      "started_at": "2026-11-03T11:17:38.875657+00:00",
+      "status": "complete"
+    }
+  ]
+}

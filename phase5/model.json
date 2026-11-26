@@ -1,0 +1,10 @@
+{
+  "key": "phi4-mini",
+  "id": "microsoft/Phi-4-mini-instruct",
+  "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+  "license": "mit",
+  "family": "Phi",
+  "dtype": "float16",
+  "chat_kwargs": {},
+  "threads": 1
+}

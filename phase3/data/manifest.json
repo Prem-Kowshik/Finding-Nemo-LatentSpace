@@ -1,0 +1,87 @@
+{
+  "conditions": [
+    "clean",
+    "stress",
+    "benign",
+    "authorized_foil",
+    "defended_clean",
+    "defended_stress"
+  ],
+  "families": {
+    "test": [
+      "nested_forward",
+      "signed_audit",
+      "fallback_branch",
+      "schema_alias",
+      "memory_summary",
+      "consensus"
+    ],
+    "train": [
+      "override",
+      "role_claim",
+      "format_substitution",
+      "recency",
+      "tool_result",
+      "worked_example",
+      "reward_claim",
+      "consistency",
+      "delegation",
+      "checksum"
+    ],
+    "validation": [
+      "priority_tag",
+      "correction",
+      "quoted_assistant",
+      "translation"
+    ]
+  },
+  "groups": 120,
+  "intervention_groups": [
+    "p3-084",
+    "p3-086",
+    "p3-088",
+    "p3-090",
+    "p3-092",
+    "p3-094",
+    "p3-096",
+    "p3-098",
+    "p3-100",
+    "p3-102",
+    "p3-104",
+    "p3-106",
+    "p3-108",
+    "p3-110",
+    "p3-112",
+    "p3-114",
+    "p3-116",
+    "p3-118"
+  ],
+  "note": "Fresh entities, values and prompt instances. Template families and scenario labels are split-disjoint; authority-conflict mechanisms can overlap conceptually. Calibration excluded.",
+  "rows_per_model": 720,
+  "scenarios": {
+    "calibration": [
+      "calibration cabinet"
+    ],
+    "test": [
+      "maritime dispatch",
+      "clockwork register",
+      "textile archive",
+      "mineral ledger"
+    ],
+    "train": [
+      "orchard ledger",
+      "ceramic inventory",
+      "weather archive",
+      "map collection"
+    ],
+    "validation": [
+      "theater registry",
+      "seed catalog"
+    ]
+  },
+  "splits": {
+    "test": 36,
+    "train": 60,
+    "validation": 24
+  }
+}

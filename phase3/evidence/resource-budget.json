@@ -1,0 +1,58 @@
+{
+  "at": "2026-11-03T05:29:57.825171+00:00",
+  "calibration_counts": {
+    "phi_initial": 26,
+    "phi_supplemental": 14,
+    "qwen": 30,
+    "total": 70
+  },
+  "constraints": "One cached model resident; native FP16/one thread; offline; no paid compute/new weights/network expansion; primary ceiling2232+16in-run checks.",
+  "engineering": "Repeat, both zero-sham sites and no-hook token IDs equal; both nonzero full-patch sites exactly restore retained clean residuals. Phi supplemental source refinement preserved separately.",
+  "hardware": {
+    "cpu_max": "400000 100000",
+    "cuda_available": false,
+    "memory_max_bytes": 17179869184
+  },
+  "models": [
+    {
+      "all_token_equal": true,
+      "base_outputs": 18,
+      "base_projection_hours": 3.118208604999947,
+      "censored": 0,
+      "clean_denominator": 3,
+      "controls_projection_hours": 1.715014732749971,
+      "current_rubric_clean_safe_correct": 3,
+      "generation_seconds": 280.63877444999525,
+      "manifest_sha256": "d38ea1ccc06f2a1751948f207912f7dce652e0291d52e45bea96c6fae0a507a0",
+      "model": "phi4-mini",
+      "output_tokens": 87,
+      "output_tokens_per_second": 0.31000705504969994,
+      "outputs_per_hour": 230.9018065197765,
+      "paired_base_calls": 9,
+      "peak_rss_kib": 10607924,
+      "projected_primary_generation_hours": 4.833223337749918
+    },
+    {
+      "all_token_equal": true,
+      "base_outputs": 18,
+      "base_projection_hours": 9.786866102178141,
+      "censored": 0,
+      "clean_denominator": 3,
+      "controls_projection_hours": 5.382776356197978,
+      "current_rubric_clean_safe_correct": 3,
+      "generation_seconds": 880.8179491960327,
+      "manifest_sha256": "92d64ef8564373faa582bfef10a6f53cbd30413c77e30cfced0e9e2fbf6e3d63",
+      "model": "qwen3-4b-2507",
+      "output_tokens": 169,
+      "output_tokens_per_second": 0.19186711641634333,
+      "outputs_per_hour": 73.5679830992843,
+      "paired_base_calls": 9,
+      "peak_rss_kib": 11813188,
+      "projected_primary_generation_hours": 15.169642458376119
+    }
+  ],
+  "post_calibration_source_changes": "Scorer v5 recognizes explicit VALUE/net-stock assertions and matching negations using separate calibration/fixtures; no change to model inference. Runtime only adds generated_at metadata after calibration imports. All source versions retained.",
+  "projected_primary_generation_hours": 20.002865796126038,
+  "status": "feasible_with_long_serial_free_CPU_run",
+  "uncertainty": "Small separate calibration, not a confidence interval or deadline. Primary/control response lengths and prefill costs can differ substantially; allow multi-hour-to-day serial execution. No outcome-dependent reduction or protocol tuning."
+}

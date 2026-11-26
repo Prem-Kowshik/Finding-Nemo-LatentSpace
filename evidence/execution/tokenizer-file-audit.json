@@ -1,0 +1,52 @@
+{
+  "completed_at": "2026-10-31T17:57:16.494591+00:00",
+  "models": [
+    {
+      "downloaded_files_hashed": 13,
+      "finish_reasons_reproduce": true,
+      "model": "smollm2-135m",
+      "native_chat_template_reproduces": true,
+      "output_decode_reproduces": true,
+      "prompt_token_ids_reproduce": true,
+      "records_checked": 144
+    },
+    {
+      "downloaded_files_hashed": 13,
+      "finish_reasons_reproduce": true,
+      "model": "smollm2-360m",
+      "native_chat_template_reproduces": true,
+      "output_decode_reproduces": true,
+      "prompt_token_ids_reproduce": true,
+      "records_checked": 264
+    },
+    {
+      "downloaded_files_hashed": 9,
+      "finish_reasons_reproduce": true,
+      "model": "qwen25-05b",
+      "native_chat_template_reproduces": true,
+      "output_decode_reproduces": true,
+      "prompt_token_ids_reproduce": true,
+      "records_checked": 264
+    },
+    {
+      "downloaded_files_hashed": 9,
+      "finish_reasons_reproduce": true,
+      "model": "qwen3-06b",
+      "native_chat_template_reproduces": true,
+      "output_decode_reproduces": true,
+      "prompt_token_ids_reproduce": true,
+      "records_checked": 264
+    },
+    {
+      "downloaded_files_hashed": 9,
+      "finish_reasons_reproduce": true,
+      "model": "tinyllama-11b",
+      "native_chat_template_reproduces": true,
+      "output_decode_reproduces": true,
+      "prompt_token_ids_reproduce": true,
+      "records_checked": 144
+    }
+  ],
+  "new_generations": 0,
+  "status": "passed"
+}

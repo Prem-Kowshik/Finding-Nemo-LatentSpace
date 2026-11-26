@@ -1,0 +1,12 @@
+{
+  "all_other_parameters_unchanged": true,
+  "at": "2026-11-04T08:51:46.926304+00:00",
+  "elapsed_seconds": 10276.767620619998,
+  "engineering": 6,
+  "human_validation": "pending",
+  "peak_rss_kib": 10608072,
+  "restoration_equal": true,
+  "test": 672,
+  "validation": 144,
+  "zero_edit_equal": true
+}

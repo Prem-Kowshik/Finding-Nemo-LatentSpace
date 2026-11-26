@@ -1,0 +1,153 @@
+# FindingNemo packaging — installed EDITABLE from repo root: pip install -e ".[core,dev]"  (rationale below)
+# =====================================================================
+#
+#
+# Why this file lives at the repo ROOT (not under collab/foundation/): setuptools can
+# only package code at or below the pyproject's own directory. From collab/foundation/
+# the nemo/ package sits two levels up (../../nemo), out of reach; here at the root,
+# nemo/ is a direct subdirectory and packages cleanly. nemo/common.py also computes
+#     ROOT = Path(__file__).resolve().parents[1]
+# then reads data/corpus.jsonl and models.json relative to that ROOT. So the
+# package MUST be installed EDITABLE from a checkout:
+#
+#     python -m pip install -e ".[core,dev]"          # import + analyze + tests
+#     python -m pip install -e ".[core,experiments]"  # + real model runs (torch)
+#
+# A non-editable/wheel install would detach the code from data/ and
+# models.json and break every ROOT-relative read. Do not publish a wheel.
+#
+# Version pins below are taken from what the repo ACTUALLY ran, recorded in
+# results/study-001/*/manifest.json ("runtime") and requirements.txt:
+#   python 3.12.14 | torch 2.7.1+cpu | transformers 4.51.3
+#   huggingface-hub 0.36.0 | safetensors 0.6.2 | numpy 2.2.6
+#   scikit-learn 1.7.2 | matplotlib 3.10.7 | scipy 1.16.2 | pytest 8.4.2
+# Anything not observable in the repo is left loose with a comment and MUST
+# be verified before pinning.
+# =====================================================================
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finding-nemo"
+version = "0.1.0"                 # mirrors nemo/__init__.py __version__ = "0.1.0"
+description = "Controlled synthetic prompt-injection / instruction-hierarchy study on small open models (no paid inference)."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"  # pinned to the only version the repo evidences: results/study-001/*/manifest.json record CPython 3.12.14
+keywords = ["prompt-injection", "interpretability", "small-language-models", "activation-steering"]
+# NOTE: no LICENSE file exists at the repo root, so no license is declared
+# here. models.json records the *model weights* as Apache-2.0, which is NOT
+# the license of this code. Add a real LICENSE file before setting this.
+# license = { text = "TODO: add a LICENSE file first" }
+
+# The runtime pipeline imports ONLY numpy + scikit-learn at module top
+# (torch / transformers / huggingface_hub / matplotlib / filelock are
+# imported lazily inside functions). So the base install stays empty and the
+# real dependency sets live in the optional groups below; install the groups
+# you need. This keeps a plain `pip install .` from dragging in torch.
+dependencies = []
+
+[project.optional-dependencies]
+
+# --- core: import the `nemo` package and run `python -m nemo analyze` on
+#     already-cached activations, WITHOUT torch. These are the libraries the
+#     non-inference code paths actually import.
+#       numpy, scikit-learn  -> nemo/analysis.py, nemo/metrics.py (module top)
+#       matplotlib           -> nemo/analysis.py:79 (lazy, Agg backend) for pca.png
+#       scipy                -> hard dependency of scikit-learn (not imported directly by nemo)
+#       filelock             -> nemo/intervention.py:208 (lazy) for the run lock
+core = [
+  "numpy==2.2.6",
+  "scipy==1.16.2",
+  "scikit-learn==1.7.2",
+  "matplotlib==3.10.7",
+  "filelock==4.2.4",
+]
+
+# --- analysis: CPU-only statistics + figures workstream (NEXT_STEPS section
+#     B). No torch. scikit-learn is included because nemo/analysis.py imports
+#     it at module top, so the stats scripts that reuse it need it present.
+#     pandas + statsmodels are NOT yet imported anywhere in the repo (verified
+#     by grep); they are here for the planned permutation / Holm / BH work.
+analysis = [
+  "numpy==2.2.6",
+  "scipy==1.16.2",
+  "scikit-learn==1.7.2",
+  "matplotlib==3.10.7",
+  "pandas>=2.2",          # UNVERIFIED pin: not currently used by repo code
+  "statsmodels>=0.14",    # UNVERIFIED pin: not currently used by repo code
+]
+
+# --- experiments: run new model generations (the full inference path in
+#     nemo/runtime.py and the phase2-6 drivers).
+#       torch, transformers, huggingface-hub, safetensors -> nemo/runtime.py
+#       sentencepiece -> tokenizers for some pinned models (from requirements.txt)
+experiments = [
+  # torch 2.7.1 (CPU) was used (manifest "runtime"). Do NOT hard-pin
+  # "torch==2.7.1+cpu": local-version ("+cpu") specifiers are not installable
+  # from plain PyPI. requirements.txt:1 and README.md:168 only say to install
+  # torch "separately" and do NOT give the command (a real doc gap), so install
+  # the CPU build yourself, e.g.:
+  #   pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+  "torch>=2.7,<2.8",
+  "transformers==4.51.3",      # pinned on purpose: tests assert this exact version
+  "huggingface-hub==0.36.0",
+  "safetensors==0.6.2",
+  "sentencepiece==0.2.1",
+  "accelerate",   # UNVERIFIED: not imported by existing code; needed only for some new runs
+]
+
+# --- experiments-vllm: vLLM is requested by the packaging brief for new model
+#     runs, but it is NOT used by any existing code (verified by grep) and is
+#     very unlikely to co-resolve with the pinned transformers==4.51.3 above.
+#     Kept as its OWN extra so `pip install -e ".[experiments]"` stays solvable;
+#     install this in a separate environment. UNTESTED co-resolution.
+experiments-vllm = [
+  "vllm",   # UNVERIFIED pin; expect a transformers-version conflict with [experiments]
+]
+
+# --- report: rebuild the PDF reports (phase5/report/build.py,
+#     phase6/report/build.py use reportlab; phase5/report/verify.py uses
+#     PyMuPDF, imported as `fitz`).
+report = [
+  "reportlab",   # UNVERIFIED pin: no version recorded in repo evidence
+  "PyMuPDF",     # UNVERIFIED pin: imported as `fitz`; no version recorded
+]
+
+# --- dev: test + lint + type-check.
+dev = [
+  "pytest==8.4.2",   # from requirements.txt
+  "ruff",            # UNVERIFIED pin: not recorded in repo; pin after choosing
+  "mypy",            # UNVERIFIED pin: not recorded in repo; pin after choosing
+]
+
+[tool.setuptools]
+# Only the importable library is packaged. phase2-6/ and scripts/ are research
+# drivers run as `python -m phaseN.run` from the repo root, not installed
+# modules; data/, results/, evidence/ etc. are data, not code.
+packages = ["nemo"]
+
+[tool.ruff]
+# Never lint or reformat the hash-locked snapshots and retrospective copies:
+# nemo/common.py:43-44 hashes every nemo/*.py and the phases verify freeze.json
+# file hashes, so reformatting those trees would break audit/resume.
+target-version = "py312"  # matches the recorded CPython 3.12.14
+line-length = 160          # phase3-6 are intentionally dense one-liners
+extend-exclude = [
+  "evidence",
+  "phase3/retrospective",
+  "**/evidence",
+  "results",
+  "cumulative",
+]
+
+[tool.pytest.ini_options]
+# Keep auto-collection from wandering into evidence snapshots / retrospective
+# copies that contain importable .py with colliding basenames. Consequence: a bare
+# `pytest` collects ONLY tests/ (the nemo unit tests). The real entrypoint for the
+# WHOLE suite (per-phase pytest files + phase6 unittest) is `make test` /
+# collab/foundation/run_all_tests.sh, which runs each suite in its own process.
+testpaths = ["tests"]
+norecursedirs = ["evidence", "*/evidence", "phase3/retrospective", "results", "cumulative", ".git"]
+addopts = "-q"

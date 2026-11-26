@@ -1,0 +1,25 @@
+{
+  "agent_instructions_found": 0,
+  "cached_model_weights_found": 0,
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "disk_free_bytes": 30626930688,
+  "gpu_available": false,
+  "logical_cpus": 5,
+  "memory_bytes": 18882662400,
+  "network_policy": "restricted",
+  "network_policy_huggingface_allowed": false,
+  "observed_at": "2026-10-31T13:14:58.089699+00:00",
+  "runtime": {
+    "cpu_count": 5,
+    "packages": {
+      "huggingface-hub": "0.36.0",
+      "numpy": "2.2.6",
+      "safetensors": "0.6.2",
+      "scikit-learn": "1.7.2",
+      "torch": "2.7.1+cpu",
+      "transformers": "4.51.3"
+    },
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14"
+  }
+}

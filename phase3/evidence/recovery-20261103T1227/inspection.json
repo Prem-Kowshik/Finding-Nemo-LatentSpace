@@ -1,0 +1,26 @@
+{
+  "action": "12 supplemental equality checks then resume retained56-row journal with original supervisor",
+  "at": "2026-11-03T12:30:40.869402+00:00",
+  "boot_id": "e5f2f9f9-381c-4619-af32-5ca4571adcec",
+  "diagnosis": "Processes disappeared during managed-environment lifecycle interruption; exact termination cause not recorded. No inference/push error logged; Qwen never reached its60-output checkpoint.",
+  "last_output_at": "2026-11-03T11:52:54.729899+00:00",
+  "old_pids_absent": [
+    26370,
+    26371,
+    28771,
+    28528
+  ],
+  "qwen_retained_base": 56,
+  "qwen_verification": 8,
+  "recovery_wrapper_pid": 690,
+  "runtime_packages": {
+    "huggingface-hub": "0.36.0",
+    "numpy": "2.2.6",
+    "safetensors": "0.6.2",
+    "scikit-learn": "1.7.2",
+    "torch": "2.7.1+cpu",
+    "transformers": "4.51.3"
+  },
+  "scientific_sources": "unchanged; freeze hash verification passed",
+  "versions_match": true
+}

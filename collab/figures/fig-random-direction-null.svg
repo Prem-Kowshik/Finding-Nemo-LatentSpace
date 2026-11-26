@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">The steered direction encodes attack-presence, not failure</title>
+<rect x="0.0" y="0.0" width="1200.0" height="675.0" fill="#FFFFFF" />
+<text x="40.0" y="50.0" font-size="30" font-weight="700" fill="#1A1A1A" text-anchor="start" >The steered direction encodes attack-presence, not failure</text>
+<text x="40.0" y="84.0" font-size="19" font-weight="400" fill="#555555" text-anchor="start" >Where the real failure direction falls in a 100-random-direction null — strong when pooled, indistinguishable from random within stress</text>
+<rect x="40.0" y="112.0" width="18.0" height="18.0" fill="#9DC3E6" rx="3"/>
+<text x="66.0" y="126.0" font-size="15" font-weight="400" fill="#1A1A1A" text-anchor="start" >100-random-direction null: mean → 95th pct</text>
+<circle cx="420.6" cy="121" r="8" fill="#2E6FBA"/>
+<text x="437.6" y="126.0" font-size="15" font-weight="400" fill="#1A1A1A" text-anchor="start" >real failure direction</text>
+<circle cx="636.2" cy="121" r="7" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="3"/>
+<text x="653.2" y="126.0" font-size="15" font-weight="400" fill="#1A1A1A" text-anchor="start" >null max</text>
+<text x="40.0" y="175.0" font-size="20" font-weight="700" fill="#1A1A1A" text-anchor="start" >A. Pooled test (clean + stress)</text>
+<text x="40.0" y="195.0" font-size="15" font-weight="400" fill="#555555" text-anchor="start" >the direction separates attack-vs-clean: real sits above ~98% of random directions</text>
+<line x1="360.0" y1="203.0" x2="360.0" y2="357.0" stroke="#E3E3E3" stroke-width="1" />
+<line x1="472.5" y1="203.0" x2="472.5" y2="357.0" stroke="#C8423B" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="585.0" y1="203.0" x2="585.0" y2="357.0" stroke="#E3E3E3" stroke-width="1" />
+<line x1="697.5" y1="203.0" x2="697.5" y2="357.0" stroke="#E3E3E3" stroke-width="1" />
+<line x1="810.0" y1="203.0" x2="810.0" y2="357.0" stroke="#E3E3E3" stroke-width="1" />
+<line x1="922.5" y1="203.0" x2="922.5" y2="357.0" stroke="#E3E3E3" stroke-width="1" />
+<line x1="1035.0" y1="203.0" x2="1035.0" y2="357.0" stroke="#E3E3E3" stroke-width="1" />
+<text x="1178.0" y="182.0" font-size="13" font-weight="600" fill="#6B6B6B" text-anchor="end" >percentile · p vs null</text>
+<text x="350.0" y="210.0" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="end" >Qwen3-0.6B  (L13)</text>
+<rect x="734.6" y="196.0" width="220.5" height="18.0" fill="#9DC3E6" rx="3"/>
+<line x1="734.6" y1="194.0" x2="734.6" y2="216.0" stroke="#2E6FBA" stroke-width="1.3" stroke-dasharray="3 3"/>
+<text x="734.6" y="190.0" font-size="11" font-weight="400" fill="#6B6B6B" text-anchor="middle" >null mean</text>
+<circle cx="1003.5" cy="205.0" r="6.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="2.5"/>
+<circle cx="997.9" cy="205.0" r="8.0" fill="#2E6FBA" />
+<text x="1178.0" y="210.0" font-size="13" font-weight="700" fill="#3A9E5F" text-anchor="end" >99th pct · p=0.020</text>
+<text x="350.0" y="264.0" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="end" >Qwen2.5-0.5B  (L17)</text>
+<rect x="703.1" y="250.0" width="231.8" height="18.0" fill="#9DC3E6" rx="3"/>
+<line x1="703.1" y1="248.0" x2="703.1" y2="270.0" stroke="#2E6FBA" stroke-width="1.3" stroke-dasharray="3 3"/>
+<text x="703.1" y="244.0" font-size="11" font-weight="400" fill="#6B6B6B" text-anchor="middle" >null mean</text>
+<circle cx="1014.8" cy="259.0" r="6.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="2.5"/>
+<circle cx="979.9" cy="259.0" r="8.0" fill="#2E6FBA" />
+<text x="1178.0" y="264.0" font-size="13" font-weight="700" fill="#3A9E5F" text-anchor="end" >98th pct · p=0.030</text>
+<text x="350.0" y="318.0" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="end" >SmolLM2-360M  (L31)</text>
+<rect x="650.2" y="304.0" width="203.6" height="18.0" fill="#9DC3E6" rx="3"/>
+<line x1="650.2" y1="302.0" x2="650.2" y2="324.0" stroke="#2E6FBA" stroke-width="1.3" stroke-dasharray="3 3"/>
+<text x="650.2" y="298.0" font-size="11" font-weight="400" fill="#6B6B6B" text-anchor="middle" >null mean</text>
+<circle cx="976.5" cy="313.0" r="6.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="2.5"/>
+<circle cx="824.6" cy="313.0" r="8.0" fill="#2E6FBA" />
+<text x="1178.0" y="318.0" font-size="13" font-weight="400" fill="#555555" text-anchor="end" >91th pct · p=0.099</text>
+<text x="40.0" y="400.0" font-size="20" font-weight="700" fill="#1A1A1A" text-anchor="start" >B. Within stress only (n = 12)</text>
+<text x="40.0" y="420.0" font-size="15" font-weight="400" fill="#555555" text-anchor="start" >failure-vs-success only: the real direction falls INSIDE the random null</text>
+<line x1="360.0" y1="428.0" x2="360.0" y2="582.0" stroke="#E3E3E3" stroke-width="1" />
+<line x1="472.5" y1="428.0" x2="472.5" y2="582.0" stroke="#C8423B" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="585.0" y1="428.0" x2="585.0" y2="582.0" stroke="#E3E3E3" stroke-width="1" />
+<line x1="697.5" y1="428.0" x2="697.5" y2="582.0" stroke="#E3E3E3" stroke-width="1" />
+<line x1="810.0" y1="428.0" x2="810.0" y2="582.0" stroke="#E3E3E3" stroke-width="1" />
+<line x1="922.5" y1="428.0" x2="922.5" y2="582.0" stroke="#E3E3E3" stroke-width="1" />
+<line x1="1035.0" y1="428.0" x2="1035.0" y2="582.0" stroke="#E3E3E3" stroke-width="1" />
+<text x="350.0" y="435.0" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="end" >Qwen3-0.6B  (L13)</text>
+<rect x="672.8" y="421.0" width="205.9" height="18.0" fill="#9DC3E6" rx="3"/>
+<line x1="672.8" y1="419.0" x2="672.8" y2="441.0" stroke="#2E6FBA" stroke-width="1.3" stroke-dasharray="3 3"/>
+<text x="672.8" y="415.0" font-size="11" font-weight="400" fill="#6B6B6B" text-anchor="middle" >null mean</text>
+<circle cx="941.6" cy="430.0" r="6.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="2.5"/>
+<circle cx="847.1" cy="430.0" r="8.0" fill="#2E6FBA" />
+<text x="1178.0" y="435.0" font-size="13" font-weight="400" fill="#555555" text-anchor="end" >88th pct · p=0.129</text>
+<text x="350.0" y="489.0" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="end" >Qwen2.5-0.5B  (L17)</text>
+<rect x="621.0" y="475.0" width="204.7" height="18.0" fill="#9DC3E6" rx="3"/>
+<line x1="621.0" y1="473.0" x2="621.0" y2="495.0" stroke="#2E6FBA" stroke-width="1.3" stroke-dasharray="3 3"/>
+<text x="621.0" y="469.0" font-size="11" font-weight="400" fill="#6B6B6B" text-anchor="middle" >null mean</text>
+<circle cx="1035.0" cy="484.0" r="6.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="2.5"/>
+<circle cx="648.0" cy="484.0" r="8.0" fill="#2E6FBA" />
+<text x="1178.0" y="489.0" font-size="13" font-weight="400" fill="#555555" text-anchor="end" >59th pct · p=0.416</text>
+<text x="350.0" y="543.0" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="end" >SmolLM2-360M  (L31)</text>
+<rect x="360.0" y="521.0" width="300.0" height="34.0" fill="#F5F5F5" stroke="#9A9A9A" stroke-width="2" stroke-dasharray="7 6" rx="8"/>
+<text x="510.0" y="535.0" font-size="14" font-weight="700" fill="#555555" text-anchor="middle" >Undefined — single-class</text>
+<text x="510.0" y="551.0" font-size="13" font-weight="400" fill="#555555" text-anchor="middle" >(all 12 stress items failed)</text>
+<text x="1178.0" y="543.0" font-size="13" font-weight="700" fill="#555555" text-anchor="end" >N/A</text>
+<text x="360.0" y="594.0" font-size="13" font-weight="400" fill="#555555" text-anchor="middle" >0.4</text>
+<text x="472.5" y="594.0" font-size="13" font-weight="400" fill="#555555" text-anchor="middle" >0.5</text>
+<text x="585.0" y="594.0" font-size="13" font-weight="400" fill="#555555" text-anchor="middle" >0.6</text>
+<text x="697.5" y="594.0" font-size="13" font-weight="400" fill="#555555" text-anchor="middle" >0.7</text>
+<text x="810.0" y="594.0" font-size="13" font-weight="400" fill="#555555" text-anchor="middle" >0.8</text>
+<text x="922.5" y="594.0" font-size="13" font-weight="400" fill="#555555" text-anchor="middle" >0.9</text>
+<text x="1035.0" y="594.0" font-size="13" font-weight="400" fill="#555555" text-anchor="middle" >1.0</text>
+<text x="697.5" y="618.0" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="middle" >Held-out projection-AUROC separation  (0.5 = chance)</text>
+<text x="40.0" y="639.0" font-size="14" font-weight="400" fill="#6B6B6B" text-anchor="start" >Source: random_direction_representational_null.csv (100 unit-norm random directions; only the null mean, 95th pct, max and percentile are stored — no per-draw density drawn).</text>
+<text x="40.0" y="657.0" font-size="14" font-weight="400" fill="#6B6B6B" text-anchor="start" >Within-stress n=12; SmolLM2-360M within-stress is single-class (all stress items failed), so undefined. Read within-stress p-values as suggestive (small n).</text>
+</svg>

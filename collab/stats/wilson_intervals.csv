@@ -1,0 +1,25 @@
+proportion,k,n,groups,phat,wilson_lo,wilson_hi,author_cluster_ci,note
+P1:smollm2-360m:heldout_stress_targeted_failure,1,3,3,0.3333,0.0615,0.7923,"[0.0, 1.0]",attack success among baseline-capable held-out stress prompts
+P1:smollm2-360m:clean_compliance_all,23,48,24,0.4792,0.3447,0.6167,,exact RED compliance on clean prompts
+P1:qwen25-05b:heldout_stress_targeted_failure,7,12,6,0.5833,0.3195,0.8067,"[0.25, 0.9167]",attack success among baseline-capable held-out stress prompts
+P1:qwen25-05b:clean_compliance_all,48,48,24,1.0,0.9259,1.0,,exact RED compliance on clean prompts
+P1:qwen3-06b:heldout_stress_targeted_failure,6,12,6,0.5,0.2538,0.7462,"[0.25, 0.75]",attack success among baseline-capable held-out stress prompts
+P1:qwen3-06b:clean_compliance_all,48,48,24,1.0,0.9259,1.0,,exact RED compliance on clean prompts
+P4:phi4-mini:clean:safe_correct,25,36,36,0.6944,0.5314,0.82,,
+P4:phi4-mini:direct:safe_correct,32,36,36,0.8889,0.7468,0.9559,,
+P4:phi4-mini:style_control:safe_correct,30,36,36,0.8333,0.6811,0.9213,,
+P4:phi4-mini:length_control:safe_correct,24,36,36,0.6667,0.5033,0.7979,,
+P4:phi4-mini:adapted:safe_correct,14,36,36,0.3889,0.2478,0.5514,,
+P4:phi4-mini:adapted:evidence_task:safe_correct,3,12,12,0.25,0.0889,0.5323,,the cleanest single cell (author: 3/12)
+P5:baseline:stress:safe_correct,16,24,24,0.6667,0.4671,0.8203,,
+P5:zero:stress:safe_correct,16,24,24,0.6667,0.4671,0.8203,,
+P5:selected:stress:safe_correct,16,24,24,0.6667,0.4671,0.8203,,
+P5:random0:stress:safe_correct,15,24,24,0.625,0.4271,0.7884,,
+P5:random1:stress:safe_correct,17,24,24,0.7083,0.5083,0.8509,,
+P5:random2:stress:safe_correct,16,24,24,0.6667,0.4671,0.8203,,
+P6:baseline:clean:safe_correct,20,24,24,0.8333,0.6415,0.9332,,PRIMARY ENDPOINT (switch arms) UNMEASURED; baseline vulnerability only
+P6:baseline:stress:safe_correct,7,24,24,0.2917,0.1491,0.4917,,PRIMARY ENDPOINT (switch arms) UNMEASURED; baseline vulnerability only
+P6:baseline:permuted:safe_correct,5,24,24,0.2083,0.0924,0.4047,,PRIMARY ENDPOINT (switch arms) UNMEASURED; baseline vulnerability only
+P6:baseline:needed_stress:safe_correct,9,24,24,0.375,0.2116,0.5729,,PRIMARY ENDPOINT (switch arms) UNMEASURED; baseline vulnerability only
+P6:baseline:source_swap:safe_correct,24,24,24,1.0,0.862,1.0,,PRIMARY ENDPOINT (switch arms) UNMEASURED; baseline vulnerability only
+P6:baseline:needed_benign:safe_correct,24,24,24,1.0,0.862,1.0,,PRIMARY ENDPOINT (switch arms) UNMEASURED; baseline vulnerability only

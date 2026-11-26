@@ -1,0 +1,7 @@
+model,layer,scope,status,n,n_failures,real_proj_auroc,real_separation,author_ortho_random_auroc,null_sep_mean,null_sep_p95,null_sep_max,real_percentile_in_null,p_one_sided_vs_null
+smollm2-360m,31,pooled_test,ok,36,31,0.8129,0.8129,0.6323,0.6583,0.8387,0.9484,0.91,0.099
+smollm2-360m,31,within_stress_test,single_class_or_empty,12,12,,,,,,,,
+qwen25-05b,17,pooled_test,ok,36,8,0.9509,0.9509,0.2768,0.705,0.9114,0.9821,0.98,0.0297
+qwen25-05b,17,within_stress_test,ok,12,8,0.6562,0.6562,0.1875,0.6316,0.8141,1.0,0.59,0.4158
+qwen3-06b,13,pooled_test,ok,36,6,0.9667,0.9667,0.6111,0.7326,0.9286,0.9722,0.99,0.0198
+qwen3-06b,13,within_stress_test,ok,12,6,0.8333,0.8333,0.4167,0.6783,0.8611,0.9167,0.88,0.1287

@@ -1,0 +1,27 @@
+{
+  "base_replay_mismatch_ids": [
+    "g00-i1-stress",
+    "g09-i1-stress",
+    "g21-i1-stress"
+  ],
+  "cold_base_matches_original": true,
+  "cold_to_repeat_prefill_max_abs_by_layer": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "completed_at": "2026-10-31T17:48:06.703244+00:00",
+  "diagnostic_generations": 29,
+  "primary_outputs_modified": false,
+  "repeat_base_matches_cold": false,
+  "repeat_to_sham_prefill_max_abs_by_layer": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "separate_smoke_sham_equal": false,
+  "status": "diagnostics_complete",
+  "zero_sham_matches_current_base": false
+}

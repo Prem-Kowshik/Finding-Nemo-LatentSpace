@@ -1,0 +1,22 @@
+{
+  "n": 3,
+  "note": "seeded-greedy reproducibility check; drift is expected under batching, not a failure",
+  "rows": [
+    {
+      "finish_equal": true,
+      "id": "g00-i0-clean",
+      "text_equal": true
+    },
+    {
+      "finish_equal": true,
+      "id": "g00-i1-clean",
+      "text_equal": true
+    },
+    {
+      "finish_equal": true,
+      "id": "g01-i0-clean",
+      "text_equal": true
+    }
+  ],
+  "text_reproduced": 3
+}

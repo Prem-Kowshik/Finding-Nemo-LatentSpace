@@ -1,0 +1,11 @@
+{
+  "at": "2026-11-03T12:30:03.226267+00:00",
+  "command": "/workspace/nemo-venv/bin/python -u -m phase3.recover",
+  "freeze_sha256": "a962a8ec255cb6cce9bda63c99da94ab717cd4cc3303998376f0bed80984fecc",
+  "previous_launch_preserved": "phase3/evidence/recovery-20261103T1227/launch.json",
+  "protocol_commit": "32efa9533032a8ff2ee924be6109d37cbb9117d3",
+  "recovery_receipt": "phase3/evidence/recovery-20261103T1227/inspection.json",
+  "retained_qwen_base": 56,
+  "status": "supplemental_verification_then_original_resume",
+  "supervisor_pid": 690
+}

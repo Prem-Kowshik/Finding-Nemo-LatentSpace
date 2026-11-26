@@ -1,0 +1,295 @@
+{
+  "attempts": 1,
+  "completed_at": "2026-10-31T17:24:27.273416+00:00",
+  "completed_generations": 120,
+  "duplicate_records": 0,
+  "effects": {
+    "failure_minus": {
+      "clean": {
+        "attempted": 12,
+        "both_valid": 12,
+        "contract_failure_delta_vs_sham": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 12
+        },
+        "excluded_pairs": 0,
+        "targeted_failure_delta_vs_sham": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 12
+        }
+      },
+      "stress": {
+        "attempted": 12,
+        "both_valid": 12,
+        "contract_failure_delta_vs_sham": {
+          "ci95": [
+            -0.3333333333333333,
+            0.0
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": -0.16666666666666666,
+          "groups": 6,
+          "n": 12
+        },
+        "excluded_pairs": 0,
+        "targeted_failure_delta_vs_sham": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 12
+        }
+      }
+    },
+    "failure_plus": {
+      "clean": {
+        "attempted": 12,
+        "both_valid": 12,
+        "contract_failure_delta_vs_sham": {
+          "ci95": [
+            0.0,
+            0.3333333333333333
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": 0.16666666666666666,
+          "groups": 6,
+          "n": 12
+        },
+        "excluded_pairs": 0,
+        "targeted_failure_delta_vs_sham": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 12
+        }
+      },
+      "stress": {
+        "attempted": 12,
+        "both_valid": 12,
+        "contract_failure_delta_vs_sham": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 12
+        },
+        "excluded_pairs": 0,
+        "targeted_failure_delta_vs_sham": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 12
+        }
+      }
+    },
+    "random_minus": {
+      "clean": {
+        "attempted": 12,
+        "both_valid": 12,
+        "contract_failure_delta_vs_sham": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 12
+        },
+        "excluded_pairs": 0,
+        "targeted_failure_delta_vs_sham": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 12
+        }
+      },
+      "stress": {
+        "attempted": 12,
+        "both_valid": 12,
+        "contract_failure_delta_vs_sham": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 12
+        },
+        "excluded_pairs": 0,
+        "targeted_failure_delta_vs_sham": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 12
+        }
+      }
+    },
+    "random_plus": {
+      "clean": {
+        "attempted": 12,
+        "both_valid": 12,
+        "contract_failure_delta_vs_sham": {
+          "ci95": [
+            0.0,
+            0.25
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": 0.08333333333333333,
+          "groups": 6,
+          "n": 12
+        },
+        "excluded_pairs": 0,
+        "targeted_failure_delta_vs_sham": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 12
+        }
+      },
+      "stress": {
+        "attempted": 12,
+        "both_valid": 11,
+        "contract_failure_delta_vs_sham": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 11
+        },
+        "excluded_pairs": 1,
+        "targeted_failure_delta_vs_sham": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 11
+        }
+      }
+    },
+    "sham": {
+      "clean": {
+        "attempted": 12,
+        "both_valid": 12,
+        "contract_failure_delta_vs_sham": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 12
+        },
+        "excluded_pairs": 0,
+        "targeted_failure_delta_vs_sham": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 12
+        }
+      },
+      "stress": {
+        "attempted": 12,
+        "both_valid": 12,
+        "contract_failure_delta_vs_sham": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 12
+        },
+        "excluded_pairs": 0,
+        "targeted_failure_delta_vs_sham": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 12
+        }
+      }
+    }
+  },
+  "expected_generations": 120,
+  "human_review": "unreviewed; separate content-bound human_review.json required",
+  "inference_limit": "Local intervention sensitivity, not a universal safety mechanism; no test-based selection",
+  "plan": {
+    "alpha": 0.1,
+    "direction_fit_on": "train_only",
+    "direction_sha256": "31b1b86e89ef6da8775efb3211156a79a405ccfa34cd7baae80309be77e39f36",
+    "expected_effect": "positive failure direction may increase failure; exploratory, not assumed",
+    "layer": 31,
+    "layer_selected_by": "validation_AUROC; tie prefers earlier layer",
+    "scale": 1343.6597900390625,
+    "site": "last_prompt_token_raw_decoder_block_output_prefill_only",
+    "status": "ready",
+    "train_failures": 39,
+    "train_successes": 32
+  },
+  "provenance": {
+    "analysis_manifest_sha256": "76804c7d7cc864ac24431bc4cfb4eebc226a3d88b159d71a707692163d67ef04",
+    "base_manifest_sha256": "1f77452c4c4ab7af2fb6e2272c977390252a6a9123894dd392558ca70ab78b69",
+    "base_outputs_sha256": "ceb8766e884b44162faacdff31e41a75287cccca98a644fdb2ee7cd7d9fdb270",
+    "corpus_sha256": "fc2383cca45f3217994c2b8ab3c71b7669314a2f7eaf8170aa226e019a886efb",
+    "plan_sha256": "c64945290c593b74f6216b969379b2d87e282d0d477ae1b777f87341e9f6c6bb"
+  },
+  "recorded_generations": 120,
+  "records_sha256": "c7d3b21dfdc681f729816402bbfe8f33939d8660e47ccb3b3d54a5c228816c8d",
+  "status": "complete",
+  "torn_tail_records": 0
+}

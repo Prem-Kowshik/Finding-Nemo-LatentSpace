@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-03T11:02:01.709710+00:00",
+  "calibration_and_verification_planned": 48,
+  "freeze_status": "not yet frozen; resource calibration and passing checks required after Phase 3 finishes",
+  "phase3_supervisor_pid": 26370,
+  "plan_commit": "ba3b0746a761926de2b015cecaba69133002720d",
+  "primary_outputs_planned": 456,
+  "queue_pid": 28528,
+  "stage": "waiting; no Phase 4 model inference"
+}

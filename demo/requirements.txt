@@ -1,0 +1,9 @@
+# For a Google Colab or Kaggle GPU notebook (torch is already installed there).
+# Do not install these on a laptop: the demo runs on the cloud GPU, and the phone only opens a link.
+transformers>=4.56,<5
+accelerate>=0.34
+datasets>=2.20
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+qrcode>=7.4

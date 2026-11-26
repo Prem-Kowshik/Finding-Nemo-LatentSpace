@@ -1,0 +1,16 @@
+{
+  "pooled": {
+    "reason": "training_or_validation_has_fewer_than_two_resolved_classes",
+    "status": "skipped",
+    "test_n": 70,
+    "train_n": 84,
+    "validation_n": 34
+  },
+  "within_stress": {
+    "reason": "training_or_validation_has_fewer_than_two_resolved_classes",
+    "status": "skipped",
+    "test_n": 22,
+    "train_n": 32,
+    "validation_n": 12
+  }
+}

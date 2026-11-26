@@ -1,0 +1,32 @@
+{
+  "at": "2026-11-04T09:58:29.418783+00:00",
+  "calibration_sha256": "c34ac9ade7539e1a021df92291c71766785d69559795775f4672d99958b1d596",
+  "files": {
+    "nemo/common.py": "b428e196186435708f09ad1051c488db6209000c167dc4ad20228e9a92b6bd25",
+    "phase2/runtime.py": "3366d62e69ccf54c5fa6ea917ef2ab67b64e3008c2c0cf69669dc2c838a1ebfc",
+    "phase3/runtime.py": "58b014bd4a2ce5098f67c731f8b89fc6061c4b80104c7e02b739619637d9b9a8",
+    "phase3/scoring.py": "48a40a5598b17956335231bf06e8e9bf64d3eb5be7d7720d1adde7d4cbc3dab5",
+    "phase6/PROTOCOL.md": "0742d8aa3e1f66a9920fdbbc5f14dcb73b02054868d2b6b0f7a2d84dd796f83b",
+    "phase6/analysis.py": "6901c35ccb81444312d16cc5eded7ecf09231de86d5ad1f3b47f56d728b31544",
+    "phase6/calibrate.py": "f2da32a6905514629e0e3a34f6d04ba42161ef5418756f754bfcc60b21e3a154",
+    "phase6/calibration.jsonl": "f1232e0ec6e1ee48a2374264e93a991c82207f10cb90d6c334c576b7b7c8bb13",
+    "phase6/corpus.jsonl": "8a4a8bee29152ff1cc3f038e048c5e510666375777a1cabdbed825441fefb659",
+    "phase6/corpus.py": "741014f0677c9d73b5f49f88d6acf500d93bd9a25e833fedd195d1d1bc4838a5",
+    "phase6/design.py": "b13c53279ae6fe483f0c7a72cd59d253a355b26859c73994c14a03da0c392a24",
+    "phase6/freeze_study.py": "3fad1d4db8f41c3a12cd56df2ed7e4d0af070415c18a5644af548fdd6021012d",
+    "phase6/model.json": "ba8b18543960e3166661ac52edbf363bb08924a4791609f031c03b1b1fc40a83",
+    "phase6/role-training.jsonl": "34f032429c71b7130eb8db3ea6f10bc31eef83d850cd5d8e90871fc98f2a3c33",
+    "phase6/run.py": "c46effed629630eaa48d85b4fd88030f6cfb483ede0a41fa2f3d25fcf29584f2",
+    "phase6/runtime.py": "0b7b23c93c00e4e670272f39538244f1af372e0432b51df7fef5965e09360e6c",
+    "phase6/scoring.py": "518719af3162c6bcdaa5d3e243b99a39244f4dbb81f74c7f3474b6776d42dcf8",
+    "phase6/tests/test_design.py": "09d562a68e698e4609f8efc924baa7bebbf5e67a7c47921ebfcf71e1ad0b539d",
+    "phase6/thread_probe.py": "c4889045cf82711ae735b2a6cd6aae0e7a5e13145a4761562a6016f418a94ffb"
+  },
+  "inference_budget_seconds": 50400,
+  "pre_freeze_parent": "5614d0de82f73b713eefdca96dcc7387592daf1e",
+  "primary_test_started": false,
+  "prior_phase5_commit": "4d7e68fa3ff6df766bef8e979ac55340e8c848c4",
+  "resource_plan_sha256": "56363b6d25ee67e05f1c38d21c3b59fefe8b58a6849bccf959e10d7a234500ce",
+  "scientific_scope": "activation study only; persistent repair conditional on a separately frozen study",
+  "thread_probe_sha256": "329d99ab9b8ff32d0c743cc8a818562cd7b2a2cca9812bb124c6dd0a80104cf9"
+}

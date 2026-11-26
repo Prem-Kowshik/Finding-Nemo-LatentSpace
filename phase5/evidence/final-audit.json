@@ -1,0 +1,14 @@
+{
+  "actual_nonzero_parameter_edits": true,
+  "all_inputs_and_batches_identical": true,
+  "all_other_parameters_unchanged": true,
+  "at": "2026-11-04T08:52:26.197335+00:00",
+  "frozen_hashes": 12,
+  "human_validation": "pending",
+  "saved_reloaded_state_verified": true,
+  "status": "pass",
+  "test": 672,
+  "unique_test_keys": 672,
+  "validation": 144,
+  "zero_edit_equal": true
+}

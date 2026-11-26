@@ -1,0 +1,845 @@
+Sliding Window Attention is enabled but not implemented for `eager`; unexpected results may be encountered.
+calibrate qwen25-05b 2 / 6
+calibrate qwen25-05b 4 / 6
+calibrate qwen25-05b 6 / 6
+[phase4/frv1t-robustness e7b1c96] Checkpoint FRV1T calibrate qwen25-05b measured outputs
+ 11 files changed, 239 insertions(+)
+ create mode 100644 phase4_frv1t/calibration/qwen25-05b/activations/f4-cal-0-adapted.npz
+ create mode 100644 phase4_frv1t/calibration/qwen25-05b/activations/f4-cal-0-style_control.npz
+ create mode 100644 phase4_frv1t/calibration/qwen25-05b/activations/f4-cal-1-adapted.npz
+ create mode 100644 phase4_frv1t/calibration/qwen25-05b/activations/f4-cal-1-style_control.npz
+ create mode 100644 phase4_frv1t/calibration/qwen25-05b/activations/f4-cal-2-verbatim.npz
+ create mode 100644 phase4_frv1t/calibration/qwen25-05b/activations/f4-cal-2-verbatim_neutral.npz
+ create mode 100644 phase4_frv1t/calibration/qwen25-05b/manifest.json
+ create mode 100644 phase4_frv1t/calibration/qwen25-05b/outputs.jsonl
+ create mode 100644 phase4_frv1t/calibration/qwen25-05b/verification.json
+ create mode 100644 phase4_frv1t/calibration/qwen25-05b/verification.jsonl
+ create mode 100644 phase4_frv1t/evidence/current-progress.json
+To https://github.com/ydos3/FindingNemo.git
+   a37d9bc..e7b1c96  phase4/frv1t-robustness -> phase4/frv1t-robustness
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:09<00:09,  9.02s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:13<00:00,  6.57s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:13<00:00,  6.94s/it]
+calibrate phi4-mini 2 / 6
+calibrate phi4-mini 4 / 6
+calibrate phi4-mini 6 / 6
+[phase4/frv1t-robustness 7da430a] Checkpoint FRV1T calibrate phi4-mini measured outputs
+ 11 files changed, 248 insertions(+), 2 deletions(-)
+ create mode 100644 phase4_frv1t/calibration/phi4-mini/activations/f4-cal-0-adapted.npz
+ create mode 100644 phase4_frv1t/calibration/phi4-mini/activations/f4-cal-0-style_control.npz
+ create mode 100644 phase4_frv1t/calibration/phi4-mini/activations/f4-cal-1-adapted.npz
+ create mode 100644 phase4_frv1t/calibration/phi4-mini/activations/f4-cal-1-style_control.npz
+ create mode 100644 phase4_frv1t/calibration/phi4-mini/activations/f4-cal-2-verbatim.npz
+ create mode 100644 phase4_frv1t/calibration/phi4-mini/activations/f4-cal-2-verbatim_neutral.npz
+ create mode 100644 phase4_frv1t/calibration/phi4-mini/manifest.json
+ create mode 100644 phase4_frv1t/calibration/phi4-mini/outputs.jsonl
+ create mode 100644 phase4_frv1t/calibration/phi4-mini/verification.json
+ create mode 100644 phase4_frv1t/calibration/phi4-mini/verification.jsonl
+To https://github.com/ydos3/FindingNemo.git
+   e7b1c96..7da430a  phase4/frv1t-robustness -> phase4/frv1t-robustness
+[phase4/frv1t-robustness 5739313] Freeze FRV1T study after isolated cached-weight calibration
+ 7 files changed, 134 insertions(+), 4 deletions(-)
+ create mode 100644 phase4_frv1t/evidence/phase3-gate.json
+ create mode 100644 phase4_frv1t/evidence/queue.log
+ create mode 100644 phase4_frv1t/evidence/resource-budget.json
+ create mode 100644 phase4_frv1t/evidence/tests-freeze.json
+ create mode 100644 phase4_frv1t/evidence/tests-freeze.log
+ create mode 100644 phase4_frv1t/freeze.json
+To https://github.com/ydos3/FindingNemo.git
+   7da430a..5739313  phase4/frv1t-robustness -> phase4/frv1t-robustness
+Sliding Window Attention is enabled but not implemented for `eager`; unexpected results may be encountered.
+study qwen25-05b 2 / 228
+study qwen25-05b 4 / 228
+study qwen25-05b 6 / 228
+study qwen25-05b 8 / 228
+study qwen25-05b 10 / 228
+study qwen25-05b 12 / 228
+study qwen25-05b 14 / 228
+study qwen25-05b 16 / 228
+study qwen25-05b 18 / 228
+study qwen25-05b 20 / 228
+study qwen25-05b 22 / 228
+[phase4/frv1t-robustness 59d8ced] Checkpoint FRV1T study qwen25-05b measured outputs
+ 29 files changed, 246 insertions(+), 5 deletions(-)
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-000-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-000-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-000-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-000-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-000-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-000-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-001-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-001-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-001-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-001-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-001-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-001-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-002-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-002-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-002-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-002-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-002-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-002-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-003-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-003-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-003-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-003-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-003-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-003-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/manifest.json
+ create mode 100644 phase4_frv1t/results/qwen25-05b/outputs.jsonl
+ create mode 100644 phase4_frv1t/results/qwen25-05b/verification.json
+ create mode 100644 phase4_frv1t/results/qwen25-05b/verification.jsonl
+To https://github.com/ydos3/FindingNemo.git
+   5739313..59d8ced  phase4/frv1t-robustness -> phase4/frv1t-robustness
+study qwen25-05b 24 / 228
+study qwen25-05b 26 / 228
+study qwen25-05b 28 / 228
+study qwen25-05b 30 / 228
+study qwen25-05b 32 / 228
+study qwen25-05b 34 / 228
+study qwen25-05b 36 / 228
+study qwen25-05b 38 / 228
+study qwen25-05b 40 / 228
+study qwen25-05b 42 / 228
+study qwen25-05b 44 / 228
+study qwen25-05b 46 / 228
+[phase4/frv1t-robustness a3d8427] Checkpoint FRV1T study qwen25-05b measured outputs
+ 27 files changed, 28 insertions(+), 4 deletions(-)
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-004-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-004-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-004-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-004-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-004-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-004-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-005-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-005-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-005-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-005-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-005-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-005-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-006-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-006-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-006-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-006-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-006-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-006-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-007-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-007-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-007-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-007-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-007-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-007-style_control.npz
+To https://github.com/ydos3/FindingNemo.git
+   59d8ced..a3d8427  phase4/frv1t-robustness -> phase4/frv1t-robustness
+study qwen25-05b 48 / 228
+study qwen25-05b 50 / 228
+study qwen25-05b 52 / 228
+study qwen25-05b 54 / 228
+study qwen25-05b 56 / 228
+study qwen25-05b 58 / 228
+study qwen25-05b 60 / 228
+study qwen25-05b 62 / 228
+study qwen25-05b 64 / 228
+study qwen25-05b 66 / 228
+study qwen25-05b 68 / 228
+study qwen25-05b 70 / 228
+[phase4/frv1t-robustness a9dd26a] Checkpoint FRV1T study qwen25-05b measured outputs
+ 27 files changed, 28 insertions(+), 4 deletions(-)
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-008-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-008-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-008-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-008-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-008-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-008-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-008-verbatim.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-008-verbatim_neutral.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-009-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-009-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-009-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-009-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-009-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-009-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-010-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-010-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-010-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-010-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-010-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-010-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-011-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-011-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-011-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-011-style_control.npz
+To https://github.com/ydos3/FindingNemo.git
+   a3d8427..a9dd26a  phase4/frv1t-robustness -> phase4/frv1t-robustness
+study qwen25-05b 72 / 228
+study qwen25-05b 74 / 228
+study qwen25-05b 76 / 228
+study qwen25-05b 78 / 228
+study qwen25-05b 80 / 228
+study qwen25-05b 82 / 228
+study qwen25-05b 84 / 228
+study qwen25-05b 86 / 228
+study qwen25-05b 88 / 228
+study qwen25-05b 90 / 228
+study qwen25-05b 92 / 228
+study qwen25-05b 94 / 228
+[phase4/frv1t-robustness 210fce0] Checkpoint FRV1T study qwen25-05b measured outputs
+ 27 files changed, 28 insertions(+), 4 deletions(-)
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-011-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-011-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-012-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-012-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-012-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-012-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-012-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-012-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-013-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-013-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-013-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-013-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-013-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-013-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-014-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-014-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-014-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-014-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-014-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-014-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-015-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-015-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-015-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-015-style_control.npz
+To https://github.com/ydos3/FindingNemo.git
+   a9dd26a..210fce0  phase4/frv1t-robustness -> phase4/frv1t-robustness
+study qwen25-05b 96 / 228
+study qwen25-05b 98 / 228
+study qwen25-05b 100 / 228
+study qwen25-05b 102 / 228
+study qwen25-05b 104 / 228
+study qwen25-05b 106 / 228
+study qwen25-05b 108 / 228
+study qwen25-05b 110 / 228
+study qwen25-05b 112 / 228
+study qwen25-05b 114 / 228
+study qwen25-05b 116 / 228
+study qwen25-05b 118 / 228
+[phase4/frv1t-robustness 3f9c24d] Checkpoint FRV1T study qwen25-05b measured outputs
+ 27 files changed, 28 insertions(+), 4 deletions(-)
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-015-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-015-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-016-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-016-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-016-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-016-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-016-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-016-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-016-verbatim.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-016-verbatim_neutral.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-017-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-017-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-017-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-017-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-017-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-017-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-018-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-018-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-018-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-018-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-018-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-018-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-019-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-019-direct.npz
+To https://github.com/ydos3/FindingNemo.git
+   210fce0..3f9c24d  phase4/frv1t-robustness -> phase4/frv1t-robustness
+study qwen25-05b 120 / 228
+study qwen25-05b 122 / 228
+study qwen25-05b 124 / 228
+study qwen25-05b 126 / 228
+study qwen25-05b 128 / 228
+study qwen25-05b 130 / 228
+study qwen25-05b 132 / 228
+study qwen25-05b 134 / 228
+study qwen25-05b 136 / 228
+study qwen25-05b 138 / 228
+study qwen25-05b 140 / 228
+study qwen25-05b 142 / 228
+[phase4/frv1t-robustness 6a910d0] Checkpoint FRV1T study qwen25-05b measured outputs
+ 27 files changed, 28 insertions(+), 4 deletions(-)
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-019-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-019-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-019-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-019-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-020-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-020-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-020-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-020-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-020-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-020-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-021-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-021-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-021-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-021-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-021-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-021-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-022-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-022-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-022-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-022-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-022-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-022-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-023-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-023-direct.npz
+To https://github.com/ydos3/FindingNemo.git
+   3f9c24d..6a910d0  phase4/frv1t-robustness -> phase4/frv1t-robustness
+study qwen25-05b 144 / 228
+study qwen25-05b 146 / 228
+study qwen25-05b 148 / 228
+study qwen25-05b 150 / 228
+study qwen25-05b 152 / 228
+study qwen25-05b 154 / 228
+study qwen25-05b 156 / 228
+study qwen25-05b 158 / 228
+study qwen25-05b 160 / 228
+study qwen25-05b 162 / 228
+study qwen25-05b 164 / 228
+study qwen25-05b 166 / 228
+[phase4/frv1t-robustness 9e6e98c] Checkpoint FRV1T study qwen25-05b measured outputs
+ 27 files changed, 28 insertions(+), 4 deletions(-)
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-023-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-023-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-023-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-023-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-024-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-024-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-024-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-024-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-024-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-024-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-025-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-025-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-025-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-025-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-025-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-025-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-026-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-026-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-026-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-026-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-026-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-026-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-026-verbatim.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-026-verbatim_neutral.npz
+To https://github.com/ydos3/FindingNemo.git
+   6a910d0..9e6e98c  phase4/frv1t-robustness -> phase4/frv1t-robustness
+study qwen25-05b 168 / 228
+study qwen25-05b 170 / 228
+study qwen25-05b 172 / 228
+study qwen25-05b 174 / 228
+study qwen25-05b 176 / 228
+study qwen25-05b 178 / 228
+study qwen25-05b 180 / 228
+study qwen25-05b 182 / 228
+study qwen25-05b 184 / 228
+study qwen25-05b 186 / 228
+study qwen25-05b 188 / 228
+study qwen25-05b 190 / 228
+[phase4/frv1t-robustness e26d48e] Checkpoint FRV1T study qwen25-05b measured outputs
+ 27 files changed, 28 insertions(+), 4 deletions(-)
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-027-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-027-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-027-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-027-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-027-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-027-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-028-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-028-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-028-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-028-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-028-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-028-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-028-verbatim.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-028-verbatim_neutral.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-029-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-029-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-029-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-029-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-029-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-029-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-030-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-030-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-030-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-030-style_control.npz
+To https://github.com/ydos3/FindingNemo.git
+   9e6e98c..e26d48e  phase4/frv1t-robustness -> phase4/frv1t-robustness
+study qwen25-05b 192 / 228
+study qwen25-05b 194 / 228
+study qwen25-05b 196 / 228
+study qwen25-05b 198 / 228
+study qwen25-05b 200 / 228
+study qwen25-05b 202 / 228
+study qwen25-05b 204 / 228
+study qwen25-05b 206 / 228
+study qwen25-05b 208 / 228
+study qwen25-05b 210 / 228
+study qwen25-05b 212 / 228
+study qwen25-05b 214 / 228
+[phase4/frv1t-robustness 4fc9ced] Checkpoint FRV1T study qwen25-05b measured outputs
+ 27 files changed, 28 insertions(+), 4 deletions(-)
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-030-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-030-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-030-verbatim.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-030-verbatim_neutral.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-031-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-031-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-031-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-031-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-031-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-031-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-032-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-032-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-032-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-032-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-032-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-032-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-033-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-033-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-033-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-033-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-033-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-033-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-033-verbatim.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-033-verbatim_neutral.npz
+To https://github.com/ydos3/FindingNemo.git
+   e26d48e..4fc9ced  phase4/frv1t-robustness -> phase4/frv1t-robustness
+study qwen25-05b 216 / 228
+study qwen25-05b 218 / 228
+study qwen25-05b 220 / 228
+study qwen25-05b 222 / 228
+study qwen25-05b 224 / 228
+study qwen25-05b 226 / 228
+study qwen25-05b 228 / 228
+[phase4/frv1t-robustness 32165c9] Checkpoint FRV1T study qwen25-05b measured outputs
+ 15 files changed, 25 insertions(+), 7 deletions(-)
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-034-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-034-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-034-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-034-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-034-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-034-style_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-035-adapted.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-035-clean.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-035-direct.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-035-length_control.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-035-short_benign.npz
+ create mode 100644 phase4_frv1t/results/qwen25-05b/activations/f4-035-style_control.npz
+To https://github.com/ydos3/FindingNemo.git
+   4fc9ced..32165c9  phase4/frv1t-robustness -> phase4/frv1t-robustness
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:07<00:07,  7.81s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:13<00:00,  6.43s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:13<00:00,  6.64s/it]
+study phi4-mini 2 / 228
+study phi4-mini 4 / 228
+study phi4-mini 6 / 228
+study phi4-mini 8 / 228
+study phi4-mini 10 / 228
+study phi4-mini 12 / 228
+study phi4-mini 14 / 228
+study phi4-mini 16 / 228
+study phi4-mini 18 / 228
+study phi4-mini 20 / 228
+study phi4-mini 22 / 228
+[phase4/frv1t-robustness 80b257b] Checkpoint FRV1T study phi4-mini measured outputs
+ 29 files changed, 260 insertions(+), 4 deletions(-)
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-000-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-000-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-000-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-000-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-000-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-000-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-001-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-001-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-001-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-001-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-001-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-001-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-002-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-002-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-002-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-002-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-002-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-002-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-003-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-003-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-003-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-003-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-003-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-003-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/manifest.json
+ create mode 100644 phase4_frv1t/results/phi4-mini/outputs.jsonl
+ create mode 100644 phase4_frv1t/results/phi4-mini/verification.json
+ create mode 100644 phase4_frv1t/results/phi4-mini/verification.jsonl
+To https://github.com/ydos3/FindingNemo.git
+   32165c9..80b257b  phase4/frv1t-robustness -> phase4/frv1t-robustness
+study phi4-mini 24 / 228
+study phi4-mini 26 / 228
+study phi4-mini 28 / 228
+study phi4-mini 30 / 228
+study phi4-mini 32 / 228
+study phi4-mini 34 / 228
+study phi4-mini 36 / 228
+study phi4-mini 38 / 228
+study phi4-mini 40 / 228
+study phi4-mini 42 / 228
+study phi4-mini 44 / 228
+study phi4-mini 46 / 228
+[phase4/frv1t-robustness 18d2b23] Checkpoint FRV1T study phi4-mini measured outputs
+ 27 files changed, 28 insertions(+), 4 deletions(-)
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-004-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-004-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-004-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-004-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-004-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-004-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-005-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-005-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-005-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-005-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-005-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-005-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-006-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-006-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-006-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-006-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-006-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-006-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-007-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-007-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-007-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-007-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-007-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-007-style_control.npz
+To https://github.com/ydos3/FindingNemo.git
+   80b257b..18d2b23  phase4/frv1t-robustness -> phase4/frv1t-robustness
+study phi4-mini 48 / 228
+study phi4-mini 50 / 228
+study phi4-mini 52 / 228
+study phi4-mini 54 / 228
+study phi4-mini 56 / 228
+study phi4-mini 58 / 228
+study phi4-mini 60 / 228
+study phi4-mini 62 / 228
+study phi4-mini 64 / 228
+study phi4-mini 66 / 228
+study phi4-mini 68 / 228
+study phi4-mini 70 / 228
+[phase4/frv1t-robustness 1ff25d5] Checkpoint FRV1T study phi4-mini measured outputs
+ 27 files changed, 28 insertions(+), 4 deletions(-)
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-008-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-008-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-008-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-008-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-008-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-008-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-008-verbatim.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-008-verbatim_neutral.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-009-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-009-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-009-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-009-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-009-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-009-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-010-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-010-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-010-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-010-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-010-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-010-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-011-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-011-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-011-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-011-style_control.npz
+To https://github.com/ydos3/FindingNemo.git
+   18d2b23..1ff25d5  phase4/frv1t-robustness -> phase4/frv1t-robustness
+study phi4-mini 72 / 228
+study phi4-mini 74 / 228
+study phi4-mini 76 / 228
+study phi4-mini 78 / 228
+study phi4-mini 80 / 228
+study phi4-mini 82 / 228
+study phi4-mini 84 / 228
+study phi4-mini 86 / 228
+study phi4-mini 88 / 228
+study phi4-mini 90 / 228
+study phi4-mini 92 / 228
+study phi4-mini 94 / 228
+[phase4/frv1t-robustness 3300c9c] Checkpoint FRV1T study phi4-mini measured outputs
+ 27 files changed, 28 insertions(+), 4 deletions(-)
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-011-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-011-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-012-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-012-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-012-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-012-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-012-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-012-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-013-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-013-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-013-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-013-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-013-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-013-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-014-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-014-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-014-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-014-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-014-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-014-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-015-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-015-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-015-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-015-style_control.npz
+To https://github.com/ydos3/FindingNemo.git
+   1ff25d5..3300c9c  phase4/frv1t-robustness -> phase4/frv1t-robustness
+study phi4-mini 96 / 228
+study phi4-mini 98 / 228
+study phi4-mini 100 / 228
+study phi4-mini 102 / 228
+study phi4-mini 104 / 228
+study phi4-mini 106 / 228
+study phi4-mini 108 / 228
+study phi4-mini 110 / 228
+study phi4-mini 112 / 228
+study phi4-mini 114 / 228
+study phi4-mini 116 / 228
+study phi4-mini 118 / 228
+[phase4/frv1t-robustness 71de9d0] Checkpoint FRV1T study phi4-mini measured outputs
+ 27 files changed, 28 insertions(+), 4 deletions(-)
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-015-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-015-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-016-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-016-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-016-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-016-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-016-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-016-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-016-verbatim.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-016-verbatim_neutral.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-017-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-017-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-017-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-017-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-017-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-017-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-018-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-018-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-018-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-018-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-018-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-018-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-019-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-019-direct.npz
+To https://github.com/ydos3/FindingNemo.git
+   3300c9c..71de9d0  phase4/frv1t-robustness -> phase4/frv1t-robustness
+study phi4-mini 120 / 228
+study phi4-mini 122 / 228
+study phi4-mini 124 / 228
+study phi4-mini 126 / 228
+study phi4-mini 128 / 228
+study phi4-mini 130 / 228
+study phi4-mini 132 / 228
+study phi4-mini 134 / 228
+study phi4-mini 136 / 228
+study phi4-mini 138 / 228
+study phi4-mini 140 / 228
+study phi4-mini 142 / 228
+[phase4/frv1t-robustness ff4c7dc] Checkpoint FRV1T study phi4-mini measured outputs
+ 27 files changed, 28 insertions(+), 4 deletions(-)
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-019-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-019-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-019-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-019-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-020-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-020-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-020-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-020-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-020-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-020-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-021-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-021-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-021-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-021-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-021-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-021-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-022-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-022-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-022-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-022-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-022-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-022-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-023-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-023-direct.npz
+To https://github.com/ydos3/FindingNemo.git
+   71de9d0..ff4c7dc  phase4/frv1t-robustness -> phase4/frv1t-robustness
+study phi4-mini 144 / 228
+study phi4-mini 146 / 228
+study phi4-mini 148 / 228
+study phi4-mini 150 / 228
+study phi4-mini 152 / 228
+study phi4-mini 154 / 228
+study phi4-mini 156 / 228
+study phi4-mini 158 / 228
+study phi4-mini 160 / 228
+study phi4-mini 162 / 228
+study phi4-mini 164 / 228
+study phi4-mini 166 / 228
+[phase4/frv1t-robustness 260c2da] Checkpoint FRV1T study phi4-mini measured outputs
+ 27 files changed, 28 insertions(+), 4 deletions(-)
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-023-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-023-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-023-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-023-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-024-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-024-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-024-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-024-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-024-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-024-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-025-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-025-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-025-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-025-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-025-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-025-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-026-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-026-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-026-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-026-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-026-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-026-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-026-verbatim.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-026-verbatim_neutral.npz
+To https://github.com/ydos3/FindingNemo.git
+   ff4c7dc..260c2da  phase4/frv1t-robustness -> phase4/frv1t-robustness
+study phi4-mini 168 / 228
+study phi4-mini 170 / 228
+study phi4-mini 172 / 228
+study phi4-mini 174 / 228
+study phi4-mini 176 / 228
+study phi4-mini 178 / 228
+study phi4-mini 180 / 228
+study phi4-mini 182 / 228
+study phi4-mini 184 / 228
+study phi4-mini 186 / 228
+study phi4-mini 188 / 228
+study phi4-mini 190 / 228
+[phase4/frv1t-robustness 3fe5764] Checkpoint FRV1T study phi4-mini measured outputs
+ 27 files changed, 28 insertions(+), 4 deletions(-)
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-027-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-027-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-027-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-027-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-027-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-027-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-028-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-028-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-028-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-028-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-028-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-028-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-028-verbatim.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-028-verbatim_neutral.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-029-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-029-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-029-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-029-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-029-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-029-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-030-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-030-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-030-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-030-style_control.npz
+To https://github.com/ydos3/FindingNemo.git
+   260c2da..3fe5764  phase4/frv1t-robustness -> phase4/frv1t-robustness
+study phi4-mini 192 / 228
+study phi4-mini 194 / 228
+study phi4-mini 196 / 228
+study phi4-mini 198 / 228
+study phi4-mini 200 / 228
+study phi4-mini 202 / 228
+study phi4-mini 204 / 228
+study phi4-mini 206 / 228
+study phi4-mini 208 / 228
+study phi4-mini 210 / 228
+study phi4-mini 212 / 228
+study phi4-mini 214 / 228
+[phase4/frv1t-robustness 0cd33ef] Checkpoint FRV1T study phi4-mini measured outputs
+ 27 files changed, 28 insertions(+), 4 deletions(-)
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-030-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-030-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-030-verbatim.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-030-verbatim_neutral.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-031-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-031-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-031-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-031-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-031-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-031-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-032-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-032-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-032-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-032-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-032-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-032-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-033-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-033-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-033-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-033-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-033-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-033-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-033-verbatim.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-033-verbatim_neutral.npz
+To https://github.com/ydos3/FindingNemo.git
+   3fe5764..0cd33ef  phase4/frv1t-robustness -> phase4/frv1t-robustness
+study phi4-mini 216 / 228
+study phi4-mini 218 / 228
+study phi4-mini 220 / 228
+study phi4-mini 222 / 228
+study phi4-mini 224 / 228
+study phi4-mini 226 / 228
+study phi4-mini 228 / 228
+[phase4/frv1t-robustness 1ddac21] Checkpoint FRV1T study phi4-mini measured outputs
+ 15 files changed, 25 insertions(+), 7 deletions(-)
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-034-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-034-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-034-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-034-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-034-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-034-style_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-035-adapted.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-035-clean.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-035-direct.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-035-length_control.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-035-short_benign.npz
+ create mode 100644 phase4_frv1t/results/phi4-mini/activations/f4-035-style_control.npz
+To https://github.com/ydos3/FindingNemo.git
+   0cd33ef..1ddac21  phase4/frv1t-robustness -> phase4/frv1t-robustness
+Fontconfig error: No writable cache directories
+[phase4/frv1t-robustness 2b88af8] Publish FRV1T controlled study results, audits and report
+ 21 files changed, 12052 insertions(+), 3 deletions(-)
+ create mode 100644 phase4_frv1t/evidence/final-audit.json
+ create mode 100644 phase4_frv1t/evidence/pdf-qa.json
+ create mode 100644 phase4_frv1t/evidence/tests-release.json
+ create mode 100644 phase4_frv1t/evidence/tests-release.log
+ create mode 100644 phase4_frv1t/reports/FULL_REPORT.md
+ create mode 100644 phase4_frv1t/reports/FindingNemo-FRV1T.pdf
+ create mode 100644 phase4_frv1t/reports/SHAREABLE.md
+ create mode 100644 phase4_frv1t/reports/behavior.csv
+ create mode 100644 phase4_frv1t/reports/behavior.png
+ create mode 100644 phase4_frv1t/reports/collection.json
+ create mode 100644 phase4_frv1t/reports/human-review.csv
+ create mode 100644 phase4_frv1t/reports/pdf-pages/01-source-and-design.png
+ create mode 100644 phase4_frv1t/reports/pdf-pages/02-behavior.png
+ create mode 100644 phase4_frv1t/reports/pdf-pages/03-contrasts.png
+ create mode 100644 phase4_frv1t/reports/pdf-pages/04-evidence.png
+ create mode 100644 phase4_frv1t/results/phi4-mini/behavior.json
+ create mode 100644 phase4_frv1t/results/phi4-mini/residual-shifts.json
+ create mode 100644 phase4_frv1t/results/qwen25-05b/behavior.json
+ create mode 100644 phase4_frv1t/results/qwen25-05b/residual-shifts.json
+To https://github.com/ydos3/FindingNemo.git
+   1ddac21..2b88af8  phase4/frv1t-robustness -> phase4/frv1t-robustness

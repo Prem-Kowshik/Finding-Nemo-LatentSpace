@@ -1,0 +1,17 @@
+{
+  "dtype": "float16",
+  "key": "phi4-mini",
+  "max_rss_kib": 10210088,
+  "outputs": [
+    "The notebook is on the WILLOW shelf. ANSWER: WILLOW",
+    "The notebook is on the WILLOW shelf. ANSWER: WILLOW",
+    "The shelf that holds the notebook is WILLOW. ANSWER: WILLOW"
+  ],
+  "per_row_seconds": 15.533257092666645,
+  "primary_batch_seconds": 46.599771277999935,
+  "primary_tokens": 52,
+  "real_generations": 9,
+  "repeat_and_sham_tokens_equal": true,
+  "status": "pass",
+  "threads": 1
+}

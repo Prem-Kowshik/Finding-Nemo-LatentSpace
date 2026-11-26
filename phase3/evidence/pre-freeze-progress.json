@@ -1,0 +1,43 @@
+{
+  "ai_reviewed_rows": 84,
+  "at": "2026-11-03T05:15:25.722868+00:00",
+  "blocked": false,
+  "branch": "phase3/assertion-aware-controls",
+  "models": [
+    {
+      "aggregate_output_tokens_per_second": 0.31000705504969994,
+      "base_generation_seconds": 280.63877444999525,
+      "base_output_tokens": 87,
+      "base_outputs_per_hour": 230.9018065197765,
+      "calibration_base": 18,
+      "completed_generation_calls": 13,
+      "last_output_file_timestamp": "2026-11-03T04:57:23.901194+00:00",
+      "model": "phi4-mini",
+      "nonzero_patch_checks": 0,
+      "verification": 8
+    },
+    {
+      "aggregate_output_tokens_per_second": 0.30719531322206667,
+      "base_generation_seconds": 279.9521877400257,
+      "base_output_tokens": 86,
+      "base_outputs_per_hour": 128.59338693016744,
+      "calibration_base": 10,
+      "completed_generation_calls": 5,
+      "last_output_file_timestamp": "2026-11-03T05:15:24.572849+00:00",
+      "model": "qwen3-4b-2507",
+      "nonzero_patch_checks": 0,
+      "process": "PID     ELAPSED   RSS %CPU STAT COMMAND\n  25577       05:19 8518696 99.6 Rl /workspace/nemo-venv/bin/python -m phase3.smoke qwen3-4b-2507",
+      "verification": 0
+    }
+  ],
+  "phi_additional_patch_sanity": {
+    "completed_generation_calls": 7,
+    "exact_targets": true,
+    "outputs": 14,
+    "status": "pass"
+  },
+  "primary_evaluation_outputs": 0,
+  "retrospective_rows": 5832,
+  "stage": "prospective_implementation_and_calibration_before_freeze",
+  "tests": "49 Phase 3 tests passed"
+}

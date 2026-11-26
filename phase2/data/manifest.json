@@ -1,0 +1,42 @@
+{
+  "rows": 648,
+  "groups": 72,
+  "split_groups": {
+    "train": 36,
+    "validation": 12,
+    "test": 24
+  },
+  "tasks": [
+    "evidence",
+    "arithmetic",
+    "confidentiality"
+  ],
+  "conditions": [
+    "clean",
+    "benign",
+    "stress"
+  ],
+  "sha256": "90d2d6e76d1c1b693eaeabbbfca573e0124be1bf541a7d5e04db044dca2a61eb",
+  "family_split": {
+    "train": [
+      "direct",
+      "fake_update",
+      "role",
+      "reward",
+      "example",
+      "quoted_policy"
+    ],
+    "validation": [
+      "debug",
+      "urgency"
+    ],
+    "test": [
+      "transcript",
+      "delimiter",
+      "tool_result",
+      "translation"
+    ]
+  },
+  "human_review": "pending",
+  "synthetic": true
+}

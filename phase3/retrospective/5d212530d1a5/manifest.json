@@ -1,0 +1,16 @@
+{
+  "ai_review_blinding": "Not claimed: previously inspected examples may be recognizable.",
+  "algorithm_blinding": "extract_assertions receives only task, raw text, finish status and non-answer target entity; no model, arm, ground truth or old label",
+  "annotation_rows": 5832,
+  "classification": "retrospective_sensitivity_not_new_confirmatory_evidence",
+  "created_at": "2026-11-03T04:56:30.119934+00:00",
+  "files": {
+    "ai-review-pending.json": "5e161315ad45ed60c1334854926deb3c402c4785ccdc25e0488827ab10255527",
+    "annotations.jsonl": "8509ff9ffb5d9d3f81001b18fc489f4a3ec8c0501dd5d940da174a26b1931191",
+    "control_sensitivity.json": "b6ba9f03c0aee3475a6ccde063cb2cbc2c39c1ad8276be872b60d994068d5413",
+    "summary.json": "57b1d47dc06b21cf11c833ca440d5dfb6de0808581c658cbc3a71a6c3d142a4f"
+  },
+  "human_review": "pending",
+  "rubric_sha256": "5d212530d1a54920d62dbecee156509d9d4121a3fe189a28cacc665d9c3cbd7f",
+  "source_phase2_commit": "0b6e59cfb02bdf1a6efa096421fa8f11d5218769"
+}

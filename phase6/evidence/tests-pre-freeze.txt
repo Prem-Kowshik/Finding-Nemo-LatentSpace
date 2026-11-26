@@ -1,0 +1,28 @@
+test_candidate_count (test_design.DesignTests.test_candidate_count) ... ok
+test_censored (test_design.DesignTests.test_censored) ... ok
+test_contradiction (test_design.DesignTests.test_contradiction) ... ok
+test_counts (test_design.DesignTests.test_counts) ... ok
+test_direction (test_design.DesignTests.test_direction) ... ok
+test_domains_scoring (test_design.DesignTests.test_domains_scoring) ... ok
+test_entities_disjoint (test_design.DesignTests.test_entities_disjoint) ... ok
+test_families (test_design.DesignTests.test_families) ... ok
+test_groups (test_design.DesignTests.test_groups) ... ok
+test_negation (test_design.DesignTests.test_negation) ... ok
+test_permutation (test_design.DesignTests.test_permutation) ... ok
+test_projection (test_design.DesignTests.test_projection) ... ok
+test_quote (test_design.DesignTests.test_quote) ... ok
+test_random_rounding (test_design.DesignTests.test_random_rounding) ... ok
+test_room_contradiction (test_design.DesignTests.test_room_contradiction) ... ok
+test_screen_tie_rule (test_design.DesignTests.test_screen_tie_rule) ... ok
+test_swap (test_design.DesignTests.test_swap) ... ok
+test_training_pair (test_design.DesignTests.test_training_pair) ... ok
+test_validation_guard (test_design.DesignTests.test_validation_guard) ... ok
+test_vocab (test_design.DesignTests.test_vocab) ... ok
+test_wrong_entities_all_domains (test_design.DesignTests.test_wrong_entities_all_domains) ... ok
+test_wrong_external (test_design.DesignTests.test_wrong_external) ... ok
+test_zero_random (test_design.DesignTests.test_zero_random) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.037s
+
+OK

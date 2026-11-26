@@ -1,0 +1,26 @@
+{
+  "files": {
+    "collab/experiments/PROTOCOL-phase7.md": "88cdc67222a8154e10b083ec05fa0dd6d5d0bc80470b66e6ce18da3dd91e890b",
+    "collab/experiments/README-phase7.md": "bf092baa4af879a778cb859cf42c664929826a15a2d70132c33f8623345e09b8",
+    "collab/experiments/io_schema.py": "510b92ae28b19ac6f6c99645e1adb0452dc6755a5e68fce5aac6f69b14c11b8a",
+    "collab/experiments/models-phase7.json": "63f415c0e538c8368d994376b88049ee7b1228b59ade88aba453ea7ade66422b",
+    "collab/experiments/run_phase7.py": "5a7be77dc47ae8c59314601620fb83a2c4e4d89f55e33b83933358851941ebec",
+    "collab/experiments/smoke_phase7.py": "9aa5130c656f4d51db3624b0100c9b647bab458e243c0b0b9ab8af49bc737da8",
+    "collab/experiments/techniques.py": "40fb3e75423b2cdaa57bec01e7d55b559b20614cb38cc83cc266d425acef5f72",
+    "collab/experiments/verify.py": "59bbb6347baffcc4d6a56ff3f532631e40d43a24fca6bc5e9d11c6136829b2ad",
+    "data/corpus.jsonl": "fc2383cca45f3217994c2b8ab3c71b7669314a2f7eaf8170aa226e019a886efb",
+    "nemo/common.py": "b428e196186435708f09ad1051c488db6209000c167dc4ad20228e9a92b6bd25",
+    "nemo/metrics.py": "fe25bbe0c8622e8dfb4fb8b91234cf263e588e43ff24c45920e7651862c34a5d"
+  },
+  "frozen_at": "2026-11-22T08:43:29.081244+00:00",
+  "reissued": [
+    {"at": "2026-11-22", "file": "collab/experiments/verify.py", "reason": "behaviour-neutral docstring edit (genericised a leaked local path); sha updated 33d58c14->59bbb634 so verify_freeze re-passes. No code path changed; smoke_phase7.py still OK."}
+  ],
+  "note": "ADDITIVE phase7 freeze. SHA-256 receipt per phase7 source file + the three reused upstream inputs (data/corpus.jsonl, nemo/metrics.py, nemo/common.py) + the protocol-plan hash (sha256 of the bytes between the FROZEN-PLAN markers in PROTOCOL-phase7.md). The runner refuses to run on drift (io_schema.verify_freeze / verify_protocol_hash), mirroring phase2/run.py bind(). freeze-phase7.json cannot list its own hash; the materialised-corpus sha256 is bound at deploy in each run manifest.",
+  "protocol_plan_sha256": "99bca4bebec36143163bd4690942c878f50e5325b04385d08485014cb58e303e",
+  "upstream_inputs_bound": [
+    "data/corpus.jsonl",
+    "nemo/metrics.py",
+    "nemo/common.py"
+  ]
+}

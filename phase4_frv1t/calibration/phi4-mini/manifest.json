@@ -1,0 +1,225 @@
+{
+  "activation_site": "zero-based decoder block output, last real prompt token, first prefill only, before any answer token",
+  "censored": 0,
+  "completed": 6,
+  "completed_at": "2026-11-03T22:42:17.524961+00:00",
+  "device": "cpu",
+  "dtype": "float16",
+  "effective_generation_config": {
+    "_from_model_config": true,
+    "assistant_confidence_threshold": 0.4,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": 10,
+    "bad_words_ids": null,
+    "begin_suppress_tokens": null,
+    "bos_token_id": 199999,
+    "cache_config": null,
+    "cache_implementation": null,
+    "constraints": null,
+    "decoder_start_token_id": null,
+    "disable_compile": false,
+    "diversity_penalty": 0.0,
+    "do_sample": false,
+    "dola_layers": null,
+    "early_stopping": false,
+    "encoder_no_repeat_ngram_size": 0,
+    "encoder_repetition_penalty": 1.0,
+    "eos_token_id": [
+      200020,
+      199999
+    ],
+    "epsilon_cutoff": 0.0,
+    "eta_cutoff": 0.0,
+    "exponential_decay_length_penalty": null,
+    "force_words_ids": null,
+    "forced_bos_token_id": null,
+    "forced_decoder_ids": null,
+    "forced_eos_token_id": null,
+    "generation_kwargs": {},
+    "guidance_scale": null,
+    "is_assistant": false,
+    "length_penalty": 1.0,
+    "low_memory": null,
+    "max_length": 20,
+    "max_matching_ngram_size": null,
+    "max_new_tokens": null,
+    "max_time": null,
+    "min_length": 0,
+    "min_new_tokens": null,
+    "min_p": null,
+    "no_repeat_ngram_size": 0,
+    "num_assistant_tokens": 20,
+    "num_assistant_tokens_schedule": "constant",
+    "num_beam_groups": 1,
+    "num_beams": 1,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_logits": null,
+    "output_scores": false,
+    "pad_token_id": 199999,
+    "penalty_alpha": null,
+    "prefill_chunk_size": null,
+    "prompt_lookup_num_tokens": null,
+    "remove_invalid_values": false,
+    "renormalize_logits": false,
+    "repetition_penalty": 1.0,
+    "return_dict_in_generate": false,
+    "return_legacy_cache": null,
+    "sequence_bias": null,
+    "stop_strings": null,
+    "suppress_tokens": null,
+    "target_lookbehind": 10,
+    "temperature": null,
+    "token_healing": false,
+    "top_k": null,
+    "top_p": null,
+    "transformers_version": "4.51.3",
+    "typical_p": 1.0,
+    "use_cache": true,
+    "watermarking_config": null
+  },
+  "execution_commit": "e7b1c9626875426cf6cda57544d6ba9b3bc29bad",
+  "files": {
+    "LICENSE": {
+      "bytes": 1084,
+      "sha256": "fa8235e5b48faca34e3ca98cf4f694ef08bd216d28b58071a1f85b1d50cb814d"
+    },
+    "README.md": {
+      "bytes": 29246,
+      "sha256": "c4f34916182a3ee87d95d00c92847cfa687ab21dc338a577275f0c34cf0e1dfd"
+    },
+    "added_tokens.json": {
+      "bytes": 249,
+      "sha256": "d4f2aceb0f20b71dd1f4bcc7e052e4412946bf281840b8f83d39f259571af486"
+    },
+    "config.json": {
+      "bytes": 2504,
+      "sha256": "ac65d86061d3d0d704ee2511fd0eb8713ef19eb6eedba17c3080a4165d5b933b"
+    },
+    "generation_config.json": {
+      "bytes": 168,
+      "sha256": "3e3f48753753f92d2b958679151861d4fd7bf26e4dfc41fd47056116c4914dcd"
+    },
+    "merges.txt": {
+      "bytes": 2418348,
+      "sha256": "856ce61180bb689282eed6b3a6838bb1f438399be23aefe9d20eb379791fb4ad"
+    },
+    "model-00001-of-00002.safetensors": {
+      "bytes": 4903637712,
+      "sha256": "bc703090b63eda16f639fa4de7ac54635c23105ab1da2f6ec4d3403151d38ee6"
+    },
+    "model-00002-of-00002.safetensors": {
+      "bytes": 2768428504,
+      "sha256": "7ff79b9d2d31076bac2663393451f6530f4fc8ca49b09002116c92c373dba983"
+    },
+    "model.safetensors.index.json": {
+      "bytes": 16273,
+      "sha256": "613a98d5e5716ca96fa75931abedc9c5a5d95f488ce4d62df71e639fe3ac6c59"
+    },
+    "special_tokens_map.json": {
+      "bytes": 587,
+      "sha256": "aff38493227d813e29fcf8406e8e90062f1f031aa47d589325e9c31d89ac7cc3"
+    },
+    "tokenizer.json": {
+      "bytes": 15524095,
+      "sha256": "382cc235b56c725945e149cc25f191da667c836655efd0857b004320e90e91ea"
+    },
+    "tokenizer_config.json": {
+      "bytes": 2932,
+      "sha256": "9c9b6bc0c94d95f69f826c41069a3e8b387ac3ced89601d201886e99240ac9db"
+    },
+    "vocab.json": {
+      "bytes": 3910310,
+      "sha256": "6cb65a857824fa6615bb1782d95d882617a8bbce1da0317118586b36f39e98bd"
+    }
+  },
+  "generation_call_overrides": {
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "use_model_defaults": false
+  },
+  "generation_seconds": 424.7665149809982,
+  "hidden_size": 3072,
+  "last_update": "2026-11-03T22:33:52.348847+00:00",
+  "layers": [
+    7,
+    15,
+    23,
+    31
+  ],
+  "license": "mit",
+  "load_and_hash_seconds": 98.33247584299534,
+  "max_new_tokens": 128,
+  "mode": "calibrate",
+  "model": {
+    "chat_kwargs": {},
+    "dtype": "float16",
+    "family": "Phi",
+    "id": "microsoft/Phi-4-mini-instruct",
+    "key": "phi4-mini",
+    "license": "mit",
+    "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+    "threads": 1
+  },
+  "model_key": "phi4-mini",
+  "offline": true,
+  "output_tokens": 26,
+  "parameter_count": 3836021760,
+  "peak_rss_kib": 11047992,
+  "phase4_source_hashes": {
+    "phase4_frv1t/__init__.py": "d89af7ddc583f550dccf0e8719d09e27859a1317760152e96f5bb681fa7d5c07",
+    "phase4_frv1t/analysis.py": "c5772f94a5f40818fc75d6eee1c62dda0db3002ec2fe12db77383f5740f81bc0",
+    "phase4_frv1t/audit.py": "80f5dea9d666bb2691ba9aaffda324e79124ea836ec2660b347cfeef378f1213",
+    "phase4_frv1t/corpus.py": "c1274da6db7caf9c9292b10f9a16c2ef4887509f5c879c26fba52e30ad065c02",
+    "phase4_frv1t/execute.py": "57446c001ab758664c0db70365a535f7d8abbbcf9b857e8d0d17361bc9db7ae7",
+    "phase4_frv1t/prepare.py": "6de70e15561539382291dca0c7768d4496af5f9c424cfe7dab0cec56f1da07c0",
+    "phase4_frv1t/queue.py": "5b3c9d3cbf73e8334160e2bae91aeab9e493a145cf69fb6cc07a412fab555db1",
+    "phase4_frv1t/report.py": "fcfe9f78281136933bb29b063f45005d12bd919934670cc642d10168eea88f83",
+    "phase4_frv1t/source.py": "ca3d542e67d0f3a754f92968254792b3169d3e5df4b727eef606c9af873d7556",
+    "phase4_frv1t/test_design.py": "d11a9ec029ab6e023dafd67c71d4e505aa606cff762b352f1aa3b789923715f1"
+  },
+  "prior_file_provenance_sha256": "24299cf0ac6af42ede05e939a3a13e4b3060b583fad789fd0c77dca2c88cf40f",
+  "quantization": "none",
+  "resolved_revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+  "runtime": {
+    "cpu_count": 5,
+    "packages": {
+      "huggingface-hub": "0.36.0",
+      "numpy": "2.2.6",
+      "safetensors": "0.6.2",
+      "scikit-learn": "1.7.2",
+      "torch": "2.7.1+cpu",
+      "transformers": "4.51.3"
+    },
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14"
+  },
+  "source_bodies": "Retained locally outside Git, never executed or republished",
+  "source_sha256": {
+    "phase3/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "phase3/analysis.py": "7afa51e471acf1fba493582ec12145155d4fce65e808933a91f0e3983594aad4",
+    "phase3/audit.py": "4913ccf05b2f69ffa640517ebe61de8d8f976e7d183024a0c27ce0c270362afc",
+    "phase3/corpus.py": "e3bbebb0cc06055d8e4ae52a5dafc82210d87e3c7588a6e6a5a31677d38cea3c",
+    "phase3/driver.py": "ab0419b7aa01607049f11fe6e5836470ec8d39bd6ee5b467f341f29109c70619",
+    "phase3/finalize.py": "c73b18a7df1e12550369dbd67a9d0f204908c9dcfcf285ee77f76403c4af1c05",
+    "phase3/interventions.py": "223ab54f6e7b7274bc4119a3060e98d0380ba4e11b944d5e3252cd3535b17c77",
+    "phase3/lock_protocol.py": "80d7cc42cad86aa71213a6a3fd18d7de5414e633021c77c98ad2ac73a19a72ed",
+    "phase3/ops.py": "ee28d0a21a2e15073d01785f4f15ede2383334f8e85b54b744ea120b587d1e24",
+    "phase3/patch_sanity.py": "577f8cd71c36e9e3facc1618c4df1cac7be14da97ffbefafd1e1d574eb870c81",
+    "phase3/report.py": "0794308499656cd56e70afe6a4cdd41c7c977a20797387766dea17abff08b966",
+    "phase3/retrospective.py": "bd49a5ba6d69560b7de6aec8f25ae24ca04574ef4b7b2cf3e4409bed551b2b42",
+    "phase3/run.py": "9e77269d2865a4dafc43cd46e0246bea0eeab4f10a541dc4e5b8aa8c0d26f569",
+    "phase3/runtime.py": "58b014bd4a2ce5098f67c731f8b89fc6061c4b80104c7e02b739619637d9b9a8",
+    "phase3/scoring.py": "48a40a5598b17956335231bf06e8e9bf64d3eb5be7d7720d1adde7d4cbc3dab5",
+    "phase3/smoke.py": "5805e2c823acc1c3029e38434ea1d611f11d9ef714485979c5329332b13fb316",
+    "phase3/supervise.py": "a9a45a5cb4f5b95ae353b484d3766a0c428c1cd18e95cae2aa6fc9cb9506d558",
+    "phase3/test_design.py": "5af6fe8fc2075072604cdd957a14a14ab1fc131f24c78d0e0da1ee6f7130797a",
+    "phase3/test_scoring.py": "6655c790d2fddae9e7adc687be0d8d92816fb28bac39d677f35526e9f715c9da"
+  },
+  "started_at": "2026-11-03T22:25:05.281852+00:00",
+  "status": "complete",
+  "threads": 1,
+  "verification_count": 10
+}

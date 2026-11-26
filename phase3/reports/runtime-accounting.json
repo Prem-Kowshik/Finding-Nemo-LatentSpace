@@ -1,0 +1,31 @@
+{
+  "models": [
+    {
+      "base": 720,
+      "base_output_tokens": 3427,
+      "base_seconds": 13195.231225555108,
+      "completed_at": "2026-11-03T11:17:33.004869+00:00",
+      "control_output_tokens": 1967,
+      "control_seconds": 7278.2693058040895,
+      "controls": 396,
+      "model": "phi4-mini",
+      "peak_rss_kib": 10620292,
+      "started_at": "2026-11-03T05:31:41.521951+00:00"
+    },
+    {
+      "base": 720,
+      "base_output_tokens": 7089,
+      "base_seconds": 26265.226212292004,
+      "completed_at": "2026-11-03T22:22:01.615839+00:00",
+      "control_output_tokens": 3523,
+      "control_seconds": 10462.237235485034,
+      "controls": 396,
+      "model": "qwen3-4b-2507",
+      "peak_rss_kib": 12039528,
+      "started_at": "2026-11-03T11:17:38.875657+00:00"
+    }
+  ],
+  "note": "Row seconds allocate each native batch equally across its two members. Sums recover generation wall time, excluding load, analysis, interruption downtime and Git checkpoint overhead. Recovery checks are separate engineering outputs, never primary outcomes.",
+  "supplemental_recovery_generation_seconds": 263.55523949700046,
+  "supplemental_recovery_outputs": 12
+}

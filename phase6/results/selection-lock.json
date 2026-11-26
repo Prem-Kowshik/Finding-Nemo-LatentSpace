@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-04T12:46:02.624558+00:00",
+  "commit": "6aa3786653c804ea56475ba652ea10f35e761cd8",
+  "fits_sha256": "ea890559a914298b857f48f7e36c0d11c1d264d9132a86ae5012f53b9c12ea2b",
+  "freeze_sha256": "ecab77a371e765ddb1cb00b527cd4f57ffc2a1047367ba8d8ecf858523030bfc",
+  "selection_sha256": "3bc9a5c29361e91de533011a57d6e4b4183322c2837763d6fd72e25e667b6ed5",
+  "test_rows_before_lock": 0
+}

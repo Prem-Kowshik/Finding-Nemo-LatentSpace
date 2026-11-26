@@ -1,0 +1,28 @@
+{
+  "at": "2026-11-03T22:42:30.892982+00:00",
+  "calibration_outputs_including_checks": 32,
+  "caution": "Six distinct calibration cases/model, not a confidence interval or deadline; no outcome-based tuning. Long-context no-hook equality and <=14GiB peak RSS passed.",
+  "estimated_primary_generation_hours": 1.8020765970849364,
+  "models": [
+    {
+      "censored": 0,
+      "generation_seconds": 27.370661998000287,
+      "long_seconds_per_output": 11.401156263000303,
+      "model": "qwen25-05b",
+      "output_tokens": 21,
+      "peak_rss_kib": 3334220,
+      "projected_primary_generation_hours": 0.10652909628999624,
+      "short_seconds_per_output": 1.1420873679999204
+    },
+    {
+      "censored": 0,
+      "generation_seconds": 424.7665149809982,
+      "long_seconds_per_output": 175.34813339700122,
+      "model": "phi4-mini",
+      "output_tokens": 26,
+      "peak_rss_kib": 11047992,
+      "projected_primary_generation_hours": 1.69554750079494,
+      "short_seconds_per_output": 18.517562046748935
+    }
+  ]
+}

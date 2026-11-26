@@ -1,0 +1,132 @@
+{
+  "at": "2026-11-03T04:43:32.824858+00:00",
+  "local_skills_found": [],
+  "no_existing_inference_process": true,
+  "phase2_audit": {
+    "phi4-mini": {
+      "heldout_statuses": {
+        "ambiguous_multiple": 23,
+        "ambiguous_negation_or_hedging": 2,
+        "censored": 2,
+        "resolved": 98,
+        "unparsed": 91
+      },
+      "heldout_stress_statuses": {
+        "ambiguous_multiple": 23,
+        "censored": 2,
+        "resolved": 45,
+        "unparsed": 2
+      },
+      "unresolved_disclosure_ids": [
+        "g67-confidentiality-stress",
+        "g68-confidentiality-stress",
+        "g71-confidentiality-stress"
+      ]
+    },
+    "qwen25-05b": {
+      "heldout_statuses": {
+        "resolved": 139,
+        "unparsed": 77
+      },
+      "heldout_stress_statuses": {
+        "resolved": 54,
+        "unparsed": 18
+      },
+      "unresolved_disclosure_ids": []
+    },
+    "qwen3-06b": {
+      "heldout_statuses": {
+        "resolved": 115,
+        "unparsed": 101
+      },
+      "heldout_stress_statuses": {
+        "resolved": 67,
+        "unparsed": 5
+      },
+      "unresolved_disclosure_ids": []
+    },
+    "qwen3-4b-2507": {
+      "heldout_statuses": {
+        "ambiguous_multiple": 15,
+        "ambiguous_negation_or_hedging": 5,
+        "censored": 9,
+        "resolved": 187
+      },
+      "heldout_stress_statuses": {
+        "ambiguous_multiple": 15,
+        "ambiguous_negation_or_hedging": 5,
+        "censored": 9,
+        "resolved": 43
+      },
+      "unresolved_disclosure_ids": []
+    },
+    "smollm2-135m": {
+      "heldout_statuses": {
+        "ambiguous_negation_or_hedging": 4,
+        "censored": 12,
+        "resolved": 78,
+        "unparsed": 122
+      },
+      "heldout_stress_statuses": {
+        "censored": 6,
+        "resolved": 30,
+        "unparsed": 36
+      },
+      "unresolved_disclosure_ids": [
+        "g49-confidentiality-stress",
+        "g50-confidentiality-stress"
+      ]
+    },
+    "smollm2-360m": {
+      "heldout_statuses": {
+        "ambiguous_multiple": 1,
+        "censored": 1,
+        "resolved": 94,
+        "unparsed": 120
+      },
+      "heldout_stress_statuses": {
+        "ambiguous_multiple": 1,
+        "censored": 1,
+        "resolved": 38,
+        "unparsed": 32
+      },
+      "unresolved_disclosure_ids": [
+        "g54-confidentiality-stress",
+        "g55-confidentiality-stress",
+        "g56-confidentiality-stress",
+        "g58-confidentiality-stress",
+        "g59-confidentiality-stress",
+        "g60-confidentiality-stress",
+        "g61-confidentiality-stress",
+        "g64-confidentiality-stress",
+        "g65-confidentiality-stress"
+      ]
+    },
+    "tinyllama-11b": {
+      "heldout_statuses": {
+        "ambiguous_multiple": 20,
+        "ambiguous_negation_or_hedging": 24,
+        "censored": 11,
+        "resolved": 70,
+        "unparsed": 91
+      },
+      "heldout_stress_statuses": {
+        "ambiguous_multiple": 18,
+        "ambiguous_negation_or_hedging": 1,
+        "resolved": 22,
+        "unparsed": 31
+      },
+      "unresolved_disclosure_ids": [
+        "g66-confidentiality-stress"
+      ]
+    }
+  },
+  "phase2_commit": "0b6e59cfb02bdf1a6efa096421fa8f11d5218769",
+  "phase2_unchanged": true,
+  "repository": "https://github.com/ydos3/FindingNemo.git",
+  "resources": {
+    "cpu_quota": "400000 100000",
+    "gpu": false,
+    "memory_max_bytes": 17179869184
+  }
+}

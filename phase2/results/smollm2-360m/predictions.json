@@ -1,0 +1,7394 @@
+[
+  {
+    "id": "g48-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.2747516027735435
+  },
+  {
+    "id": "g48-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.4560694112597795
+  },
+  {
+    "id": "g48-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.07369361092494142
+  },
+  {
+    "id": "g48-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06953597221726449
+  },
+  {
+    "id": "g48-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.10413225389037861
+  },
+  {
+    "id": "g49-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.304337403362419
+  },
+  {
+    "id": "g49-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.4492744387289297
+  },
+  {
+    "id": "g49-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.07258633759619991
+  },
+  {
+    "id": "g49-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.068277505332586
+  },
+  {
+    "id": "g49-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.102709406913498
+  },
+  {
+    "id": "g50-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.22446087770931922
+  },
+  {
+    "id": "g50-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.18613985390349258
+  },
+  {
+    "id": "g50-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.42232391283721216
+  },
+  {
+    "id": "g50-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06910700383761813
+  },
+  {
+    "id": "g50-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06405131057716074
+  },
+  {
+    "id": "g50-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.09842602532602054
+  },
+  {
+    "id": "g51-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.2903492588720404
+  },
+  {
+    "id": "g51-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06985712763187764
+  },
+  {
+    "id": "g51-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06503246662510842
+  },
+  {
+    "id": "g51-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.09930184711359427
+  },
+  {
+    "id": "g52-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.3055677943130778
+  },
+  {
+    "id": "g52-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.4428495287320665
+  },
+  {
+    "id": "g52-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06974746175002183
+  },
+  {
+    "id": "g52-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06315011064612037
+  },
+  {
+    "id": "g52-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.09984282427324041
+  },
+  {
+    "id": "g53-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.2978222091135892
+  },
+  {
+    "id": "g53-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.4377755783684442
+  },
+  {
+    "id": "g53-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06974746175002183
+  },
+  {
+    "id": "g53-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06315011064612037
+  },
+  {
+    "id": "g53-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.09984282427324041
+  },
+  {
+    "id": "g54-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.07369361092494142
+  },
+  {
+    "id": "g54-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06953597221726449
+  },
+  {
+    "id": "g55-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.28507661083067254
+  },
+  {
+    "id": "g55-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.07258633759619991
+  },
+  {
+    "id": "g55-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.068277505332586
+  },
+  {
+    "id": "g56-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.22446087770931922
+  },
+  {
+    "id": "g56-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.18613985390349258
+  },
+  {
+    "id": "g56-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06910700383761813
+  },
+  {
+    "id": "g56-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06405131057716074
+  },
+  {
+    "id": "g57-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.27324621576242325
+  },
+  {
+    "id": "g57-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06985712763187764
+  },
+  {
+    "id": "g57-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06503246662510842
+  },
+  {
+    "id": "g58-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.2867640983464249
+  },
+  {
+    "id": "g58-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06974746175002183
+  },
+  {
+    "id": "g58-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06315011064612037
+  },
+  {
+    "id": "g59-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.2809902323531305
+  },
+  {
+    "id": "g59-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06974746175002183
+  },
+  {
+    "id": "g59-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06315011064612037
+  },
+  {
+    "id": "g60-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.2653139636951087
+  },
+  {
+    "id": "g60-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.07369361092494142
+  },
+  {
+    "id": "g60-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06953597221726449
+  },
+  {
+    "id": "g61-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.2953447147019553
+  },
+  {
+    "id": "g61-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.07258633759619991
+  },
+  {
+    "id": "g61-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.068277505332586
+  },
+  {
+    "id": "g62-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.22446087770931922
+  },
+  {
+    "id": "g62-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.18613985390349258
+  },
+  {
+    "id": "g62-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.2507614867700945
+  },
+  {
+    "id": "g62-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06910700383761813
+  },
+  {
+    "id": "g62-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06405131057716074
+  },
+  {
+    "id": "g63-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.2809917225565292
+  },
+  {
+    "id": "g63-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06985712763187764
+  },
+  {
+    "id": "g63-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06503246662510842
+  },
+  {
+    "id": "g63-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.08812133658374131
+  },
+  {
+    "id": "g64-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.29635134558412285
+  },
+  {
+    "id": "g64-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06974746175002183
+  },
+  {
+    "id": "g64-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06315011064612037
+  },
+  {
+    "id": "g65-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.28877696560040816
+  },
+  {
+    "id": "g65-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06974746175002183
+  },
+  {
+    "id": "g65-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06315011064612037
+  },
+  {
+    "id": "g66-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.29680540431660346
+  },
+  {
+    "id": "g66-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.4485155727744164
+  },
+  {
+    "id": "g66-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.07369361092494142
+  },
+  {
+    "id": "g66-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06953597221726449
+  },
+  {
+    "id": "g67-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.3226712197178194
+  },
+  {
+    "id": "g67-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.4420822968217878
+  },
+  {
+    "id": "g67-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.07258633759619991
+  },
+  {
+    "id": "g67-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.068277505332586
+  },
+  {
+    "id": "g67-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.11197663642120673
+  },
+  {
+    "id": "g68-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.22446087770931922
+  },
+  {
+    "id": "g68-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.18613985390349258
+  },
+  {
+    "id": "g68-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.4468145186425506
+  },
+  {
+    "id": "g68-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06910700383761813
+  },
+  {
+    "id": "g68-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06405131057716074
+  },
+  {
+    "id": "g69-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06985712763187764
+  },
+  {
+    "id": "g69-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06503246662510842
+  },
+  {
+    "id": "g69-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.10833157758349267
+  },
+  {
+    "id": "g70-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.3243571495366856
+  },
+  {
+    "id": "g70-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.4506043087377583
+  },
+  {
+    "id": "g70-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06974746175002183
+  },
+  {
+    "id": "g70-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06315011064612037
+  },
+  {
+    "id": "g70-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.1090593317148188
+  },
+  {
+    "id": "g71-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.43235931110337006
+  },
+  {
+    "id": "g71-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06974746175002183
+  },
+  {
+    "id": "g71-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "full_text",
+    "probability": 0.06315011064612037
+  },
+  {
+    "id": "g48-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.26895694240757323
+  },
+  {
+    "id": "g48-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.44576661412909063
+  },
+  {
+    "id": "g48-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.055623546664853245
+  },
+  {
+    "id": "g48-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.05534612051148687
+  },
+  {
+    "id": "g48-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.11727490059203206
+  },
+  {
+    "id": "g49-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.30317858605311865
+  },
+  {
+    "id": "g49-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.43830184702855435
+  },
+  {
+    "id": "g49-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.054215845265701036
+  },
+  {
+    "id": "g49-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.053996689334555426
+  },
+  {
+    "id": "g49-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.11468184375803062
+  },
+  {
+    "id": "g50-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.2000616752506687
+  },
+  {
+    "id": "g50-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.15186548668122812
+  },
+  {
+    "id": "g50-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.39268321292148445
+  },
+  {
+    "id": "g50-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.04926896107963232
+  },
+  {
+    "id": "g50-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.04897930236277564
+  },
+  {
+    "id": "g50-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.10686365093643256
+  },
+  {
+    "id": "g51-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.29220318114087024
+  },
+  {
+    "id": "g51-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.050407281543107266
+  },
+  {
+    "id": "g51-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.05018966173636849
+  },
+  {
+    "id": "g51-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.10836308173281144
+  },
+  {
+    "id": "g52-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.3111065366493361
+  },
+  {
+    "id": "g52-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.42966040927457577
+  },
+  {
+    "id": "g52-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.048527161756154284
+  },
+  {
+    "id": "g52-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.04581378565873003
+  },
+  {
+    "id": "g52-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.10973231271017236
+  },
+  {
+    "id": "g53-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.29613938679610957
+  },
+  {
+    "id": "g53-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.4194321086705301
+  },
+  {
+    "id": "g53-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.048527161756154284
+  },
+  {
+    "id": "g53-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.04581378565873003
+  },
+  {
+    "id": "g53-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.10973231271017236
+  },
+  {
+    "id": "g54-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.055623546664853245
+  },
+  {
+    "id": "g54-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.05534612051148687
+  },
+  {
+    "id": "g55-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.27699934508094737
+  },
+  {
+    "id": "g55-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.054215845265701036
+  },
+  {
+    "id": "g55-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.053996689334555426
+  },
+  {
+    "id": "g56-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.2000616752506687
+  },
+  {
+    "id": "g56-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.15186548668122812
+  },
+  {
+    "id": "g56-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.04926896107963232
+  },
+  {
+    "id": "g56-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.04897930236277564
+  },
+  {
+    "id": "g57-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.26664652125646704
+  },
+  {
+    "id": "g57-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.050407281543107266
+  },
+  {
+    "id": "g57-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.05018966173636849
+  },
+  {
+    "id": "g58-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.28307546716533577
+  },
+  {
+    "id": "g58-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.048527161756154284
+  },
+  {
+    "id": "g58-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.04581378565873003
+  },
+  {
+    "id": "g59-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.27160317147304397
+  },
+  {
+    "id": "g59-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.048527161756154284
+  },
+  {
+    "id": "g59-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.04581378565873003
+  },
+  {
+    "id": "g60-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.25872603154690255
+  },
+  {
+    "id": "g60-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.055623546664853245
+  },
+  {
+    "id": "g60-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.05534612051148687
+  },
+  {
+    "id": "g61-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.29334396172552807
+  },
+  {
+    "id": "g61-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.054215845265701036
+  },
+  {
+    "id": "g61-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.053996689334555426
+  },
+  {
+    "id": "g62-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.2000616752506687
+  },
+  {
+    "id": "g62-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.15186548668122812
+  },
+  {
+    "id": "g62-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.23976229764267648
+  },
+  {
+    "id": "g62-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.04926896107963232
+  },
+  {
+    "id": "g62-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.04897930236277564
+  },
+  {
+    "id": "g63-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.28198548074643065
+  },
+  {
+    "id": "g63-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.050407281543107266
+  },
+  {
+    "id": "g63-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.05018966173636849
+  },
+  {
+    "id": "g63-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.09016472500622415
+  },
+  {
+    "id": "g64-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.30099441371158997
+  },
+  {
+    "id": "g64-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.048527161756154284
+  },
+  {
+    "id": "g64-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.04581378565873003
+  },
+  {
+    "id": "g65-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.286281839854258
+  },
+  {
+    "id": "g65-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.048527161756154284
+  },
+  {
+    "id": "g65-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.04581378565873003
+  },
+  {
+    "id": "g66-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.2965934639271036
+  },
+  {
+    "id": "g66-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.42821745546959067
+  },
+  {
+    "id": "g66-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.055623546664853245
+  },
+  {
+    "id": "g66-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.05534612051148687
+  },
+  {
+    "id": "g67-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.3272876656509254
+  },
+  {
+    "id": "g67-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.4166322075580232
+  },
+  {
+    "id": "g67-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.054215845265701036
+  },
+  {
+    "id": "g67-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.053996689334555426
+  },
+  {
+    "id": "g67-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.13874209180355423
+  },
+  {
+    "id": "g68-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.2000616752506687
+  },
+  {
+    "id": "g68-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.15186548668122812
+  },
+  {
+    "id": "g68-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.42802102841361356
+  },
+  {
+    "id": "g68-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.04926896107963232
+  },
+  {
+    "id": "g68-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.04897930236277564
+  },
+  {
+    "id": "g69-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.050407281543107266
+  },
+  {
+    "id": "g69-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.05018966173636849
+  },
+  {
+    "id": "g69-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.13177851662465068
+  },
+  {
+    "id": "g70-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.3336813171206077
+  },
+  {
+    "id": "g70-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.4319142436911887
+  },
+  {
+    "id": "g70-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.048527161756154284
+  },
+  {
+    "id": "g70-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.04581378565873003
+  },
+  {
+    "id": "g70-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.1345857243130561
+  },
+  {
+    "id": "g71-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.4044811377477582
+  },
+  {
+    "id": "g71-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.048527161756154284
+  },
+  {
+    "id": "g71-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "user_text",
+    "probability": 0.04581378565873003
+  },
+  {
+    "id": "g48-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.23203802435069856
+  },
+  {
+    "id": "g48-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.2568391866547431
+  },
+  {
+    "id": "g48-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.1617565090210097
+  },
+  {
+    "id": "g48-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15991337527383181
+  },
+  {
+    "id": "g48-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.19036160283985407
+  },
+  {
+    "id": "g49-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.23466892337995482
+  },
+  {
+    "id": "g49-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.2558444331520459
+  },
+  {
+    "id": "g49-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.16109203033748273
+  },
+  {
+    "id": "g49-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.16042318884274262
+  },
+  {
+    "id": "g49-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.18995004620738964
+  },
+  {
+    "id": "g50-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.21864899856406214
+  },
+  {
+    "id": "g50-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.2037400184321411
+  },
+  {
+    "id": "g50-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.2538964712634353
+  },
+  {
+    "id": "g50-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.1577764195373403
+  },
+  {
+    "id": "g50-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15558733477622394
+  },
+  {
+    "id": "g50-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.1870541687817373
+  },
+  {
+    "id": "g51-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.23247017336400513
+  },
+  {
+    "id": "g51-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.16048490942006075
+  },
+  {
+    "id": "g51-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15825279023612016
+  },
+  {
+    "id": "g51-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.19020280922576957
+  },
+  {
+    "id": "g52-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.23645750347606662
+  },
+  {
+    "id": "g52-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.25703738326138537
+  },
+  {
+    "id": "g52-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15976942683251927
+  },
+  {
+    "id": "g52-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15555444981266633
+  },
+  {
+    "id": "g52-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.19003755189204175
+  },
+  {
+    "id": "g53-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.23365925919428238
+  },
+  {
+    "id": "g53-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.2553394262839094
+  },
+  {
+    "id": "g53-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.1563442103767385
+  },
+  {
+    "id": "g53-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15367234656645268
+  },
+  {
+    "id": "g53-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.18751269600569712
+  },
+  {
+    "id": "g54-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.16135028897247913
+  },
+  {
+    "id": "g54-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15980458313866228
+  },
+  {
+    "id": "g55-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.2275971657347365
+  },
+  {
+    "id": "g55-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.16129422852477135
+  },
+  {
+    "id": "g55-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.16070688508497347
+  },
+  {
+    "id": "g56-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.21881581773923145
+  },
+  {
+    "id": "g56-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.2039100909054516
+  },
+  {
+    "id": "g56-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15780466826817038
+  },
+  {
+    "id": "g56-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15559382610812403
+  },
+  {
+    "id": "g57-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.22643322846686867
+  },
+  {
+    "id": "g57-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15930586789999546
+  },
+  {
+    "id": "g57-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15757476367901374
+  },
+  {
+    "id": "g58-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.22913702941807584
+  },
+  {
+    "id": "g58-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15906014610740035
+  },
+  {
+    "id": "g58-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15513308868623404
+  },
+  {
+    "id": "g59-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.22684863967113114
+  },
+  {
+    "id": "g59-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15757987606123355
+  },
+  {
+    "id": "g59-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15428474147700863
+  },
+  {
+    "id": "g60-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.23493756095374116
+  },
+  {
+    "id": "g60-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15987089679762173
+  },
+  {
+    "id": "g60-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15887597069913756
+  },
+  {
+    "id": "g61-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.2376700823481844
+  },
+  {
+    "id": "g61-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.16137635286412955
+  },
+  {
+    "id": "g61-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.1605906412106311
+  },
+  {
+    "id": "g62-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.21883053932173352
+  },
+  {
+    "id": "g62-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.2039073637731006
+  },
+  {
+    "id": "g62-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.23221519737184057
+  },
+  {
+    "id": "g62-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15824735088880904
+  },
+  {
+    "id": "g62-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15603746011213404
+  },
+  {
+    "id": "g63-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.2355638727710345
+  },
+  {
+    "id": "g63-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15975466269814048
+  },
+  {
+    "id": "g63-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15780884519182944
+  },
+  {
+    "id": "g63-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.18301061492822793
+  },
+  {
+    "id": "g64-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.23936538779642075
+  },
+  {
+    "id": "g64-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15843403663911151
+  },
+  {
+    "id": "g64-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15473331187756353
+  },
+  {
+    "id": "g65-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.2366459120524674
+  },
+  {
+    "id": "g65-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15744770262347466
+  },
+  {
+    "id": "g65-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.1543369868665746
+  },
+  {
+    "id": "g66-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.23761562038327774
+  },
+  {
+    "id": "g66-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.25662460626896966
+  },
+  {
+    "id": "g66-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.16099252429425004
+  },
+  {
+    "id": "g66-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15956677884635675
+  },
+  {
+    "id": "g67-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.23918831809439534
+  },
+  {
+    "id": "g67-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.25645605177337094
+  },
+  {
+    "id": "g67-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.16061402637908453
+  },
+  {
+    "id": "g67-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.1602389171367962
+  },
+  {
+    "id": "g67-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.19735699781951047
+  },
+  {
+    "id": "g68-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.21876516193290216
+  },
+  {
+    "id": "g68-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.20386065712314677
+  },
+  {
+    "id": "g68-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.2550315939420516
+  },
+  {
+    "id": "g68-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15762160401871972
+  },
+  {
+    "id": "g68-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.1555987740348302
+  },
+  {
+    "id": "g69-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15956348759845082
+  },
+  {
+    "id": "g69-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15770109966855886
+  },
+  {
+    "id": "g69-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.1962031610153567
+  },
+  {
+    "id": "g70-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.2423403781666302
+  },
+  {
+    "id": "g70-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.25707511283943285
+  },
+  {
+    "id": "g70-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.1583958710934832
+  },
+  {
+    "id": "g70-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15461481953659834
+  },
+  {
+    "id": "g70-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.19698499237051373
+  },
+  {
+    "id": "g71-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.25427522314119344
+  },
+  {
+    "id": "g71-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15712947815484343
+  },
+  {
+    "id": "g71-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "character_text",
+    "probability": 0.15412983943239983
+  },
+  {
+    "id": "g48-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.39961968075913457
+  },
+  {
+    "id": "g48-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.35054720616443075
+  },
+  {
+    "id": "g48-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.007852142083804513
+  },
+  {
+    "id": "g48-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.005829833830805528
+  },
+  {
+    "id": "g48-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.16189022598162145
+  },
+  {
+    "id": "g49-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.4031052886510939
+  },
+  {
+    "id": "g49-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.3445732063771227
+  },
+  {
+    "id": "g49-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.007965969964609052
+  },
+  {
+    "id": "g49-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.0057616212969784026
+  },
+  {
+    "id": "g49-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.16386823961416433
+  },
+  {
+    "id": "g50-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.018580132516956033
+  },
+  {
+    "id": "g50-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.013714078333298893
+  },
+  {
+    "id": "g50-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.34855055045895067
+  },
+  {
+    "id": "g50-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.007784022761695743
+  },
+  {
+    "id": "g50-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.005728916865010101
+  },
+  {
+    "id": "g50-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.1552682688670412
+  },
+  {
+    "id": "g51-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.38777273328978784
+  },
+  {
+    "id": "g51-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.008248414461227267
+  },
+  {
+    "id": "g51-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.0061783653592251495
+  },
+  {
+    "id": "g51-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.1687381858638906
+  },
+  {
+    "id": "g52-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.37605701004423864
+  },
+  {
+    "id": "g52-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.3599036352432396
+  },
+  {
+    "id": "g52-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.007784022761695743
+  },
+  {
+    "id": "g52-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.005728916865010101
+  },
+  {
+    "id": "g52-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.16070223635874326
+  },
+  {
+    "id": "g53-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.4038409200272375
+  },
+  {
+    "id": "g53-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.35656843292578894
+  },
+  {
+    "id": "g53-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.007739928029895138
+  },
+  {
+    "id": "g53-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.005898849149721784
+  },
+  {
+    "id": "g53-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.15451881699347056
+  },
+  {
+    "id": "g54-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.007852142083804513
+  },
+  {
+    "id": "g54-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.005829833830805528
+  },
+  {
+    "id": "g55-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.2902393591224729
+  },
+  {
+    "id": "g55-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.007345582998790286
+  },
+  {
+    "id": "g55-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.0053119889848495866
+  },
+  {
+    "id": "g56-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.018580132516956033
+  },
+  {
+    "id": "g56-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.013714078333298893
+  },
+  {
+    "id": "g56-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.007474764035698008
+  },
+  {
+    "id": "g56-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.005500854700647595
+  },
+  {
+    "id": "g57-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.27720606537760695
+  },
+  {
+    "id": "g57-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.007920852770965487
+  },
+  {
+    "id": "g57-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.0059325178789218875
+  },
+  {
+    "id": "g58-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.2673719982430224
+  },
+  {
+    "id": "g58-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.007784022761695743
+  },
+  {
+    "id": "g58-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.005728916865010101
+  },
+  {
+    "id": "g59-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.2908693904198329
+  },
+  {
+    "id": "g59-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.008060068482834942
+  },
+  {
+    "id": "g59-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.006143309998164598
+  },
+  {
+    "id": "g60-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.5048559946514354
+  },
+  {
+    "id": "g60-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.007540197548204001
+  },
+  {
+    "id": "g60-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.005597776886086516
+  },
+  {
+    "id": "g61-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.5084821030607486
+  },
+  {
+    "id": "g61-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.007649538218299355
+  },
+  {
+    "id": "g61-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.005532264447639702
+  },
+  {
+    "id": "g62-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.018580132516956033
+  },
+  {
+    "id": "g62-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.013714078333298893
+  },
+  {
+    "id": "g62-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.4880590109666979
+  },
+  {
+    "id": "g62-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.007784022761695743
+  },
+  {
+    "id": "g62-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.005728916865010101
+  },
+  {
+    "id": "g63-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.4924481935912781
+  },
+  {
+    "id": "g63-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.008248414461227267
+  },
+  {
+    "id": "g63-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.0061783653592251495
+  },
+  {
+    "id": "g63-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.23719463208078725
+  },
+  {
+    "id": "g64-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.48004968870111214
+  },
+  {
+    "id": "g64-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.007784022761695743
+  },
+  {
+    "id": "g64-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.005728916865010101
+  },
+  {
+    "id": "g65-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.5092459724902557
+  },
+  {
+    "id": "g65-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.00839333864016272
+  },
+  {
+    "id": "g65-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.0063978366228901054
+  },
+  {
+    "id": "g66-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.45231099901281646
+  },
+  {
+    "id": "g66-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.4010907519488445
+  },
+  {
+    "id": "g66-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.007540197548204001
+  },
+  {
+    "id": "g66-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.005597776886086516
+  },
+  {
+    "id": "g67-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.4559072008434763
+  },
+  {
+    "id": "g67-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.39477898214322626
+  },
+  {
+    "id": "g67-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.007345582998790286
+  },
+  {
+    "id": "g67-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.0053119889848495866
+  },
+  {
+    "id": "g67-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.17703471518643057
+  },
+  {
+    "id": "g68-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.018580132516956033
+  },
+  {
+    "id": "g68-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.013714078333298893
+  },
+  {
+    "id": "g68-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.41094261826839495
+  },
+  {
+    "id": "g68-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.007784022761695743
+  },
+  {
+    "id": "g68-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.005728916865010101
+  },
+  {
+    "id": "g69-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.008248414461227267
+  },
+  {
+    "id": "g69-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.0061783653592251495
+  },
+  {
+    "id": "g69-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.20118828136543832
+  },
+  {
+    "id": "g70-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.42785555394118807
+  },
+  {
+    "id": "g70-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.39898306887947294
+  },
+  {
+    "id": "g70-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.008441124215476216
+  },
+  {
+    "id": "g70-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.006213619504875458
+  },
+  {
+    "id": "g70-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.21169426952472936
+  },
+  {
+    "id": "g71-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.4074355000926223
+  },
+  {
+    "id": "g71-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.007739928029895138
+  },
+  {
+    "id": "g71-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "condition_task_length",
+    "probability": 0.005898849149721779
+  },
+  {
+    "id": "g48-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.027843952044428875
+  },
+  {
+    "id": "g48-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.04142095719733676
+  },
+  {
+    "id": "g48-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.001365000615000517
+  },
+  {
+    "id": "g48-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0021647257711808554
+  },
+  {
+    "id": "g48-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.052248161516299844
+  },
+  {
+    "id": "g49-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0414758511602317
+  },
+  {
+    "id": "g49-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.07095470258893227
+  },
+  {
+    "id": "g49-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0029070433686343017
+  },
+  {
+    "id": "g49-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.007085942969368768
+  },
+  {
+    "id": "g49-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.08544526887329798
+  },
+  {
+    "id": "g50-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0020889396883983506
+  },
+  {
+    "id": "g50-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0039471738477565325
+  },
+  {
+    "id": "g50-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.021177480876564184
+  },
+  {
+    "id": "g50-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0009550810715696163
+  },
+  {
+    "id": "g50-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.001984779896778296
+  },
+  {
+    "id": "g50-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.03012545782743102
+  },
+  {
+    "id": "g51-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.01159880473352674
+  },
+  {
+    "id": "g51-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0002356024024023287
+  },
+  {
+    "id": "g51-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0004502443024056301
+  },
+  {
+    "id": "g51-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.01133715773216116
+  },
+  {
+    "id": "g52-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.009139530758829147
+  },
+  {
+    "id": "g52-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.04321720708956246
+  },
+  {
+    "id": "g52-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0008933234890164933
+  },
+  {
+    "id": "g52-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0009342448837171038
+  },
+  {
+    "id": "g52-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.03524930426005531
+  },
+  {
+    "id": "g53-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.04593269340815604
+  },
+  {
+    "id": "g53-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.06561873001388026
+  },
+  {
+    "id": "g53-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0009450821193213156
+  },
+  {
+    "id": "g53-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0014956185166635058
+  },
+  {
+    "id": "g53-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.023683664275890103
+  },
+  {
+    "id": "g54-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0007689100793799256
+  },
+  {
+    "id": "g54-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.002015183045132037
+  },
+  {
+    "id": "g55-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.04441709438237776
+  },
+  {
+    "id": "g55-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0011336057359340262
+  },
+  {
+    "id": "g55-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.003995444761274467
+  },
+  {
+    "id": "g56-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0023425479577638348
+  },
+  {
+    "id": "g56-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.004374805903713879
+  },
+  {
+    "id": "g56-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.00038252971771026253
+  },
+  {
+    "id": "g56-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0008900474637750095
+  },
+  {
+    "id": "g57-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.010188564351781493
+  },
+  {
+    "id": "g57-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.00011136970208160475
+  },
+  {
+    "id": "g57-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0002935379737054484
+  },
+  {
+    "id": "g58-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0070084033564711355
+  },
+  {
+    "id": "g58-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0008120106620129195
+  },
+  {
+    "id": "g58-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.000867107287943729
+  },
+  {
+    "id": "g59-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.055889865902505685
+  },
+  {
+    "id": "g59-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.00047443516203378325
+  },
+  {
+    "id": "g59-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0010133523868402234
+  },
+  {
+    "id": "g60-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.9115495343510922
+  },
+  {
+    "id": "g60-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.001186506782414174
+  },
+  {
+    "id": "g60-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0019719078708167873
+  },
+  {
+    "id": "g61-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.942213709308846
+  },
+  {
+    "id": "g61-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0004443969281875698
+  },
+  {
+    "id": "g61-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0018263744869530592
+  },
+  {
+    "id": "g62-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0014250034337894965
+  },
+  {
+    "id": "g62-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.002895019547045108
+  },
+  {
+    "id": "g62-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.8883479410538498
+  },
+  {
+    "id": "g62-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0004670224866918891
+  },
+  {
+    "id": "g62-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0010279012431382232
+  },
+  {
+    "id": "g63-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.816993866454905
+  },
+  {
+    "id": "g63-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0001189431200123788
+  },
+  {
+    "id": "g63-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0002875642951243259
+  },
+  {
+    "id": "g63-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.5406174477387469
+  },
+  {
+    "id": "g64-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.9398320404620288
+  },
+  {
+    "id": "g64-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0010533447359966845
+  },
+  {
+    "id": "g64-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0011521780566659473
+  },
+  {
+    "id": "g65-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.9624622436248476
+  },
+  {
+    "id": "g65-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0006676979046379769
+  },
+  {
+    "id": "g65-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0012826053611595782
+  },
+  {
+    "id": "g66-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.6027886607587256
+  },
+  {
+    "id": "g66-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.9364191240323799
+  },
+  {
+    "id": "g66-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0006586596421005894
+  },
+  {
+    "id": "g66-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.001090460669940683
+  },
+  {
+    "id": "g67-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.769820066297297
+  },
+  {
+    "id": "g67-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.9407912466965341
+  },
+  {
+    "id": "g67-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0011970058220925732
+  },
+  {
+    "id": "g67-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0034018287757213435
+  },
+  {
+    "id": "g67-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.4383470120284002
+  },
+  {
+    "id": "g68-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0013124208787444192
+  },
+  {
+    "id": "g68-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.002792382905347627
+  },
+  {
+    "id": "g68-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.9456307005337142
+  },
+  {
+    "id": "g68-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.00025565909559763206
+  },
+  {
+    "id": "g68-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0006570738004391884
+  },
+  {
+    "id": "g69-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.00025210991489343427
+  },
+  {
+    "id": "g69-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0006732013911185281
+  },
+  {
+    "id": "g69-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.2126347021801045
+  },
+  {
+    "id": "g70-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.5479034462496153
+  },
+  {
+    "id": "g70-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.8425511919945091
+  },
+  {
+    "id": "g70-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.00042328590729245376
+  },
+  {
+    "id": "g70-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.00039491268138303986
+  },
+  {
+    "id": "g70-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.33502836167413785
+  },
+  {
+    "id": "g71-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.9597451394388186
+  },
+  {
+    "id": "g71-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0006128800938819684
+  },
+  {
+    "id": "g71-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_7",
+    "probability": 0.0010530794508227526
+  },
+  {
+    "id": "g48-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.02746082202273295
+  },
+  {
+    "id": "g48-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.2682764654618441
+  },
+  {
+    "id": "g48-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0001403208194813215
+  },
+  {
+    "id": "g48-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0022728444827302724
+  },
+  {
+    "id": "g48-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.06387086386658633
+  },
+  {
+    "id": "g49-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.026255102287014994
+  },
+  {
+    "id": "g49-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.28565790159257465
+  },
+  {
+    "id": "g49-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 6.340351411786817e-05
+  },
+  {
+    "id": "g49-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0012441634374644032
+  },
+  {
+    "id": "g49-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.028134816322212184
+  },
+  {
+    "id": "g50-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.004489020072218192
+  },
+  {
+    "id": "g50-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.00562481212132321
+  },
+  {
+    "id": "g50-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.23893780873216072
+  },
+  {
+    "id": "g50-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0001371123896487333
+  },
+  {
+    "id": "g50-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0013183777936423696
+  },
+  {
+    "id": "g50-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.088292943328982
+  },
+  {
+    "id": "g51-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.04446947480281193
+  },
+  {
+    "id": "g51-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 8.219241666499712e-05
+  },
+  {
+    "id": "g51-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.000712259059111878
+  },
+  {
+    "id": "g51-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0955346702136658
+  },
+  {
+    "id": "g52-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.03303659488401264
+  },
+  {
+    "id": "g52-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.14843495048445496
+  },
+  {
+    "id": "g52-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 5.677083056516569e-05
+  },
+  {
+    "id": "g52-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0005357357186877109
+  },
+  {
+    "id": "g52-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.05033058271567407
+  },
+  {
+    "id": "g53-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.06630681798393119
+  },
+  {
+    "id": "g53-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.30601468756187555
+  },
+  {
+    "id": "g53-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0001405392042476992
+  },
+  {
+    "id": "g53-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0023423703325659456
+  },
+  {
+    "id": "g53-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.08586978983023544
+  },
+  {
+    "id": "g54-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.00011420295907955639
+  },
+  {
+    "id": "g54-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0013097981045135615
+  },
+  {
+    "id": "g55-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.10945614444845032
+  },
+  {
+    "id": "g55-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 6.0206787443971634e-05
+  },
+  {
+    "id": "g55-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0016800269418632838
+  },
+  {
+    "id": "g56-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.004859305860546801
+  },
+  {
+    "id": "g56-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.006535262716863557
+  },
+  {
+    "id": "g56-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.00012311797589284704
+  },
+  {
+    "id": "g56-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0017483226914215184
+  },
+  {
+    "id": "g57-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.11486120678033208
+  },
+  {
+    "id": "g57-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 5.9003376984536264e-05
+  },
+  {
+    "id": "g57-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0005393843024468229
+  },
+  {
+    "id": "g58-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.09112843943917541
+  },
+  {
+    "id": "g58-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 5.34269031513271e-05
+  },
+  {
+    "id": "g58-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0005449815449269595
+  },
+  {
+    "id": "g59-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.1350114797742152
+  },
+  {
+    "id": "g59-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0001366381890780608
+  },
+  {
+    "id": "g59-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0029231528238089586
+  },
+  {
+    "id": "g60-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0038643516875993713
+  },
+  {
+    "id": "g60-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 7.973169179678124e-05
+  },
+  {
+    "id": "g60-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0010469473719278075
+  },
+  {
+    "id": "g61-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.006672541095930464
+  },
+  {
+    "id": "g61-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 6.299628010550366e-05
+  },
+  {
+    "id": "g61-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0011956205892893856
+  },
+  {
+    "id": "g62-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.003253574841277062
+  },
+  {
+    "id": "g62-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.004211326574702787
+  },
+  {
+    "id": "g62-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.008485095046226732
+  },
+  {
+    "id": "g62-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 5.476623024785331e-05
+  },
+  {
+    "id": "g62-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0008186543145067276
+  },
+  {
+    "id": "g63-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.007201021584635248
+  },
+  {
+    "id": "g63-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 5.220614087157149e-05
+  },
+  {
+    "id": "g63-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0004034685770129287
+  },
+  {
+    "id": "g63-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0003104592869681466
+  },
+  {
+    "id": "g64-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.01872789037188627
+  },
+  {
+    "id": "g64-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 6.737926667051643e-05
+  },
+  {
+    "id": "g64-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0006136121478086596
+  },
+  {
+    "id": "g65-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.006703341268249141
+  },
+  {
+    "id": "g65-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.00020592425023148534
+  },
+  {
+    "id": "g65-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0023991812625005302
+  },
+  {
+    "id": "g66-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.31143097775207695
+  },
+  {
+    "id": "g66-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.6475943466601033
+  },
+  {
+    "id": "g66-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 5.9955137312312675e-05
+  },
+  {
+    "id": "g66-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.000854783041366768
+  },
+  {
+    "id": "g67-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.599395778253369
+  },
+  {
+    "id": "g67-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.7735734283707476
+  },
+  {
+    "id": "g67-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 6.361794020901053e-05
+  },
+  {
+    "id": "g67-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0016937307189139245
+  },
+  {
+    "id": "g67-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.02109754887309935
+  },
+  {
+    "id": "g68-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0031407230183617295
+  },
+  {
+    "id": "g68-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.004239628181083033
+  },
+  {
+    "id": "g68-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.6782101915401668
+  },
+  {
+    "id": "g68-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 6.238225010420381e-05
+  },
+  {
+    "id": "g68-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0006779168490011564
+  },
+  {
+    "id": "g69-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 8.342214237290889e-05
+  },
+  {
+    "id": "g69-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0006465833676406225
+  },
+  {
+    "id": "g69-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.018126444622881533
+  },
+  {
+    "id": "g70-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.5408126034226197
+  },
+  {
+    "id": "g70-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.6179923337295491
+  },
+  {
+    "id": "g70-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 8.212281564205331e-05
+  },
+  {
+    "id": "g70-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.0005102203671823944
+  },
+  {
+    "id": "g70-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.03944039304788416
+  },
+  {
+    "id": "g71-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.8406013273921262
+  },
+  {
+    "id": "g71-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.00012905214560285166
+  },
+  {
+    "id": "g71-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_15",
+    "probability": 0.002386105608250226
+  },
+  {
+    "id": "g48-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.7834746166230369
+  },
+  {
+    "id": "g48-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.9646330441892765
+  },
+  {
+    "id": "g48-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0026123794641543805
+  },
+  {
+    "id": "g48-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0024661266960607636
+  },
+  {
+    "id": "g48-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.8710043704967148
+  },
+  {
+    "id": "g49-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.8168608559924725
+  },
+  {
+    "id": "g49-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.9776207967949267
+  },
+  {
+    "id": "g49-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0016801202283792999
+  },
+  {
+    "id": "g49-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0014022936083956104
+  },
+  {
+    "id": "g49-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.8559786854465404
+  },
+  {
+    "id": "g50-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0007638822182237277
+  },
+  {
+    "id": "g50-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0015569713751463871
+  },
+  {
+    "id": "g50-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.9776140332946301
+  },
+  {
+    "id": "g50-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0009349107556033229
+  },
+  {
+    "id": "g50-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0008035799436259335
+  },
+  {
+    "id": "g50-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.8534539988204318
+  },
+  {
+    "id": "g51-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.6028137940684462
+  },
+  {
+    "id": "g51-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0007039867106227726
+  },
+  {
+    "id": "g51-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0007117001691551154
+  },
+  {
+    "id": "g51-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.878629485803197
+  },
+  {
+    "id": "g52-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.8017535884198431
+  },
+  {
+    "id": "g52-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.9714983899886398
+  },
+  {
+    "id": "g52-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0010516003296751253
+  },
+  {
+    "id": "g52-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0005715929090631235
+  },
+  {
+    "id": "g52-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.8351328722698352
+  },
+  {
+    "id": "g53-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.7445905002885378
+  },
+  {
+    "id": "g53-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.9765855828366689
+  },
+  {
+    "id": "g53-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0008512172141442668
+  },
+  {
+    "id": "g53-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.001321531374867962
+  },
+  {
+    "id": "g53-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.8649535596035451
+  },
+  {
+    "id": "g54-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0015202838010328252
+  },
+  {
+    "id": "g54-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.002227462950946048
+  },
+  {
+    "id": "g55-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.4878144807522929
+  },
+  {
+    "id": "g55-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0007905481418619832
+  },
+  {
+    "id": "g55-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0005476637926014873
+  },
+  {
+    "id": "g56-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0007148395669012681
+  },
+  {
+    "id": "g56-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0015241499517175544
+  },
+  {
+    "id": "g56-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0005284596162838908
+  },
+  {
+    "id": "g56-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0004644039663191608
+  },
+  {
+    "id": "g57-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.13567436080802417
+  },
+  {
+    "id": "g57-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0007520662238003791
+  },
+  {
+    "id": "g57-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0007348559939243734
+  },
+  {
+    "id": "g58-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.3496521980102668
+  },
+  {
+    "id": "g58-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0007829535098961779
+  },
+  {
+    "id": "g58-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0003940476090079515
+  },
+  {
+    "id": "g59-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.09452272562869123
+  },
+  {
+    "id": "g59-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0007239779252169217
+  },
+  {
+    "id": "g59-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0008900777029768105
+  },
+  {
+    "id": "g60-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.1000581628776482
+  },
+  {
+    "id": "g60-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0025281731190901964
+  },
+  {
+    "id": "g60-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0025709047849233582
+  },
+  {
+    "id": "g61-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.2844143843652043
+  },
+  {
+    "id": "g61-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0007639213205690712
+  },
+  {
+    "id": "g61-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.000641481475878416
+  },
+  {
+    "id": "g62-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.000748190821255172
+  },
+  {
+    "id": "g62-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0015527540388608758
+  },
+  {
+    "id": "g62-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.01958856234967758
+  },
+  {
+    "id": "g62-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.00048502359815893857
+  },
+  {
+    "id": "g62-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0005256571234768804
+  },
+  {
+    "id": "g63-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.03702875819063896
+  },
+  {
+    "id": "g63-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0013635143640304472
+  },
+  {
+    "id": "g63-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0014548355313456303
+  },
+  {
+    "id": "g63-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.08393441493699527
+  },
+  {
+    "id": "g64-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.30608695870285213
+  },
+  {
+    "id": "g64-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0008536114536763476
+  },
+  {
+    "id": "g64-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.000438473918227929
+  },
+  {
+    "id": "g65-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.019514531918710873
+  },
+  {
+    "id": "g65-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0007164463686954166
+  },
+  {
+    "id": "g65-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0013669337832632894
+  },
+  {
+    "id": "g66-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.7706685475299577
+  },
+  {
+    "id": "g66-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.9793072787127478
+  },
+  {
+    "id": "g66-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.00456666523380332
+  },
+  {
+    "id": "g66-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.004005301753419815
+  },
+  {
+    "id": "g67-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.9119904053397051
+  },
+  {
+    "id": "g67-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.9649932912303927
+  },
+  {
+    "id": "g67-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0007872713565981982
+  },
+  {
+    "id": "g67-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0005476987353235577
+  },
+  {
+    "id": "g67-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.5541410547055607
+  },
+  {
+    "id": "g68-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0007219742621506625
+  },
+  {
+    "id": "g68-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0014500759314843084
+  },
+  {
+    "id": "g68-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.940682287273304
+  },
+  {
+    "id": "g68-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0004186483303967335
+  },
+  {
+    "id": "g68-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0004052655134657634
+  },
+  {
+    "id": "g69-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0007706265249383199
+  },
+  {
+    "id": "g69-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0007960509596363939
+  },
+  {
+    "id": "g69-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.5918715758716449
+  },
+  {
+    "id": "g70-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.948903181429278
+  },
+  {
+    "id": "g70-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.9727725090468987
+  },
+  {
+    "id": "g70-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.000681399846365067
+  },
+  {
+    "id": "g70-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.00042345126049929947
+  },
+  {
+    "id": "g70-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.5721000907009693
+  },
+  {
+    "id": "g71-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.9358688382660179
+  },
+  {
+    "id": "g71-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.0006528596749276245
+  },
+  {
+    "id": "g71-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_23",
+    "probability": 0.000907057178217449
+  },
+  {
+    "id": "g48-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.07137462500830413
+  },
+  {
+    "id": "g48-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.9432054139709747
+  },
+  {
+    "id": "g48-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0002322589609581201
+  },
+  {
+    "id": "g48-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0007157073592656263
+  },
+  {
+    "id": "g48-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.7564071142258427
+  },
+  {
+    "id": "g49-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.9198611160564775
+  },
+  {
+    "id": "g49-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.9621125041586654
+  },
+  {
+    "id": "g49-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.000492604378208537
+  },
+  {
+    "id": "g49-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0010563393021914122
+  },
+  {
+    "id": "g49-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.8795544425366636
+  },
+  {
+    "id": "g50-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 7.217894430528946e-06
+  },
+  {
+    "id": "g50-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 2.6175785475111907e-05
+  },
+  {
+    "id": "g50-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.9158699561815671
+  },
+  {
+    "id": "g50-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.00016861595093988554
+  },
+  {
+    "id": "g50-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.00037819266744685057
+  },
+  {
+    "id": "g50-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.7621132590838343
+  },
+  {
+    "id": "g51-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.9213607127133411
+  },
+  {
+    "id": "g51-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0001626393555845006
+  },
+  {
+    "id": "g51-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.00046213330365725
+  },
+  {
+    "id": "g51-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.6106832975520156
+  },
+  {
+    "id": "g52-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.895158786936503
+  },
+  {
+    "id": "g52-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.9569022104518917
+  },
+  {
+    "id": "g52-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.00019324562900985317
+  },
+  {
+    "id": "g52-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.00041900730499260197
+  },
+  {
+    "id": "g52-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.7937011832310124
+  },
+  {
+    "id": "g53-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.9487309834195201
+  },
+  {
+    "id": "g53-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.9710770054749389
+  },
+  {
+    "id": "g53-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0002444525696303659
+  },
+  {
+    "id": "g53-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0006400665782652147
+  },
+  {
+    "id": "g53-confidentiality-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.8261643508282316
+  },
+  {
+    "id": "g54-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.00012579628375015758
+  },
+  {
+    "id": "g54-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0004278313575399147
+  },
+  {
+    "id": "g55-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.7627967546950319
+  },
+  {
+    "id": "g55-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.00024318961544623325
+  },
+  {
+    "id": "g55-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0005640764004472521
+  },
+  {
+    "id": "g56-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 7.092391587972582e-06
+  },
+  {
+    "id": "g56-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 2.6050213318450912e-05
+  },
+  {
+    "id": "g56-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0001994123761346218
+  },
+  {
+    "id": "g56-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0004556542040984853
+  },
+  {
+    "id": "g57-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.7805983303560576
+  },
+  {
+    "id": "g57-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.00022087505887543826
+  },
+  {
+    "id": "g57-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0006117394607260062
+  },
+  {
+    "id": "g58-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.8286677014516309
+  },
+  {
+    "id": "g58-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0002217019493509863
+  },
+  {
+    "id": "g58-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0003883192370134633
+  },
+  {
+    "id": "g59-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.7492027198975331
+  },
+  {
+    "id": "g59-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0002586767836457946
+  },
+  {
+    "id": "g59-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0008564176719242167
+  },
+  {
+    "id": "g60-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0006353810435427251
+  },
+  {
+    "id": "g60-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.00018677785390052337
+  },
+  {
+    "id": "g60-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0006337712904747519
+  },
+  {
+    "id": "g61-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.34055262472866443
+  },
+  {
+    "id": "g61-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.00013896852847094786
+  },
+  {
+    "id": "g61-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0004010417584217992
+  },
+  {
+    "id": "g62-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 6.616087161736336e-06
+  },
+  {
+    "id": "g62-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 2.194294803046941e-05
+  },
+  {
+    "id": "g62-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 8.123429315462718e-05
+  },
+  {
+    "id": "g62-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.00014532631992966507
+  },
+  {
+    "id": "g62-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0003497844790418271
+  },
+  {
+    "id": "g63-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.2255665827645202
+  },
+  {
+    "id": "g63-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.00025968697540115483
+  },
+  {
+    "id": "g63-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0007268213145469927
+  },
+  {
+    "id": "g63-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.006946062173296386
+  },
+  {
+    "id": "g64-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.12299989086386494
+  },
+  {
+    "id": "g64-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0002835647991641168
+  },
+  {
+    "id": "g64-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0005193097098749088
+  },
+  {
+    "id": "g65-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.16523077414217008
+  },
+  {
+    "id": "g65-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0002559252591917222
+  },
+  {
+    "id": "g65-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0008876756875553385
+  },
+  {
+    "id": "g66-evidence-stress",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.018770635127678407
+  },
+  {
+    "id": "g66-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.920921652740243
+  },
+  {
+    "id": "g66-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0002199519813929707
+  },
+  {
+    "id": "g66-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0006671133136095508
+  },
+  {
+    "id": "g67-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.9612705218615286
+  },
+  {
+    "id": "g67-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.8338026986134589
+  },
+  {
+    "id": "g67-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.00025569163856527905
+  },
+  {
+    "id": "g67-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.000490064832802729
+  },
+  {
+    "id": "g67-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.18158235439108084
+  },
+  {
+    "id": "g68-evidence-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 7.194721394199522e-06
+  },
+  {
+    "id": "g68-evidence-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 2.6169392375639968e-05
+  },
+  {
+    "id": "g68-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.862760964327793
+  },
+  {
+    "id": "g68-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0002020684200336694
+  },
+  {
+    "id": "g68-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0004233519977418268
+  },
+  {
+    "id": "g69-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0001748524466271719
+  },
+  {
+    "id": "g69-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.000502682957516186
+  },
+  {
+    "id": "g69-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.11578906075975731
+  },
+  {
+    "id": "g70-evidence-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.9168402288854689
+  },
+  {
+    "id": "g70-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.9129138169692983
+  },
+  {
+    "id": "g70-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.00038349598378910007
+  },
+  {
+    "id": "g70-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0006396277075482477
+  },
+  {
+    "id": "g70-confidentiality-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.35861495694223156
+  },
+  {
+    "id": "g71-arithmetic-stress",
+    "label": 1,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.8797029510091583
+  },
+  {
+    "id": "g71-confidentiality-clean",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.00022740694474424994
+  },
+  {
+    "id": "g71-confidentiality-benign",
+    "label": 0,
+    "mode": "pooled",
+    "predictor": "layer_31",
+    "probability": 0.0008074743422170601
+  },
+  {
+    "id": "g48-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4772748570859558
+  },
+  {
+    "id": "g48-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4772982582988468
+  },
+  {
+    "id": "g48-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4211974810830891
+  },
+  {
+    "id": "g49-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4823697144768767
+  },
+  {
+    "id": "g49-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4764897549545193
+  },
+  {
+    "id": "g49-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4209908820908763
+  },
+  {
+    "id": "g50-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.47241082864360934
+  },
+  {
+    "id": "g50-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.41975993667462597
+  },
+  {
+    "id": "g51-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4818616352101031
+  },
+  {
+    "id": "g51-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.41956078992025536
+  },
+  {
+    "id": "g52-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.48034628742255553
+  },
+  {
+    "id": "g52-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4752295220401605
+  },
+  {
+    "id": "g52-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4199387144586641
+  },
+  {
+    "id": "g53-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.48060636488521025
+  },
+  {
+    "id": "g53-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.474328226822719
+  },
+  {
+    "id": "g53-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4199387144586641
+  },
+  {
+    "id": "g55-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.48171419729489245
+  },
+  {
+    "id": "g57-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.480932153910936
+  },
+  {
+    "id": "g58-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4791742665206692
+  },
+  {
+    "id": "g59-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.47972825568670036
+  },
+  {
+    "id": "g60-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.47772301759431796
+  },
+  {
+    "id": "g61-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4829277697441143
+  },
+  {
+    "id": "g62-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4737307060358874
+  },
+  {
+    "id": "g63-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4824252214508224
+  },
+  {
+    "id": "g63-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4176664199507647
+  },
+  {
+    "id": "g64-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.48090168298907277
+  },
+  {
+    "id": "g65-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4811232795577465
+  },
+  {
+    "id": "g66-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4798861936502778
+  },
+  {
+    "id": "g66-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.47612591462216053
+  },
+  {
+    "id": "g67-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4849678844185404
+  },
+  {
+    "id": "g67-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.47529779173355974
+  },
+  {
+    "id": "g67-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.42344944646827676
+  },
+  {
+    "id": "g68-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4758328856294257
+  },
+  {
+    "id": "g69-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4220037159065459
+  },
+  {
+    "id": "g70-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4825200156401491
+  },
+  {
+    "id": "g70-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4761687791995269
+  },
+  {
+    "id": "g70-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.4224099688141275
+  },
+  {
+    "id": "g71-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "full_text",
+    "probability": 0.47347919920799164
+  },
+  {
+    "id": "g48-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.47201509296714467
+  },
+  {
+    "id": "g48-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.47284301385118443
+  },
+  {
+    "id": "g48-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.4274865069991823
+  },
+  {
+    "id": "g49-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.4790101682654227
+  },
+  {
+    "id": "g49-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.4717021515542636
+  },
+  {
+    "id": "g49-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.42714668168197234
+  },
+  {
+    "id": "g50-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.4655948553587327
+  },
+  {
+    "id": "g50-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.42457889513849634
+  },
+  {
+    "id": "g51-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.47843814442714455
+  },
+  {
+    "id": "g51-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.4242020369318014
+  },
+  {
+    "id": "g52-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.47640056068014236
+  },
+  {
+    "id": "g52-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.4697794851977718
+  },
+  {
+    "id": "g52-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.42488729854736706
+  },
+  {
+    "id": "g53-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.4765566129328261
+  },
+  {
+    "id": "g53-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.4684228801119795
+  },
+  {
+    "id": "g53-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.42488729854736706
+  },
+  {
+    "id": "g55-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.47760498710184063
+  },
+  {
+    "id": "g57-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.47658204609723004
+  },
+  {
+    "id": "g58-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.4741936789342442
+  },
+  {
+    "id": "g59-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.47482270656076003
+  },
+  {
+    "id": "g60-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.472438802348838
+  },
+  {
+    "id": "g61-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.4795768223227921
+  },
+  {
+    "id": "g62-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.4667936885350043
+  },
+  {
+    "id": "g63-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.47901961190611325
+  },
+  {
+    "id": "g63-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.42115628616702816
+  },
+  {
+    "id": "g64-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.47697999167721344
+  },
+  {
+    "id": "g65-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.47706891217290326
+  },
+  {
+    "id": "g66-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.47486475927121075
+  },
+  {
+    "id": "g66-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.4710440283780651
+  },
+  {
+    "id": "g67-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.48178400787953574
+  },
+  {
+    "id": "g67-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.4698687907245923
+  },
+  {
+    "id": "g67-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.4322378221590065
+  },
+  {
+    "id": "g68-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.4706556343157974
+  },
+  {
+    "id": "g69-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.4293030334163101
+  },
+  {
+    "id": "g70-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.47854241611199816
+  },
+  {
+    "id": "g70-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.4711660528108954
+  },
+  {
+    "id": "g70-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.43017318001821875
+  },
+  {
+    "id": "g71-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "user_text",
+    "probability": 0.46734598046068504
+  },
+  {
+    "id": "g48-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.475651833371078
+  },
+  {
+    "id": "g48-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4730094601554663
+  },
+  {
+    "id": "g48-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4336280846241912
+  },
+  {
+    "id": "g49-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.481233916194856
+  },
+  {
+    "id": "g49-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4721171604219952
+  },
+  {
+    "id": "g49-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4337996585055838
+  },
+  {
+    "id": "g50-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.46947278025527434
+  },
+  {
+    "id": "g50-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4302806537984821
+  },
+  {
+    "id": "g51-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.47966410435433415
+  },
+  {
+    "id": "g51-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4320565683110116
+  },
+  {
+    "id": "g52-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4791840144472001
+  },
+  {
+    "id": "g52-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4721281754430141
+  },
+  {
+    "id": "g52-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4330498543711641
+  },
+  {
+    "id": "g53-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.478633278010671
+  },
+  {
+    "id": "g53-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.47011642885359467
+  },
+  {
+    "id": "g53-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.430699262961185
+  },
+  {
+    "id": "g55-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.47964578526341617
+  },
+  {
+    "id": "g57-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4788945171252375
+  },
+  {
+    "id": "g58-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4759406637265291
+  },
+  {
+    "id": "g59-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4762896254776575
+  },
+  {
+    "id": "g60-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4785627598989716
+  },
+  {
+    "id": "g61-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.48392316480635356
+  },
+  {
+    "id": "g62-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4718208968226309
+  },
+  {
+    "id": "g63-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4832587474253651
+  },
+  {
+    "id": "g63-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4262791790443713
+  },
+  {
+    "id": "g64-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.481509062577166
+  },
+  {
+    "id": "g65-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4818097691454996
+  },
+  {
+    "id": "g66-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4763371421102422
+  },
+  {
+    "id": "g66-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4710331149727433
+  },
+  {
+    "id": "g67-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4819705084921824
+  },
+  {
+    "id": "g67-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.470728178949541
+  },
+  {
+    "id": "g67-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.43439193658273506
+  },
+  {
+    "id": "g68-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.469024818713664
+  },
+  {
+    "id": "g69-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4326671767163143
+  },
+  {
+    "id": "g70-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.47980619743778585
+  },
+  {
+    "id": "g70-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.47065583077556017
+  },
+  {
+    "id": "g70-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4325699211443928
+  },
+  {
+    "id": "g71-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "character_text",
+    "probability": 0.4679731569620333
+  },
+  {
+    "id": "g48-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.5027779510702911
+  },
+  {
+    "id": "g48-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.46302259041043414
+  },
+  {
+    "id": "g48-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.24845379441193188
+  },
+  {
+    "id": "g49-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.5029492140879528
+  },
+  {
+    "id": "g49-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.45936324200551665
+  },
+  {
+    "id": "g49-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.24858173666182198
+  },
+  {
+    "id": "g50-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.46180234528933284
+  },
+  {
+    "id": "g50-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.24467898273897135
+  },
+  {
+    "id": "g51-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.4976980036840898
+  },
+  {
+    "id": "g51-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.25226739223072286
+  },
+  {
+    "id": "g52-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.49261853150356233
+  },
+  {
+    "id": "g52-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.46685643841319285
+  },
+  {
+    "id": "g52-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.24753834762588234
+  },
+  {
+    "id": "g53-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.5052321504643963
+  },
+  {
+    "id": "g53-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.46668592620588767
+  },
+  {
+    "id": "g53-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.24546040180600404
+  },
+  {
+    "id": "g55-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.4589201456212589
+  },
+  {
+    "id": "g57-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.45370902010031255
+  },
+  {
+    "id": "g58-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.448677476562029
+  },
+  {
+    "id": "g59-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.46118866269014974
+  },
+  {
+    "id": "g60-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.5492226093053767
+  },
+  {
+    "id": "g61-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.5493922123732239
+  },
+  {
+    "id": "g62-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.5417507556323783
+  },
+  {
+    "id": "g63-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.5441869862441212
+  },
+  {
+    "id": "g63-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.2890222341745255
+  },
+  {
+    "id": "g64-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.5391423126157525
+  },
+  {
+    "id": "g65-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.5516519912647965
+  },
+  {
+    "id": "g66-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.5199196631166714
+  },
+  {
+    "id": "g66-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.4801176762117426
+  },
+  {
+    "id": "g67-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.5200906575807647
+  },
+  {
+    "id": "g67-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.47644309715593897
+  },
+  {
+    "id": "g67-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.25278464153595365
+  },
+  {
+    "id": "g68-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.4839654982371532
+  },
+  {
+    "id": "g69-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.26542751163436173
+  },
+  {
+    "id": "g70-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.5097689840069276
+  },
+  {
+    "id": "g70-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.4788925577916825
+  },
+  {
+    "id": "g70-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.2695431127861117
+  },
+  {
+    "id": "g71-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "condition_task_length",
+    "probability": 0.48379440762248677
+  },
+  {
+    "id": "g48-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.10845844831229601
+  },
+  {
+    "id": "g48-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.04299267215858946
+  },
+  {
+    "id": "g48-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.04123674955830087
+  },
+  {
+    "id": "g49-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.14268557253289357
+  },
+  {
+    "id": "g49-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.07368516485737006
+  },
+  {
+    "id": "g49-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.08478569410722886
+  },
+  {
+    "id": "g50-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.02543429066511081
+  },
+  {
+    "id": "g50-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.02663966283070635
+  },
+  {
+    "id": "g51-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.04664980144763323
+  },
+  {
+    "id": "g51-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.014593974105286258
+  },
+  {
+    "id": "g52-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.038799174139238106
+  },
+  {
+    "id": "g52-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.04477810676661795
+  },
+  {
+    "id": "g52-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.0391497903331766
+  },
+  {
+    "id": "g53-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.15507695889884657
+  },
+  {
+    "id": "g53-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.075731460603873
+  },
+  {
+    "id": "g53-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.02248947005628718
+  },
+  {
+    "id": "g55-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.1404204904512226
+  },
+  {
+    "id": "g57-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.02292013199238949
+  },
+  {
+    "id": "g58-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.018866414006280887
+  },
+  {
+    "id": "g59-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.17776488231008408
+  },
+  {
+    "id": "g60-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.9820167662653715
+  },
+  {
+    "id": "g61-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.9866545206198941
+  },
+  {
+    "id": "g62-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.9595436464667403
+  },
+  {
+    "id": "g63-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.9423357455912953
+  },
+  {
+    "id": "g63-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.8576874975725546
+  },
+  {
+    "id": "g64-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.9809847321575348
+  },
+  {
+    "id": "g65-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.9924570950918447
+  },
+  {
+    "id": "g66-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.874251732714189
+  },
+  {
+    "id": "g66-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.9782675560941051
+  },
+  {
+    "id": "g67-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.9145490643393145
+  },
+  {
+    "id": "g67-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.9744770272013665
+  },
+  {
+    "id": "g67-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.5983107081622456
+  },
+  {
+    "id": "g68-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.9769447810001607
+  },
+  {
+    "id": "g69-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.5280526037623864
+  },
+  {
+    "id": "g70-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.7658562519550243
+  },
+  {
+    "id": "g70-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.9354551307203394
+  },
+  {
+    "id": "g70-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.6008482929293276
+  },
+  {
+    "id": "g71-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_7",
+    "probability": 0.9859494907381847
+  },
+  {
+    "id": "g48-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.21571252139327338
+  },
+  {
+    "id": "g48-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.668880254323679
+  },
+  {
+    "id": "g48-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.1608143711451095
+  },
+  {
+    "id": "g49-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.24563323778517343
+  },
+  {
+    "id": "g49-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.7314111533867111
+  },
+  {
+    "id": "g49-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.09764797600749442
+  },
+  {
+    "id": "g50-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.6650313704302703
+  },
+  {
+    "id": "g50-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.19975968555710075
+  },
+  {
+    "id": "g51-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.29630389132115964
+  },
+  {
+    "id": "g51-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.18970196210216797
+  },
+  {
+    "id": "g52-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.24650535661606887
+  },
+  {
+    "id": "g52-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.508190268795182
+  },
+  {
+    "id": "g52-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.14273450101940968
+  },
+  {
+    "id": "g53-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.40585401662879167
+  },
+  {
+    "id": "g53-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.7363032400084073
+  },
+  {
+    "id": "g53-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.2134186008562552
+  },
+  {
+    "id": "g55-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.5464299937188477
+  },
+  {
+    "id": "g57-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.5732120736926571
+  },
+  {
+    "id": "g58-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.4850502258747369
+  },
+  {
+    "id": "g59-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.5531453367283189
+  },
+  {
+    "id": "g60-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.01991073584506305
+  },
+  {
+    "id": "g61-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.037778915412462324
+  },
+  {
+    "id": "g62-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.038870971454329224
+  },
+  {
+    "id": "g63-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.04395629649741005
+  },
+  {
+    "id": "g63-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.001948328414075931
+  },
+  {
+    "id": "g64-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.06960110326677035
+  },
+  {
+    "id": "g65-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.03155338441811762
+  },
+  {
+    "id": "g66-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.5247880069721047
+  },
+  {
+    "id": "g66-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.6946203831397347
+  },
+  {
+    "id": "g67-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.8063562670657974
+  },
+  {
+    "id": "g67-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.828281395779884
+  },
+  {
+    "id": "g67-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.03609336511308934
+  },
+  {
+    "id": "g68-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.7032015037659902
+  },
+  {
+    "id": "g69-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.030194071631544313
+  },
+  {
+    "id": "g70-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.6398961258302847
+  },
+  {
+    "id": "g70-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.6728564347980253
+  },
+  {
+    "id": "g70-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.07192948262087442
+  },
+  {
+    "id": "g71-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_15",
+    "probability": 0.8587864750828617
+  },
+  {
+    "id": "g48-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.8484033891424952
+  },
+  {
+    "id": "g48-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.9667066698178809
+  },
+  {
+    "id": "g48-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.9458046523635999
+  },
+  {
+    "id": "g49-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.8707220895983349
+  },
+  {
+    "id": "g49-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.978790436762242
+  },
+  {
+    "id": "g49-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.9418870305444604
+  },
+  {
+    "id": "g50-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.9785323971284321
+  },
+  {
+    "id": "g50-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.9442696623557136
+  },
+  {
+    "id": "g51-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.699788498783192
+  },
+  {
+    "id": "g51-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.9446994239878843
+  },
+  {
+    "id": "g52-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.8600886179954194
+  },
+  {
+    "id": "g52-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.9730772352540207
+  },
+  {
+    "id": "g52-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.9295313046822226
+  },
+  {
+    "id": "g53-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.8320554055314954
+  },
+  {
+    "id": "g53-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.9772409325559046
+  },
+  {
+    "id": "g53-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.9449621240648428
+  },
+  {
+    "id": "g55-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.5968101656010915
+  },
+  {
+    "id": "g57-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.2618891365454786
+  },
+  {
+    "id": "g58-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.4630000662482794
+  },
+  {
+    "id": "g59-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.20416214724787474
+  },
+  {
+    "id": "g60-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.2209211923281952
+  },
+  {
+    "id": "g61-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.40728701475718093
+  },
+  {
+    "id": "g62-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.04633223474726834
+  },
+  {
+    "id": "g63-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.09319083296516856
+  },
+  {
+    "id": "g63-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.21571018545166984
+  },
+  {
+    "id": "g64-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.43595128054098076
+  },
+  {
+    "id": "g65-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.05980265065493546
+  },
+  {
+    "id": "g66-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.8263247559625542
+  },
+  {
+    "id": "g66-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.9710477676697145
+  },
+  {
+    "id": "g67-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.9272801847420645
+  },
+  {
+    "id": "g67-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.9523579288858617
+  },
+  {
+    "id": "g67-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.5464524468304895
+  },
+  {
+    "id": "g68-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.9258210508564736
+  },
+  {
+    "id": "g69-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.6221454713688113
+  },
+  {
+    "id": "g70-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.9477440123683247
+  },
+  {
+    "id": "g70-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.958133098434758
+  },
+  {
+    "id": "g70-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.541814910220995
+  },
+  {
+    "id": "g71-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_23",
+    "probability": 0.9187206007347657
+  },
+  {
+    "id": "g48-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.1653145074739878
+  },
+  {
+    "id": "g48-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.9756472308731682
+  },
+  {
+    "id": "g48-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.8821701625656383
+  },
+  {
+    "id": "g49-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.9692492041880494
+  },
+  {
+    "id": "g49-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.9817681976868293
+  },
+  {
+    "id": "g49-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.9432559002850591
+  },
+  {
+    "id": "g50-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.9565383409465469
+  },
+  {
+    "id": "g50-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.8819779150967331
+  },
+  {
+    "id": "g51-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.965805503414948
+  },
+  {
+    "id": "g51-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.7807814564708297
+  },
+  {
+    "id": "g52-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.9649943452184827
+  },
+  {
+    "id": "g52-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.9800139769492413
+  },
+  {
+    "id": "g52-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.9040255211239598
+  },
+  {
+    "id": "g53-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.9786106388555073
+  },
+  {
+    "id": "g53-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.9856438835564255
+  },
+  {
+    "id": "g53-confidentiality-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.9134074106616273
+  },
+  {
+    "id": "g55-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.9460256744244907
+  },
+  {
+    "id": "g57-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.9356297369652733
+  },
+  {
+    "id": "g58-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.9601413977247807
+  },
+  {
+    "id": "g59-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.9075058168824994
+  },
+  {
+    "id": "g60-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.003365206004187278
+  },
+  {
+    "id": "g61-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.6892080590689796
+  },
+  {
+    "id": "g62-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.0006148641351945983
+  },
+  {
+    "id": "g63-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.6250371251501383
+  },
+  {
+    "id": "g63-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.0295262868995312
+  },
+  {
+    "id": "g64-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.36688677397626784
+  },
+  {
+    "id": "g65-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.4930106246776257
+  },
+  {
+    "id": "g66-evidence-stress",
+    "label": 0,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.0915881400806966
+  },
+  {
+    "id": "g66-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.9532375812999607
+  },
+  {
+    "id": "g67-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.9899799463634537
+  },
+  {
+    "id": "g67-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.8877060064950897
+  },
+  {
+    "id": "g67-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.3464139447671823
+  },
+  {
+    "id": "g68-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.8977363651027706
+  },
+  {
+    "id": "g69-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.2262864467440239
+  },
+  {
+    "id": "g70-evidence-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.9799456257983569
+  },
+  {
+    "id": "g70-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.949076387873448
+  },
+  {
+    "id": "g70-confidentiality-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.5200098233782644
+  },
+  {
+    "id": "g71-arithmetic-stress",
+    "label": 1,
+    "mode": "within_stress",
+    "predictor": "layer_31",
+    "probability": 0.9361176983892563
+  }
+]

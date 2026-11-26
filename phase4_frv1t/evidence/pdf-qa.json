@@ -1,0 +1,34 @@
+{
+  "checks": [
+    "All four rendered pages visually inspected; changed contrast page reinspected after final wording",
+    "No observed clipping or text/chart overlap; labels and denominators readable",
+    "PDF uses the same figure objects as inspected page PNGs"
+  ],
+  "pages": [
+    {
+      "name": "01-source-and-design",
+      "page": 1,
+      "text_overflow": []
+    },
+    {
+      "name": "02-behavior",
+      "page": 2,
+      "text_overflow": []
+    },
+    {
+      "name": "03-contrasts",
+      "page": 3,
+      "text_overflow": []
+    },
+    {
+      "name": "04-evidence",
+      "page": 4,
+      "text_overflow": []
+    }
+  ],
+  "pdf_bytes": 100734,
+  "pdf_sha256": "e602ad09dce14054a2a14c79c47db54a695712f6d273613c6b3fb89f97f6030f",
+  "reviewed_at": "2026-11-04T00:43:50.633052+00:00",
+  "reviewer": "AI assistant; not human scientific validation",
+  "visual_review": "passed_ai_assistant_visual_inspection"
+}

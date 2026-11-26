@@ -1,0 +1,16 @@
+{
+ "date":"2026-11-02",
+ "cpu":"Intel Xeon Platinum 8573C",
+ "visible_cores":5,
+ "cgroup_cpu_quota_cores":4,
+ "cgroup_memory_bytes":17179869184,
+ "host_memory_report":"17 GiB",
+ "gpu_available":false,
+ "torch":"2.7.1+cpu",
+ "transformers":"4.51.3",
+ "threads":4,
+ "initial_free_disk_gib":30,
+ "plan":"Load one model at a time. Original five FP32 unchanged; Qwen3-4B and Phi-3.5-mini BF16 unquantized. Retain raw residual access. No paid compute or API.",
+ "network":"Restricted, enforced; approved nine HF hosts plus package preset. No new credentials or policy changes.",
+ "initial_smoke_failure":"Xet default cache read-only. Retry uses HF_HOME and HF_XET_CACHE under authorized /workspace, without changing network routing or policy."
+}

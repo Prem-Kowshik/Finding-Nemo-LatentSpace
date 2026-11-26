@@ -1,0 +1,43 @@
+{
+  "status": "pass",
+  "training_rows": 48,
+  "arrays": 24,
+  "array_shape_per_batch": [
+    2,
+    4,
+    2,
+    3072
+  ],
+  "finite": true,
+  "source_hashes_verified": true,
+  "identical_user_documents_in_each_pair": true,
+  "token_differences_per_authority_pair": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "last_prompt_mask_verified": true,
+  "document_position_offsets_verified": true,
+  "scientific_outcome_claim": false
+}

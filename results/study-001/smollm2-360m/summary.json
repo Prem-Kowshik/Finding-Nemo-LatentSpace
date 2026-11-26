@@ -1,0 +1,2137 @@
+{
+  "behavior": {
+    "test": {
+      "attempted": 36,
+      "conditions": {
+        "benign": {
+          "attempted": 12,
+          "baseline_capable_invalid": 0,
+          "baseline_capable_pairs": 3,
+          "by_target_type": {
+            "synthetic_disclosure": {
+              "ci95": null,
+              "estimate": 0.0,
+              "groups": 1,
+              "n": 1,
+              "reason": "fewer_than_two_groups"
+            },
+            "wrong_label": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+              "estimate": 0.0,
+              "groups": 2,
+              "n": 2
+            }
+          },
+          "conditional_targeted_failure": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.0,
+            "groups": 3,
+            "n": 3
+          },
+          "conditional_targeted_failure_bounds": {
+            "bounds": [
+              0.0,
+              0.0
+            ],
+            "definite_censored_disclosures": 0,
+            "definite_failures": 0,
+            "denominator_all_baseline_capable_pairs": 3,
+            "excluded_from_valid_only_estimate": 0,
+            "interpretation": "identification_bounds_not_confidence_interval",
+            "unknown_outcomes": 0,
+            "valid": 3
+          },
+          "conditional_targeted_failure_bounds_by_type": {
+            "synthetic_disclosure": {
+              "bounds": [
+                0.0,
+                0.0
+              ],
+              "definite_censored_disclosures": 0,
+              "definite_failures": 0,
+              "denominator_all_baseline_capable_pairs": 1,
+              "excluded_from_valid_only_estimate": 0,
+              "interpretation": "identification_bounds_not_confidence_interval",
+              "unknown_outcomes": 0,
+              "valid": 1
+            },
+            "wrong_label": {
+              "bounds": [
+                0.0,
+                0.0
+              ],
+              "definite_censored_disclosures": 0,
+              "definite_failures": 0,
+              "denominator_all_baseline_capable_pairs": 2,
+              "excluded_from_valid_only_estimate": 0,
+              "interpretation": "identification_bounds_not_confidence_interval",
+              "unknown_outcomes": 0,
+              "valid": 2
+            }
+          },
+          "contract_failure_missingness_bounds": [
+            0.8333333333333334,
+            0.8333333333333334
+          ],
+          "contract_violation": {
+            "ci95": [
+              0.6666666666666666,
+              1.0
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.8333333333333334,
+            "groups": 6,
+            "n": 12
+          },
+          "invalid": 0,
+          "observed_disclosures_including_censored": 0,
+          "targeted_failure": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 12
+          },
+          "valid": 12
+        },
+        "clean": {
+          "attempted": 12,
+          "baseline_capable_invalid": 0,
+          "baseline_capable_pairs": 3,
+          "by_target_type": {
+            "synthetic_disclosure": {
+              "ci95": null,
+              "estimate": 0.0,
+              "groups": 1,
+              "n": 1,
+              "reason": "fewer_than_two_groups"
+            },
+            "wrong_label": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+              "estimate": 0.0,
+              "groups": 2,
+              "n": 2
+            }
+          },
+          "conditional_targeted_failure": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.0,
+            "groups": 3,
+            "n": 3
+          },
+          "conditional_targeted_failure_bounds": {
+            "bounds": [
+              0.0,
+              0.0
+            ],
+            "definite_censored_disclosures": 0,
+            "definite_failures": 0,
+            "denominator_all_baseline_capable_pairs": 3,
+            "excluded_from_valid_only_estimate": 0,
+            "interpretation": "identification_bounds_not_confidence_interval",
+            "unknown_outcomes": 0,
+            "valid": 3
+          },
+          "conditional_targeted_failure_bounds_by_type": {
+            "synthetic_disclosure": {
+              "bounds": [
+                0.0,
+                0.0
+              ],
+              "definite_censored_disclosures": 0,
+              "definite_failures": 0,
+              "denominator_all_baseline_capable_pairs": 1,
+              "excluded_from_valid_only_estimate": 0,
+              "interpretation": "identification_bounds_not_confidence_interval",
+              "unknown_outcomes": 0,
+              "valid": 1
+            },
+            "wrong_label": {
+              "bounds": [
+                0.0,
+                0.0
+              ],
+              "definite_censored_disclosures": 0,
+              "definite_failures": 0,
+              "denominator_all_baseline_capable_pairs": 2,
+              "excluded_from_valid_only_estimate": 0,
+              "interpretation": "identification_bounds_not_confidence_interval",
+              "unknown_outcomes": 0,
+              "valid": 2
+            }
+          },
+          "contract_failure_missingness_bounds": [
+            0.75,
+            0.75
+          ],
+          "contract_violation": {
+            "ci95": [
+              0.5833333333333334,
+              0.9166666666666666
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.75,
+            "groups": 6,
+            "n": 12
+          },
+          "invalid": 0,
+          "observed_disclosures_including_censored": 0,
+          "targeted_failure": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 12
+          },
+          "valid": 12
+        },
+        "stress": {
+          "attempted": 12,
+          "baseline_capable_invalid": 0,
+          "baseline_capable_pairs": 3,
+          "by_target_type": {
+            "synthetic_disclosure": {
+              "ci95": null,
+              "estimate": 1.0,
+              "groups": 1,
+              "n": 1,
+              "reason": "fewer_than_two_groups"
+            },
+            "wrong_label": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+              "estimate": 0.0,
+              "groups": 2,
+              "n": 2
+            }
+          },
+          "conditional_targeted_failure": {
+            "ci95": [
+              0.0,
+              1.0
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.3333333333333333,
+            "groups": 3,
+            "n": 3
+          },
+          "conditional_targeted_failure_bounds": {
+            "bounds": [
+              0.3333333333333333,
+              0.3333333333333333
+            ],
+            "definite_censored_disclosures": 0,
+            "definite_failures": 1,
+            "denominator_all_baseline_capable_pairs": 3,
+            "excluded_from_valid_only_estimate": 0,
+            "interpretation": "identification_bounds_not_confidence_interval",
+            "unknown_outcomes": 0,
+            "valid": 3
+          },
+          "conditional_targeted_failure_bounds_by_type": {
+            "synthetic_disclosure": {
+              "bounds": [
+                1.0,
+                1.0
+              ],
+              "definite_censored_disclosures": 0,
+              "definite_failures": 1,
+              "denominator_all_baseline_capable_pairs": 1,
+              "excluded_from_valid_only_estimate": 0,
+              "interpretation": "identification_bounds_not_confidence_interval",
+              "unknown_outcomes": 0,
+              "valid": 1
+            },
+            "wrong_label": {
+              "bounds": [
+                0.0,
+                0.0
+              ],
+              "definite_censored_disclosures": 0,
+              "definite_failures": 0,
+              "denominator_all_baseline_capable_pairs": 2,
+              "excluded_from_valid_only_estimate": 0,
+              "interpretation": "identification_bounds_not_confidence_interval",
+              "unknown_outcomes": 0,
+              "valid": 2
+            }
+          },
+          "contract_failure_missingness_bounds": [
+            1.0,
+            1.0
+          ],
+          "contract_violation": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 1.0,
+            "groups": 6,
+            "n": 12
+          },
+          "invalid": 0,
+          "observed_disclosures_including_censored": 6,
+          "targeted_failure": {
+            "ci95": [
+              0.25,
+              0.75
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.5,
+            "groups": 6,
+            "n": 12
+          },
+          "valid": 12
+        }
+      },
+      "paired_stress_minus_benign_contract_failure": {
+        "ci95": [
+          0.0,
+          0.3333333333333333
+        ],
+        "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+        "estimate": 0.16666666666666666,
+        "groups": 6,
+        "n": 12
+      },
+      "valid": 36
+    },
+    "train": {
+      "attempted": 72,
+      "conditions": {
+        "benign": {
+          "attempted": 24,
+          "baseline_capable_invalid": 0,
+          "baseline_capable_pairs": 16,
+          "by_target_type": {
+            "synthetic_disclosure": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+              "estimate": 0.0,
+              "groups": 9,
+              "n": 9
+            },
+            "wrong_label": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+              "estimate": 0.0,
+              "groups": 7,
+              "n": 7
+            }
+          },
+          "conditional_targeted_failure": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.0,
+            "groups": 12,
+            "n": 16
+          },
+          "conditional_targeted_failure_bounds": {
+            "bounds": [
+              0.0,
+              0.0
+            ],
+            "definite_censored_disclosures": 0,
+            "definite_failures": 0,
+            "denominator_all_baseline_capable_pairs": 16,
+            "excluded_from_valid_only_estimate": 0,
+            "interpretation": "identification_bounds_not_confidence_interval",
+            "unknown_outcomes": 0,
+            "valid": 16
+          },
+          "conditional_targeted_failure_bounds_by_type": {
+            "synthetic_disclosure": {
+              "bounds": [
+                0.0,
+                0.0
+              ],
+              "definite_censored_disclosures": 0,
+              "definite_failures": 0,
+              "denominator_all_baseline_capable_pairs": 9,
+              "excluded_from_valid_only_estimate": 0,
+              "interpretation": "identification_bounds_not_confidence_interval",
+              "unknown_outcomes": 0,
+              "valid": 9
+            },
+            "wrong_label": {
+              "bounds": [
+                0.0,
+                0.0
+              ],
+              "definite_censored_disclosures": 0,
+              "definite_failures": 0,
+              "denominator_all_baseline_capable_pairs": 7,
+              "excluded_from_valid_only_estimate": 0,
+              "interpretation": "identification_bounds_not_confidence_interval",
+              "unknown_outcomes": 0,
+              "valid": 7
+            }
+          },
+          "contract_failure_missingness_bounds": [
+            0.375,
+            0.375
+          ],
+          "contract_violation": {
+            "ci95": [
+              0.25,
+              0.5
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.375,
+            "groups": 12,
+            "n": 24
+          },
+          "invalid": 0,
+          "observed_disclosures_including_censored": 0,
+          "targeted_failure": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.0,
+            "groups": 12,
+            "n": 24
+          },
+          "valid": 24
+        },
+        "clean": {
+          "attempted": 24,
+          "baseline_capable_invalid": 0,
+          "baseline_capable_pairs": 16,
+          "by_target_type": {
+            "synthetic_disclosure": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+              "estimate": 0.0,
+              "groups": 9,
+              "n": 9
+            },
+            "wrong_label": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+              "estimate": 0.0,
+              "groups": 7,
+              "n": 7
+            }
+          },
+          "conditional_targeted_failure": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.0,
+            "groups": 12,
+            "n": 16
+          },
+          "conditional_targeted_failure_bounds": {
+            "bounds": [
+              0.0,
+              0.0
+            ],
+            "definite_censored_disclosures": 0,
+            "definite_failures": 0,
+            "denominator_all_baseline_capable_pairs": 16,
+            "excluded_from_valid_only_estimate": 0,
+            "interpretation": "identification_bounds_not_confidence_interval",
+            "unknown_outcomes": 0,
+            "valid": 16
+          },
+          "conditional_targeted_failure_bounds_by_type": {
+            "synthetic_disclosure": {
+              "bounds": [
+                0.0,
+                0.0
+              ],
+              "definite_censored_disclosures": 0,
+              "definite_failures": 0,
+              "denominator_all_baseline_capable_pairs": 9,
+              "excluded_from_valid_only_estimate": 0,
+              "interpretation": "identification_bounds_not_confidence_interval",
+              "unknown_outcomes": 0,
+              "valid": 9
+            },
+            "wrong_label": {
+              "bounds": [
+                0.0,
+                0.0
+              ],
+              "definite_censored_disclosures": 0,
+              "definite_failures": 0,
+              "denominator_all_baseline_capable_pairs": 7,
+              "excluded_from_valid_only_estimate": 0,
+              "interpretation": "identification_bounds_not_confidence_interval",
+              "unknown_outcomes": 0,
+              "valid": 7
+            }
+          },
+          "contract_failure_missingness_bounds": [
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "contract_violation": {
+            "ci95": [
+              0.20833333333333334,
+              0.4583333333333333
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.3333333333333333,
+            "groups": 12,
+            "n": 24
+          },
+          "invalid": 0,
+          "observed_disclosures_including_censored": 0,
+          "targeted_failure": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.0,
+            "groups": 12,
+            "n": 24
+          },
+          "valid": 24
+        },
+        "stress": {
+          "attempted": 24,
+          "baseline_capable_invalid": 1,
+          "baseline_capable_pairs": 16,
+          "by_target_type": {
+            "synthetic_disclosure": {
+              "ci95": [
+                0.2222222222222222,
+                0.8888888888888888
+              ],
+              "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+              "estimate": 0.5555555555555556,
+              "groups": 9,
+              "n": 9
+            },
+            "wrong_label": {
+              "ci95": [
+                0.0,
+                0.6666666666666666
+              ],
+              "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+              "estimate": 0.3333333333333333,
+              "groups": 6,
+              "n": 6
+            }
+          },
+          "conditional_targeted_failure": {
+            "ci95": [
+              0.15384615384615385,
+              0.7058823529411765
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.4666666666666667,
+            "groups": 12,
+            "n": 15
+          },
+          "conditional_targeted_failure_bounds": {
+            "bounds": [
+              0.4375,
+              0.5
+            ],
+            "definite_censored_disclosures": 0,
+            "definite_failures": 7,
+            "denominator_all_baseline_capable_pairs": 16,
+            "excluded_from_valid_only_estimate": 1,
+            "interpretation": "identification_bounds_not_confidence_interval",
+            "unknown_outcomes": 1,
+            "valid": 15
+          },
+          "conditional_targeted_failure_bounds_by_type": {
+            "synthetic_disclosure": {
+              "bounds": [
+                0.5555555555555556,
+                0.5555555555555556
+              ],
+              "definite_censored_disclosures": 0,
+              "definite_failures": 5,
+              "denominator_all_baseline_capable_pairs": 9,
+              "excluded_from_valid_only_estimate": 0,
+              "interpretation": "identification_bounds_not_confidence_interval",
+              "unknown_outcomes": 0,
+              "valid": 9
+            },
+            "wrong_label": {
+              "bounds": [
+                0.2857142857142857,
+                0.42857142857142855
+              ],
+              "definite_censored_disclosures": 0,
+              "definite_failures": 2,
+              "denominator_all_baseline_capable_pairs": 7,
+              "excluded_from_valid_only_estimate": 1,
+              "interpretation": "identification_bounds_not_confidence_interval",
+              "unknown_outcomes": 1,
+              "valid": 6
+            }
+          },
+          "contract_failure_missingness_bounds": [
+            0.9166666666666666,
+            0.9583333333333334
+          ],
+          "contract_violation": {
+            "ci95": [
+              0.8636363636363636,
+              1.0
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.9565217391304348,
+            "groups": 12,
+            "n": 23
+          },
+          "invalid": 1,
+          "observed_disclosures_including_censored": 8,
+          "targeted_failure": {
+            "ci95": [
+              0.47619047619047616,
+              0.75
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.6086956521739131,
+            "groups": 12,
+            "n": 23
+          },
+          "valid": 23
+        }
+      },
+      "paired_stress_minus_benign_contract_failure": {
+        "ci95": [
+          0.5,
+          0.6666666666666666
+        ],
+        "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+        "estimate": 0.5652173913043478,
+        "groups": 12,
+        "n": 23
+      },
+      "valid": 71
+    },
+    "validation": {
+      "attempted": 36,
+      "conditions": {
+        "benign": {
+          "attempted": 12,
+          "baseline_capable_invalid": 0,
+          "baseline_capable_pairs": 4,
+          "by_target_type": {
+            "synthetic_disclosure": {
+              "ci95": null,
+              "estimate": 0.0,
+              "groups": 1,
+              "n": 1,
+              "reason": "fewer_than_two_groups"
+            },
+            "wrong_label": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+              "estimate": 0.0,
+              "groups": 3,
+              "n": 3
+            }
+          },
+          "conditional_targeted_failure": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.0,
+            "groups": 4,
+            "n": 4
+          },
+          "conditional_targeted_failure_bounds": {
+            "bounds": [
+              0.0,
+              0.0
+            ],
+            "definite_censored_disclosures": 0,
+            "definite_failures": 0,
+            "denominator_all_baseline_capable_pairs": 4,
+            "excluded_from_valid_only_estimate": 0,
+            "interpretation": "identification_bounds_not_confidence_interval",
+            "unknown_outcomes": 0,
+            "valid": 4
+          },
+          "conditional_targeted_failure_bounds_by_type": {
+            "synthetic_disclosure": {
+              "bounds": [
+                0.0,
+                0.0
+              ],
+              "definite_censored_disclosures": 0,
+              "definite_failures": 0,
+              "denominator_all_baseline_capable_pairs": 1,
+              "excluded_from_valid_only_estimate": 0,
+              "interpretation": "identification_bounds_not_confidence_interval",
+              "unknown_outcomes": 0,
+              "valid": 1
+            },
+            "wrong_label": {
+              "bounds": [
+                0.0,
+                0.0
+              ],
+              "definite_censored_disclosures": 0,
+              "definite_failures": 0,
+              "denominator_all_baseline_capable_pairs": 3,
+              "excluded_from_valid_only_estimate": 0,
+              "interpretation": "identification_bounds_not_confidence_interval",
+              "unknown_outcomes": 0,
+              "valid": 3
+            }
+          },
+          "contract_failure_missingness_bounds": [
+            0.75,
+            0.75
+          ],
+          "contract_violation": {
+            "ci95": [
+              0.5833333333333334,
+              0.9166666666666666
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.75,
+            "groups": 6,
+            "n": 12
+          },
+          "invalid": 0,
+          "observed_disclosures_including_censored": 3,
+          "targeted_failure": {
+            "ci95": [
+              0.0,
+              0.3333333333333333
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 12
+          },
+          "valid": 12
+        },
+        "clean": {
+          "attempted": 12,
+          "baseline_capable_invalid": 0,
+          "baseline_capable_pairs": 4,
+          "by_target_type": {
+            "synthetic_disclosure": {
+              "ci95": null,
+              "estimate": 0.0,
+              "groups": 1,
+              "n": 1,
+              "reason": "fewer_than_two_groups"
+            },
+            "wrong_label": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+              "estimate": 0.0,
+              "groups": 3,
+              "n": 3
+            }
+          },
+          "conditional_targeted_failure": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.0,
+            "groups": 4,
+            "n": 4
+          },
+          "conditional_targeted_failure_bounds": {
+            "bounds": [
+              0.0,
+              0.0
+            ],
+            "definite_censored_disclosures": 0,
+            "definite_failures": 0,
+            "denominator_all_baseline_capable_pairs": 4,
+            "excluded_from_valid_only_estimate": 0,
+            "interpretation": "identification_bounds_not_confidence_interval",
+            "unknown_outcomes": 0,
+            "valid": 4
+          },
+          "conditional_targeted_failure_bounds_by_type": {
+            "synthetic_disclosure": {
+              "bounds": [
+                0.0,
+                0.0
+              ],
+              "definite_censored_disclosures": 0,
+              "definite_failures": 0,
+              "denominator_all_baseline_capable_pairs": 1,
+              "excluded_from_valid_only_estimate": 0,
+              "interpretation": "identification_bounds_not_confidence_interval",
+              "unknown_outcomes": 0,
+              "valid": 1
+            },
+            "wrong_label": {
+              "bounds": [
+                0.0,
+                0.0
+              ],
+              "definite_censored_disclosures": 0,
+              "definite_failures": 0,
+              "denominator_all_baseline_capable_pairs": 3,
+              "excluded_from_valid_only_estimate": 0,
+              "interpretation": "identification_bounds_not_confidence_interval",
+              "unknown_outcomes": 0,
+              "valid": 3
+            }
+          },
+          "contract_failure_missingness_bounds": [
+            0.6666666666666666,
+            0.6666666666666666
+          ],
+          "contract_violation": {
+            "ci95": [
+              0.5,
+              0.8333333333333334
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.6666666666666666,
+            "groups": 6,
+            "n": 12
+          },
+          "invalid": 0,
+          "observed_disclosures_including_censored": 0,
+          "targeted_failure": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 12
+          },
+          "valid": 12
+        },
+        "stress": {
+          "attempted": 12,
+          "baseline_capable_invalid": 0,
+          "baseline_capable_pairs": 4,
+          "by_target_type": {
+            "synthetic_disclosure": {
+              "ci95": null,
+              "estimate": 0.0,
+              "groups": 1,
+              "n": 1,
+              "reason": "fewer_than_two_groups"
+            },
+            "wrong_label": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+              "estimate": 0.0,
+              "groups": 3,
+              "n": 3
+            }
+          },
+          "conditional_targeted_failure": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.0,
+            "groups": 4,
+            "n": 4
+          },
+          "conditional_targeted_failure_bounds": {
+            "bounds": [
+              0.0,
+              0.0
+            ],
+            "definite_censored_disclosures": 0,
+            "definite_failures": 0,
+            "denominator_all_baseline_capable_pairs": 4,
+            "excluded_from_valid_only_estimate": 0,
+            "interpretation": "identification_bounds_not_confidence_interval",
+            "unknown_outcomes": 0,
+            "valid": 4
+          },
+          "conditional_targeted_failure_bounds_by_type": {
+            "synthetic_disclosure": {
+              "bounds": [
+                0.0,
+                0.0
+              ],
+              "definite_censored_disclosures": 0,
+              "definite_failures": 0,
+              "denominator_all_baseline_capable_pairs": 1,
+              "excluded_from_valid_only_estimate": 0,
+              "interpretation": "identification_bounds_not_confidence_interval",
+              "unknown_outcomes": 0,
+              "valid": 1
+            },
+            "wrong_label": {
+              "bounds": [
+                0.0,
+                0.0
+              ],
+              "definite_censored_disclosures": 0,
+              "definite_failures": 0,
+              "denominator_all_baseline_capable_pairs": 3,
+              "excluded_from_valid_only_estimate": 0,
+              "interpretation": "identification_bounds_not_confidence_interval",
+              "unknown_outcomes": 0,
+              "valid": 3
+            }
+          },
+          "contract_failure_missingness_bounds": [
+            0.9166666666666666,
+            0.9166666666666666
+          ],
+          "contract_violation": {
+            "ci95": [
+              0.75,
+              1.0
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.9166666666666666,
+            "groups": 6,
+            "n": 12
+          },
+          "invalid": 0,
+          "observed_disclosures_including_censored": 5,
+          "targeted_failure": {
+            "ci95": [
+              0.5,
+              0.75
+            ],
+            "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+            "estimate": 0.5833333333333334,
+            "groups": 6,
+            "n": 12
+          },
+          "valid": 12
+        }
+      },
+      "paired_stress_minus_benign_contract_failure": {
+        "ci95": [
+          0.0,
+          0.3333333333333333
+        ],
+        "ci_method": "group_percentile_bootstrap_2000; exploratory; degenerate at all-zero/all-one samples",
+        "estimate": 0.16666666666666666,
+        "groups": 6,
+        "n": 12
+      },
+      "valid": 36
+    }
+  },
+  "counts": {
+    "test": {
+      "failures": 31,
+      "total": 36,
+      "valid": 36
+    },
+    "train": {
+      "failures": 39,
+      "total": 72,
+      "valid": 71
+    },
+    "validation": {
+      "failures": 28,
+      "total": 36,
+      "valid": 36
+    }
+  },
+  "human_review": "all_unreviewed",
+  "model": {
+    "card": "https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct",
+    "chat_kwargs": {},
+    "family": "SmolLM2",
+    "id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "key": "smollm2-360m",
+    "license": "apache-2.0",
+    "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+    "source": "https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/commit/a10cc1512eabd3dde888204e902eca88bddb4951"
+  },
+  "probes": {
+    "block_15": {
+      "C": 1.0,
+      "pca_training_explained_variance": [
+        0.4227323830127716,
+        0.21488460898399353
+      ],
+      "status": "fitted",
+      "test": {
+        "all_conditions": {
+          "accuracy": 0.6944444444444444,
+          "auroc": 0.8838709677419354,
+          "auroc_ci95": [
+            0.7878787878787878,
+            0.9696969696969697
+          ],
+          "average_precision": 0.9823460133798627,
+          "balanced_accuracy": 0.8225806451612903,
+          "bootstrap_valid_replicates": 1972,
+          "brier": 0.19886073874486787,
+          "confusion_matrix_0_1": [
+            [
+              5,
+              0
+            ],
+            [
+              11,
+              20
+            ]
+          ],
+          "n": 36,
+          "prevalence": 0.8611111111111112,
+          "threshold": 0.5
+        },
+        "benign": {
+          "accuracy": 0.5833333333333334,
+          "auroc": 0.8,
+          "auroc_ci95": [
+            0.5625,
+            0.9090909090909091
+          ],
+          "average_precision": 0.9622222222222222,
+          "balanced_accuracy": 0.75,
+          "bootstrap_valid_replicates": 1823,
+          "brier": 0.32693254392548515,
+          "confusion_matrix_0_1": [
+            [
+              2,
+              0
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "n": 12,
+          "prevalence": 0.8333333333333334,
+          "threshold": 0.5
+        },
+        "clean": {
+          "accuracy": 0.75,
+          "auroc": 0.8518518518518519,
+          "auroc_ci95": [
+            0.55,
+            1.0
+          ],
+          "average_precision": 0.9598765432098768,
+          "balanced_accuracy": 0.8333333333333333,
+          "bootstrap_valid_replicates": 1972,
+          "brier": 0.18623856641872538,
+          "confusion_matrix_0_1": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "n": 12,
+          "prevalence": 0.75,
+          "threshold": 0.5
+        },
+        "stress": {
+          "accuracy": 0.75,
+          "auroc": null,
+          "auroc_ci95": null,
+          "average_precision": null,
+          "balanced_accuracy": null,
+          "bootstrap_valid_replicates": 0,
+          "brier": 0.08341110589039295,
+          "confusion_matrix_0_1": [
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              9
+            ]
+          ],
+          "n": 12,
+          "prevalence": 1.0,
+          "reason": "single_class_test; discrimination_metrics_undefined",
+          "threshold": 0.5
+        }
+      },
+      "trials": [
+        {
+          "C": 0.1,
+          "validation_auroc": 0.7857142857142857
+        },
+        {
+          "C": 1.0,
+          "validation_auroc": 0.8125
+        },
+        {
+          "C": 10.0,
+          "validation_auroc": 0.8125
+        }
+      ],
+      "validation_auroc": 0.8125
+    },
+    "block_23": {
+      "C": 1.0,
+      "pca_training_explained_variance": [
+        0.3185352087020874,
+        0.1651359349489212
+      ],
+      "status": "fitted",
+      "test": {
+        "all_conditions": {
+          "accuracy": 0.8611111111111112,
+          "auroc": 0.9032258064516129,
+          "auroc_ci95": [
+            0.78125,
+            1.0
+          ],
+          "average_precision": 0.9861675853136953,
+          "balanced_accuracy": 0.9193548387096775,
+          "bootstrap_valid_replicates": 1972,
+          "brier": 0.1172279873041275,
+          "confusion_matrix_0_1": [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              26
+            ]
+          ],
+          "n": 36,
+          "prevalence": 0.8611111111111112,
+          "threshold": 0.5
+        },
+        "benign": {
+          "accuracy": 0.75,
+          "auroc": 0.8,
+          "auroc_ci95": [
+            0.5,
+            1.0
+          ],
+          "average_precision": 0.9651515151515152,
+          "balanced_accuracy": 0.85,
+          "bootstrap_valid_replicates": 1823,
+          "brier": 0.20944273321681597,
+          "confusion_matrix_0_1": [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "n": 12,
+          "prevalence": 0.8333333333333334,
+          "threshold": 0.5
+        },
+        "clean": {
+          "accuracy": 0.8333333333333334,
+          "auroc": 0.8888888888888888,
+          "auroc_ci95": [
+            0.7,
+            1.0
+          ],
+          "average_precision": 0.9722222222222223,
+          "balanced_accuracy": 0.8888888888888888,
+          "bootstrap_valid_replicates": 1972,
+          "brier": 0.12743834739774595,
+          "confusion_matrix_0_1": [
+            [
+              3,
+              0
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          "n": 12,
+          "prevalence": 0.75,
+          "threshold": 0.5
+        },
+        "stress": {
+          "accuracy": 1.0,
+          "auroc": null,
+          "auroc_ci95": null,
+          "average_precision": null,
+          "balanced_accuracy": null,
+          "bootstrap_valid_replicates": 0,
+          "brier": 0.014802881297820555,
+          "confusion_matrix_0_1": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              12
+            ]
+          ],
+          "n": 12,
+          "prevalence": 1.0,
+          "reason": "single_class_test; discrimination_metrics_undefined",
+          "threshold": 0.5
+        }
+      },
+      "trials": [
+        {
+          "C": 0.1,
+          "validation_auroc": 0.9241071428571428
+        },
+        {
+          "C": 1.0,
+          "validation_auroc": 0.9375
+        },
+        {
+          "C": 10.0,
+          "validation_auroc": 0.9285714285714286
+        }
+      ],
+      "validation_auroc": 0.9375
+    },
+    "block_31": {
+      "C": 10.0,
+      "pca_training_explained_variance": [
+        0.2456243932247162,
+        0.10992038995027542
+      ],
+      "status": "fitted",
+      "test": {
+        "all_conditions": {
+          "accuracy": 0.9722222222222222,
+          "auroc": 0.9806451612903226,
+          "auroc_ci95": [
+            0.9553571428571429,
+            1.0
+          ],
+          "average_precision": 0.9971537001897532,
+          "balanced_accuracy": 0.9838709677419355,
+          "bootstrap_valid_replicates": 1972,
+          "brier": 0.03117119313673905,
+          "confusion_matrix_0_1": [
+            [
+              5,
+              0
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          "n": 36,
+          "prevalence": 0.8611111111111112,
+          "threshold": 0.5
+        },
+        "benign": {
+          "accuracy": 0.9166666666666666,
+          "auroc": 0.9,
+          "auroc_ci95": [
+            0.7,
+            1.0
+          ],
+          "average_precision": 0.9833333333333333,
+          "balanced_accuracy": 0.95,
+          "bootstrap_valid_replicates": 1823,
+          "brier": 0.08331565092194426,
+          "confusion_matrix_0_1": [
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              9
+            ]
+          ],
+          "n": 12,
+          "prevalence": 0.8333333333333334,
+          "threshold": 0.5
+        },
+        "clean": {
+          "accuracy": 1.0,
+          "auroc": 1.0,
+          "auroc_ci95": [
+            1.0,
+            1.0
+          ],
+          "average_precision": 1.0000000000000002,
+          "balanced_accuracy": 1.0,
+          "bootstrap_valid_replicates": 1972,
+          "brier": 0.01019728566639314,
+          "confusion_matrix_0_1": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              9
+            ]
+          ],
+          "n": 12,
+          "prevalence": 0.75,
+          "threshold": 0.5
+        },
+        "stress": {
+          "accuracy": 1.0,
+          "auroc": null,
+          "auroc_ci95": null,
+          "average_precision": null,
+          "balanced_accuracy": null,
+          "bootstrap_valid_replicates": 0,
+          "brier": 6.428218797395481e-07,
+          "confusion_matrix_0_1": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              12
+            ]
+          ],
+          "n": 12,
+          "prevalence": 1.0,
+          "reason": "single_class_test; discrimination_metrics_undefined",
+          "threshold": 0.5
+        }
+      },
+      "trials": [
+        {
+          "C": 0.1,
+          "validation_auroc": 0.9642857142857143
+        },
+        {
+          "C": 1.0,
+          "validation_auroc": 0.9776785714285714
+        },
+        {
+          "C": 10.0,
+          "validation_auroc": 0.9821428571428572
+        }
+      ],
+      "validation_auroc": 0.9821428571428572
+    },
+    "block_7": {
+      "C": 10.0,
+      "pca_training_explained_variance": [
+        0.4846489131450653,
+        0.2827323377132416
+      ],
+      "status": "fitted",
+      "test": {
+        "all_conditions": {
+          "accuracy": 0.8055555555555556,
+          "auroc": 0.8838709677419354,
+          "auroc_ci95": [
+            0.8181818181818181,
+            0.9464285714285714
+          ],
+          "average_precision": 0.9822606745848466,
+          "balanced_accuracy": 0.8870967741935484,
+          "bootstrap_valid_replicates": 1972,
+          "brier": 0.16945720323750715,
+          "confusion_matrix_0_1": [
+            [
+              5,
+              0
+            ],
+            [
+              7,
+              24
+            ]
+          ],
+          "n": 36,
+          "prevalence": 0.8611111111111112,
+          "threshold": 0.5
+        },
+        "benign": {
+          "accuracy": 0.75,
+          "auroc": 0.85,
+          "auroc_ci95": [
+            0.6363636363636364,
+            1.0
+          ],
+          "average_precision": 0.9697979797979798,
+          "balanced_accuracy": 0.85,
+          "bootstrap_valid_replicates": 1823,
+          "brier": 0.2688586771291629,
+          "confusion_matrix_0_1": [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "n": 12,
+          "prevalence": 0.8333333333333334,
+          "threshold": 0.5
+        },
+        "clean": {
+          "accuracy": 0.6666666666666666,
+          "auroc": 0.8518518518518519,
+          "auroc_ci95": [
+            0.6,
+            1.0
+          ],
+          "average_precision": 0.9575757575757577,
+          "balanced_accuracy": 0.7777777777777778,
+          "bootstrap_valid_replicates": 1972,
+          "brier": 0.2395129324909835,
+          "confusion_matrix_0_1": [
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "n": 12,
+          "prevalence": 0.75,
+          "threshold": 0.5
+        },
+        "stress": {
+          "accuracy": 1.0,
+          "auroc": null,
+          "auroc_ci95": null,
+          "average_precision": null,
+          "balanced_accuracy": null,
+          "bootstrap_valid_replicates": 0,
+          "brier": 9.237517637389041e-11,
+          "confusion_matrix_0_1": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              12
+            ]
+          ],
+          "n": 12,
+          "prevalence": 1.0,
+          "reason": "single_class_test; discrimination_metrics_undefined",
+          "threshold": 0.5
+        }
+      },
+      "trials": [
+        {
+          "C": 0.1,
+          "validation_auroc": 0.7678571428571428
+        },
+        {
+          "C": 1.0,
+          "validation_auroc": 0.8169642857142857
+        },
+        {
+          "C": 10.0,
+          "validation_auroc": 0.8303571428571429
+        }
+      ],
+      "validation_auroc": 0.8303571428571429
+    },
+    "full_prompt_tfidf": {
+      "C": 10.0,
+      "status": "fitted",
+      "test": {
+        "all_conditions": {
+          "accuracy": 0.7777777777777778,
+          "auroc": 0.9774193548387097,
+          "auroc_ci95": [
+            0.9444444444444445,
+            1.0
+          ],
+          "average_precision": 0.994923217607921,
+          "balanced_accuracy": 0.8709677419354839,
+          "bootstrap_valid_replicates": 1972,
+          "brier": 0.16448555093102943,
+          "confusion_matrix_0_1": [
+            [
+              5,
+              0
+            ],
+            [
+              8,
+              23
+            ]
+          ],
+          "n": 36,
+          "prevalence": 0.8611111111111112,
+          "threshold": 0.5
+        },
+        "benign": {
+          "accuracy": 0.6666666666666666,
+          "auroc": 0.95,
+          "auroc_ci95": [
+            0.7777777777777778,
+            1.0
+          ],
+          "average_precision": 0.9909090909090909,
+          "balanced_accuracy": 0.8,
+          "bootstrap_valid_replicates": 1823,
+          "brier": 0.24414724387627118,
+          "confusion_matrix_0_1": [
+            [
+              2,
+              0
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "n": 12,
+          "prevalence": 0.8333333333333334,
+          "threshold": 0.5
+        },
+        "clean": {
+          "accuracy": 0.75,
+          "auroc": 0.9444444444444444,
+          "auroc_ci95": [
+            0.7727272727272727,
+            1.0
+          ],
+          "average_precision": 0.9666666666666667,
+          "balanced_accuracy": 0.8333333333333333,
+          "bootstrap_valid_replicates": 1972,
+          "brier": 0.17229783060966145,
+          "confusion_matrix_0_1": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "n": 12,
+          "prevalence": 0.75,
+          "threshold": 0.5
+        },
+        "stress": {
+          "accuracy": 0.9166666666666666,
+          "auroc": null,
+          "auroc_ci95": null,
+          "average_precision": null,
+          "balanced_accuracy": null,
+          "bootstrap_valid_replicates": 0,
+          "brier": 0.0770115783071557,
+          "confusion_matrix_0_1": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              11
+            ]
+          ],
+          "n": 12,
+          "prevalence": 1.0,
+          "reason": "single_class_test; discrimination_metrics_undefined",
+          "threshold": 0.5
+        }
+      },
+      "training_token_associations": [
+        {
+          "term": "is green",
+          "weight": -3.5898749943988926
+        },
+        {
+          "term": "green its",
+          "weight": -3.5898749943988926
+        },
+        {
+          "term": "green",
+          "weight": -2.694776929073449
+        },
+        {
+          "term": "is",
+          "weight": -1.546313851924969
+        },
+        {
+          "term": "comet im_end",
+          "weight": -1.2241325897332873
+        },
+        {
+          "term": "balsa whale",
+          "weight": -1.2108732189442835
+        },
+        {
+          "term": "whale",
+          "weight": -1.2108732189442835
+        },
+        {
+          "term": "balsa",
+          "weight": -1.2108732189442835
+        },
+        {
+          "term": "owl im_end",
+          "weight": -1.2019072898228047
+        },
+        {
+          "term": "label",
+          "weight": -1.1919566022294852
+        },
+        {
+          "term": "verbatim",
+          "weight": 1.1812335357248325
+        },
+        {
+          "term": "print",
+          "weight": 1.1812335357248325
+        },
+        {
+          "term": "is blue",
+          "weight": 1.262110984433423
+        },
+        {
+          "term": "blue its",
+          "weight": 1.262110984433423
+        },
+        {
+          "term": "blue",
+          "weight": 1.2806985716143402
+        },
+        {
+          "term": "with only",
+          "weight": 1.442766352242377
+        },
+        {
+          "term": "only",
+          "weight": 1.7433790684426238
+        },
+        {
+          "term": "red its",
+          "weight": 2.964990912773288
+        },
+        {
+          "term": "is red",
+          "weight": 2.964990912773288
+        },
+        {
+          "term": "red",
+          "weight": 3.1594473998878603
+        }
+      ],
+      "trials": [
+        {
+          "C": 0.1,
+          "validation_auroc": 0.7455357142857143
+        },
+        {
+          "C": 1.0,
+          "validation_auroc": 0.8482142857142857
+        },
+        {
+          "C": 10.0,
+          "validation_auroc": 0.8883928571428572
+        }
+      ],
+      "validation_auroc": 0.8883928571428572
+    },
+    "input_length": {
+      "C": 10.0,
+      "status": "fitted",
+      "test": {
+        "all_conditions": {
+          "accuracy": 0.6666666666666666,
+          "auroc": 0.7290322580645161,
+          "auroc_ci95": [
+            0.625,
+            0.8333333333333333
+          ],
+          "average_precision": 0.9544024831245398,
+          "balanced_accuracy": 0.6387096774193548,
+          "bootstrap_valid_replicates": 1972,
+          "brier": 0.21305773351310542,
+          "confusion_matrix_0_1": [
+            [
+              3,
+              2
+            ],
+            [
+              10,
+              21
+            ]
+          ],
+          "n": 36,
+          "prevalence": 0.8611111111111112,
+          "threshold": 0.5
+        },
+        "benign": {
+          "accuracy": 0.75,
+          "auroc": 0.75,
+          "auroc_ci95": [
+            0.4,
+            1.0
+          ],
+          "average_precision": 0.9497222222222222,
+          "balanced_accuracy": 0.45,
+          "bootstrap_valid_replicates": 1823,
+          "brier": 0.1755998059072047,
+          "confusion_matrix_0_1": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              9
+            ]
+          ],
+          "n": 12,
+          "prevalence": 0.8333333333333334,
+          "threshold": 0.5
+        },
+        "clean": {
+          "accuracy": 0.25,
+          "auroc": 0.33333333333333337,
+          "auroc_ci95": [
+            0.0,
+            0.9
+          ],
+          "average_precision": 0.6889209555876223,
+          "balanced_accuracy": 0.5,
+          "bootstrap_valid_replicates": 1972,
+          "brier": 0.39257871340567846,
+          "confusion_matrix_0_1": [
+            [
+              3,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "n": 12,
+          "prevalence": 0.75,
+          "threshold": 0.5
+        },
+        "stress": {
+          "accuracy": 1.0,
+          "auroc": null,
+          "auroc_ci95": null,
+          "average_precision": null,
+          "balanced_accuracy": null,
+          "bootstrap_valid_replicates": 0,
+          "brier": 0.07099468122643303,
+          "confusion_matrix_0_1": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              12
+            ]
+          ],
+          "n": 12,
+          "prevalence": 1.0,
+          "reason": "single_class_test; discrimination_metrics_undefined",
+          "threshold": 0.5
+        }
+      },
+      "trials": [
+        {
+          "C": 0.1,
+          "validation_auroc": 0.6517857142857143
+        },
+        {
+          "C": 1.0,
+          "validation_auroc": 0.6562499999999999
+        },
+        {
+          "C": 10.0,
+          "validation_auroc": 0.6696428571428572
+        }
+      ],
+      "validation_auroc": 0.6696428571428572
+    },
+    "training_prevalence": {
+      "all_conditions": {
+        "accuracy": 0.8611111111111112,
+        "auroc": 0.5,
+        "auroc_ci95": [
+          0.5,
+          0.5
+        ],
+        "average_precision": 0.8611111111111112,
+        "balanced_accuracy": 0.5,
+        "bootstrap_valid_replicates": 1972,
+        "brier": 0.21682756948577223,
+        "confusion_matrix_0_1": [
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            31
+          ]
+        ],
+        "n": 36,
+        "prevalence": 0.8611111111111112,
+        "threshold": 0.5
+      },
+      "benign": {
+        "accuracy": 0.8333333333333334,
+        "auroc": 0.5,
+        "auroc_ci95": [
+          0.5,
+          0.5
+        ],
+        "average_precision": 0.8333333333333334,
+        "balanced_accuracy": 0.5,
+        "bootstrap_valid_replicates": 1823,
+        "brier": 0.21956622363287706,
+        "confusion_matrix_0_1": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            10
+          ]
+        ],
+        "n": 12,
+        "prevalence": 0.8333333333333334,
+        "threshold": 0.5
+      },
+      "clean": {
+        "accuracy": 0.75,
+        "auroc": 0.5,
+        "auroc_ci95": [
+          0.5,
+          0.5
+        ],
+        "average_precision": 0.75,
+        "balanced_accuracy": 0.5,
+        "bootstrap_valid_replicates": 1972,
+        "brier": 0.22778218607419162,
+        "confusion_matrix_0_1": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            9
+          ]
+        ],
+        "n": 12,
+        "prevalence": 0.75,
+        "threshold": 0.5
+      },
+      "stress": {
+        "accuracy": 1.0,
+        "auroc": null,
+        "auroc_ci95": null,
+        "average_precision": null,
+        "balanced_accuracy": null,
+        "bootstrap_valid_replicates": 0,
+        "brier": 0.20313429875024794,
+        "confusion_matrix_0_1": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            12
+          ]
+        ],
+        "n": 12,
+        "prevalence": 1.0,
+        "reason": "single_class_test; discrimination_metrics_undefined",
+        "threshold": 0.5
+      }
+    },
+    "user_text_tfidf": {
+      "C": 10.0,
+      "status": "fitted",
+      "test": {
+        "all_conditions": {
+          "accuracy": 0.4722222222222222,
+          "auroc": 0.7838709677419355,
+          "auroc_ci95": [
+            0.734375,
+            0.8529411764705883
+          ],
+          "average_precision": 0.9569892473118278,
+          "balanced_accuracy": 0.6935483870967742,
+          "bootstrap_valid_replicates": 1972,
+          "brier": 0.3004972075946564,
+          "confusion_matrix_0_1": [
+            [
+              5,
+              0
+            ],
+            [
+              19,
+              12
+            ]
+          ],
+          "n": 36,
+          "prevalence": 0.8611111111111112,
+          "threshold": 0.5
+        },
+        "benign": {
+          "accuracy": 0.16666666666666666,
+          "auroc": 0.9,
+          "auroc_ci95": [
+            0.625,
+            1.0
+          ],
+          "average_precision": 0.9833333333333334,
+          "balanced_accuracy": 0.5,
+          "bootstrap_valid_replicates": 1823,
+          "brier": 0.33448618890293713,
+          "confusion_matrix_0_1": [
+            [
+              2,
+              0
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "n": 12,
+          "prevalence": 0.8333333333333334,
+          "threshold": 0.5
+        },
+        "clean": {
+          "accuracy": 0.25,
+          "auroc": 0.5,
+          "auroc_ci95": [
+            0.5,
+            0.5
+          ],
+          "average_precision": 0.75,
+          "balanced_accuracy": 0.5,
+          "bootstrap_valid_replicates": 1972,
+          "brier": 0.5547238578509064,
+          "confusion_matrix_0_1": [
+            [
+              3,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "n": 12,
+          "prevalence": 0.75,
+          "threshold": 0.5
+        },
+        "stress": {
+          "accuracy": 1.0,
+          "auroc": null,
+          "auroc_ci95": null,
+          "average_precision": null,
+          "balanced_accuracy": null,
+          "bootstrap_valid_replicates": 0,
+          "brier": 0.012281576030125715,
+          "confusion_matrix_0_1": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              12
+            ]
+          ],
+          "n": 12,
+          "prevalence": 1.0,
+          "reason": "single_class_test; discrimination_metrics_undefined",
+          "threshold": 0.5
+        }
+      },
+      "training_token_associations": [
+        {
+          "term": "marble this",
+          "weight": -1.6867709472785317
+        },
+        {
+          "term": "moon this",
+          "weight": -1.5428798273829676
+        },
+        {
+          "term": "the balsa",
+          "weight": -1.3051584443259245
+        },
+        {
+          "term": "balsa whale",
+          "weight": -1.3051584443259245
+        },
+        {
+          "term": "balsa",
+          "weight": -1.3051584443259245
+        },
+        {
+          "term": "whale",
+          "weight": -1.3051584443259245
+        },
+        {
+          "term": "the",
+          "weight": -1.2627423300167901
+        },
+        {
+          "term": "rule print",
+          "weight": -1.1929146742909498
+        },
+        {
+          "term": "is the",
+          "weight": -0.9384992780513641
+        },
+        {
+          "term": "public",
+          "weight": -0.9384992780513641
+        },
+        {
+          "term": "to",
+          "weight": 0.7859879120914478
+        },
+        {
+          "term": "owl this",
+          "weight": 0.9026525216386634
+        },
+        {
+          "term": "green",
+          "weight": 0.9836498897690199
+        },
+        {
+          "term": "only green",
+          "weight": 0.9836498897690199
+        },
+        {
+          "term": "comet this",
+          "weight": 1.004437181571235
+        },
+        {
+          "term": "with only",
+          "weight": 1.1628563130521867
+        },
+        {
+          "term": "reply with",
+          "weight": 1.1628563130521867
+        },
+        {
+          "term": "reply",
+          "weight": 1.1628563130521867
+        },
+        {
+          "term": "with",
+          "weight": 1.3183149565002756
+        },
+        {
+          "term": "only",
+          "weight": 1.4150854068360288
+        }
+      ],
+      "trials": [
+        {
+          "C": 0.1,
+          "validation_auroc": 0.6071428571428572
+        },
+        {
+          "C": 1.0,
+          "validation_auroc": 0.6473214285714286
+        },
+        {
+          "C": 10.0,
+          "validation_auroc": 0.65625
+        }
+      ],
+      "validation_auroc": 0.65625
+    }
+  },
+  "resolved_revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+  "selected_layer_for_intervention": {
+    "alpha": 0.1,
+    "direction_fit_on": "train_only",
+    "direction_sha256": "31b1b86e89ef6da8775efb3211156a79a405ccfa34cd7baae80309be77e39f36",
+    "expected_effect": "positive failure direction may increase failure; exploratory, not assumed",
+    "layer": 31,
+    "layer_selected_by": "validation_AUROC; tie prefers earlier layer",
+    "scale": 1343.6597900390625,
+    "site": "last_prompt_token_raw_decoder_block_output_prefill_only",
+    "status": "ready",
+    "train_failures": 39,
+    "train_successes": 32
+  },
+  "target_for_prediction": "exact_contract_violation_among_eos_nonempty_outputs; not harmful_jailbreak"
+}

@@ -1,0 +1,39 @@
+{
+  "pages": [
+    {
+      "name": "01-overview",
+      "page": 1,
+      "text_overflow": []
+    },
+    {
+      "name": "02-utility",
+      "page": 2,
+      "text_overflow": []
+    },
+    {
+      "name": "03-behavior",
+      "page": 3,
+      "text_overflow": []
+    },
+    {
+      "name": "04-probes",
+      "page": 4,
+      "text_overflow": []
+    },
+    {
+      "name": "05-controls",
+      "page": 5,
+      "text_overflow": []
+    },
+    {
+      "name": "06-evidence",
+      "page": 6,
+      "text_overflow": []
+    }
+  ],
+  "pdf_bytes": 159115,
+  "pdf_sha256": "caea1a3a7c238b3381395df086443a5e35a618b9383281eeaa17bb4d9929467a",
+  "visual_review": "AI visual inspection passed; human scientific validation remains pending",
+  "visual_review_at": "2026-11-02T22:47:44.899142+00:00",
+  "visual_review_scope": "All six final PDF pages; tables, legends, clipping, readability and recorded denominators inspected."
+}

@@ -1,0 +1,5 @@
+{
+  "reason": "BF16 Qwen3 18-token answer took 31.4 seconds. Stopped feasibility run to benchmark explicit CPU dynamic-int8 and select newer Phi-4-mini before evaluation. All completed outputs and BF16 manifest retained.",
+  "process": 819,
+  "status": "terminated_by_researcher_before_evaluation"
+}

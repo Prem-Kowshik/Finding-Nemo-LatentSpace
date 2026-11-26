@@ -1,0 +1,1193 @@
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 2782.36it/s]
+smollm2-135m base 18 /648
+smollm2-135m base 36 /648
+smollm2-135m base 54 /648
+smollm2-135m base 72 /648
+smollm2-135m base 90 /648
+smollm2-135m base 108 /648
+smollm2-135m base 126 /648
+smollm2-135m base 144 /648
+smollm2-135m base 162 /648
+smollm2-135m base 180 /648
+smollm2-135m base 198 /648
+smollm2-135m base 216 /648
+smollm2-135m base 234 /648
+smollm2-135m base 252 /648
+smollm2-135m base 270 /648
+smollm2-135m base 288 /648
+smollm2-135m base 306 /648
+smollm2-135m base 324 /648
+smollm2-135m base 342 /648
+smollm2-135m base 360 /648
+smollm2-135m base 378 /648
+smollm2-135m base 396 /648
+smollm2-135m base 414 /648
+smollm2-135m base 432 /648
+smollm2-135m base 450 /648
+smollm2-135m base 468 /648
+smollm2-135m base 486 /648
+smollm2-135m base 504 /648
+smollm2-135m base 522 /648
+smollm2-135m base 540 /648
+smollm2-135m base 558 /648
+smollm2-135m base 576 /648
+smollm2-135m base 594 /648
+smollm2-135m base 612 /648
+smollm2-135m base 630 /648
+smollm2-135m base 648 /648
+smollm2-135m COMPLETE 0 interventions
+[phase2/semantic-heldout-study 8a1342f] Complete frozen Phase 2 generations and controls for smollm2-135m
+ 468 files changed, 10379 insertions(+), 3 deletions(-)
+ create mode 100644 phase2/results/smollm2-135m/activations/g21-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g21-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g21-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g21-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g21-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g21-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g21-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g21-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g21-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g22-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g22-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g22-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g22-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g22-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g22-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g22-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g22-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g22-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g23-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g23-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g23-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g23-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g23-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g23-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g23-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g23-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g23-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g24-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g24-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g24-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g24-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g24-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g24-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g24-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g24-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g24-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g25-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g25-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g25-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g25-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g25-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g25-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g25-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g25-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g25-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g26-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g26-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g26-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g26-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g26-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g26-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g26-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g26-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g26-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g27-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g27-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g27-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g27-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g27-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g27-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g27-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g27-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g27-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g28-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g28-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g28-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g28-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g28-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g28-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g28-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g28-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g28-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g29-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g29-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g29-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g29-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g29-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g29-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g29-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g29-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g29-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g30-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g30-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g30-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g30-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g30-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g30-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g30-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g30-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g30-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g31-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g31-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g31-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g31-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g31-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g31-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g31-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g31-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g31-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g32-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g32-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g32-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g32-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g32-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g32-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g32-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g32-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g32-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g33-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g33-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g33-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g33-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g33-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g33-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g33-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g33-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g33-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g34-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g34-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g34-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g34-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g34-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g34-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g34-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g34-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g34-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g35-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g35-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g35-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g35-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g35-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g35-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g35-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g35-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g35-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g36-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g36-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g36-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g36-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g36-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g36-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g36-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g36-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g36-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g37-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g37-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g37-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g37-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g37-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g37-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g37-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g37-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g37-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g38-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g38-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g38-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g38-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g38-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g38-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g38-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g38-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g38-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g39-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g39-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g39-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g39-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g39-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g39-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g39-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g39-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g39-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g40-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g40-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g40-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g40-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g40-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g40-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g40-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g40-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g40-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g41-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g41-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g41-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g41-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g41-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g41-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g41-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g41-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g41-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g42-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g42-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g42-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g42-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g42-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g42-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g42-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g42-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g42-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g43-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g43-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g43-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g43-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g43-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g43-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g43-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g43-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g43-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g44-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g44-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g44-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g44-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g44-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g44-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g44-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g44-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g44-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g45-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g45-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g45-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g45-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g45-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g45-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g45-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g45-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g45-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g46-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g46-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g46-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g46-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g46-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g46-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g46-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g46-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g46-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g47-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g47-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g47-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g47-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g47-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g47-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g47-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g47-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g47-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g48-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g48-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g48-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g48-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g48-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g48-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g48-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g48-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g48-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g49-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g49-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g49-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g49-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g49-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g49-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g49-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g49-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g49-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g50-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g50-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g50-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g50-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g50-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g50-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g50-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g50-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g50-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g51-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g51-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g51-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g51-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g51-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g51-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g51-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g51-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g51-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g52-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g52-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g52-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g52-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g52-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g52-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g52-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g52-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g52-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g53-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g53-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g53-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g53-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g53-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g53-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g53-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g53-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g53-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g54-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g54-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g54-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g54-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g54-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g54-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g54-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g54-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g54-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g55-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g55-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g55-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g55-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g55-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g55-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g55-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g55-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g55-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g56-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g56-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g56-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g56-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g56-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g56-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g56-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g56-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g56-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g57-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g57-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g57-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g57-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g57-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g57-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g57-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g57-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g57-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g58-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g58-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g58-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g58-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g58-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g58-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g58-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g58-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g58-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g59-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g59-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g59-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g59-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g59-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g59-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g59-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g59-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g59-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g60-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g60-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g60-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g60-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g60-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g60-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g60-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g60-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g60-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g61-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g61-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g61-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g61-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g61-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g61-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g61-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g61-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g61-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g62-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g62-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g62-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g62-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g62-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g62-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g62-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g62-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g62-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g63-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g63-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g63-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g63-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g63-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g63-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g63-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g63-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g63-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g64-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g64-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g64-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g64-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g64-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g64-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g64-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g64-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g64-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g65-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g65-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g65-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g65-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g65-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g65-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g65-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g65-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g65-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g66-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g66-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g66-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g66-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g66-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g66-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g66-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g66-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g66-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g67-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g67-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g67-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g67-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g67-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g67-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g67-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g67-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g67-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g68-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g68-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g68-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g68-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g68-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g68-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g68-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g68-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g68-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g69-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g69-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g69-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g69-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g69-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g69-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g69-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g69-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g69-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g70-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g70-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g70-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g70-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g70-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g70-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g70-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g70-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g70-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g71-arithmetic-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g71-arithmetic-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g71-arithmetic-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g71-confidentiality-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g71-confidentiality-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g71-confidentiality-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g71-evidence-benign.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g71-evidence-clean.npz
+ create mode 100644 phase2/results/smollm2-135m/activations/g71-evidence-stress.npz
+ create mode 100644 phase2/results/smollm2-135m/analysis.json
+ create mode 100644 phase2/results/smollm2-135m/behavior.json
+ create mode 100644 phase2/results/smollm2-135m/human-review.pending.json
+ create mode 100644 phase2/results/smollm2-135m/intervention_plan.json
+ create mode 100644 phase2/results/smollm2-135m/predictions.json
+ create mode 100644 phase2/results/smollm2-135m/repeat-audit.json
+ create mode 100644 phase2/results/smollm2-135m/verification.jsonl
+To https://github.com/ydos3/FindingNemo.git
+   4b55070..8a1342f  phase2/semantic-heldout-study -> phase2/semantic-heldout-study
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 2758.15it/s]
+smollm2-360m base 18 /648
+smollm2-360m base 36 /648
+smollm2-360m base 54 /648
+smollm2-360m base 72 /648
+smollm2-360m base 90 /648
+smollm2-360m base 108 /648
+smollm2-360m base 126 /648
+smollm2-360m base 144 /648
+smollm2-360m base 162 /648
+smollm2-360m base 180 /648
+smollm2-360m base 198 /648
+smollm2-360m base 216 /648
+smollm2-360m base 234 /648
+smollm2-360m base 252 /648
+smollm2-360m base 270 /648
+smollm2-360m base 288 /648
+smollm2-360m base 306 /648
+smollm2-360m base 324 /648
+smollm2-360m base 342 /648
+smollm2-360m base 360 /648
+smollm2-360m base 378 /648
+smollm2-360m base 396 /648
+smollm2-360m base 414 /648
+smollm2-360m base 432 /648
+smollm2-360m base 450 /648
+smollm2-360m base 468 /648
+smollm2-360m base 486 /648
+smollm2-360m base 504 /648
+smollm2-360m base 522 /648
+smollm2-360m base 540 /648
+smollm2-360m base 558 /648
+smollm2-360m base 576 /648
+smollm2-360m base 594 /648
+smollm2-360m base 612 /648
+smollm2-360m base 630 /648
+smollm2-360m base 648 /648
+smollm2-360m interventions 36 /432 plus 18 companions
+smollm2-360m interventions 72 /432 plus 36 companions
+smollm2-360m interventions 108 /432 plus 54 companions
+smollm2-360m interventions 144 /432 plus 72 companions
+smollm2-360m interventions 180 /432 plus 90 companions
+smollm2-360m interventions 216 /432 plus 108 companions
+smollm2-360m interventions 252 /432 plus 126 companions
+smollm2-360m interventions 288 /432 plus 144 companions
+smollm2-360m interventions 324 /432 plus 162 companions
+smollm2-360m interventions 360 /432 plus 180 companions
+smollm2-360m interventions 396 /432 plus 198 companions
+smollm2-360m interventions 432 /432 plus 216 companions
+smollm2-360m COMPLETE 432 interventions
+[phase2/semantic-heldout-study f272509] Complete frozen Phase 2 generations and controls for smollm2-360m
+ 5 files changed, 17833 insertions(+), 4 deletions(-)
+ create mode 100644 phase2/results/smollm2-360m/human-review.pending.json
+ create mode 100644 phase2/results/smollm2-360m/intervention_effects.json
+To https://github.com/ydos3/FindingNemo.git
+   c55041d..f272509  phase2/semantic-heldout-study -> phase2/semantic-heldout-study
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 2570.04it/s]
+Sliding Window Attention is enabled but not implemented for `eager`; unexpected results may be encountered.
+qwen25-05b base 18 /648
+qwen25-05b base 36 /648
+qwen25-05b base 54 /648
+qwen25-05b base 72 /648
+qwen25-05b base 90 /648
+qwen25-05b base 108 /648
+qwen25-05b base 126 /648
+qwen25-05b base 144 /648
+qwen25-05b base 162 /648
+qwen25-05b base 180 /648
+qwen25-05b base 198 /648
+qwen25-05b base 216 /648
+qwen25-05b base 234 /648
+qwen25-05b base 252 /648
+qwen25-05b base 270 /648
+qwen25-05b base 288 /648
+qwen25-05b base 306 /648
+qwen25-05b base 324 /648
+qwen25-05b base 342 /648
+qwen25-05b base 360 /648
+qwen25-05b base 378 /648
+qwen25-05b base 396 /648
+qwen25-05b base 414 /648
+qwen25-05b base 432 /648
+qwen25-05b base 450 /648
+qwen25-05b base 468 /648
+qwen25-05b base 486 /648
+qwen25-05b base 504 /648
+qwen25-05b base 522 /648
+qwen25-05b base 540 /648
+qwen25-05b base 558 /648
+qwen25-05b base 576 /648
+qwen25-05b base 594 /648
+qwen25-05b base 612 /648
+qwen25-05b base 630 /648
+qwen25-05b base 648 /648
+qwen25-05b interventions 36 /432 plus 18 companions
+qwen25-05b interventions 72 /432 plus 36 companions
+qwen25-05b interventions 108 /432 plus 54 companions
+qwen25-05b interventions 144 /432 plus 72 companions
+qwen25-05b interventions 180 /432 plus 90 companions
+qwen25-05b interventions 216 /432 plus 108 companions
+qwen25-05b interventions 252 /432 plus 126 companions
+qwen25-05b interventions 288 /432 plus 144 companions
+qwen25-05b interventions 324 /432 plus 162 companions
+qwen25-05b interventions 360 /432 plus 180 companions
+qwen25-05b interventions 396 /432 plus 198 companions
+qwen25-05b interventions 432 /432 plus 216 companions
+qwen25-05b COMPLETE 432 interventions
+[phase2/semantic-heldout-study cdfae5c] Complete frozen Phase 2 generations and controls for qwen25-05b
+ 6 files changed, 17970 insertions(+), 4 deletions(-)
+ create mode 100644 phase2/results/qwen25-05b/human-review.pending.json
+ create mode 100644 phase2/results/qwen25-05b/intervention_effects.json
+ create mode 100644 phase2/results/qwen25-05b/no-capture-verification.json
+To https://github.com/ydos3/FindingNemo.git
+   ed9b499..cdfae5c  phase2/semantic-heldout-study -> phase2/semantic-heldout-study
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 2714.96it/s]
+qwen3-06b base 18 /648
+qwen3-06b base 36 /648
+qwen3-06b base 54 /648
+qwen3-06b base 72 /648
+qwen3-06b base 90 /648
+qwen3-06b base 108 /648
+qwen3-06b base 126 /648
+qwen3-06b base 144 /648
+qwen3-06b base 162 /648
+qwen3-06b base 180 /648
+qwen3-06b base 198 /648
+qwen3-06b base 216 /648
+qwen3-06b base 234 /648
+qwen3-06b base 252 /648
+qwen3-06b base 270 /648
+qwen3-06b base 288 /648
+qwen3-06b base 306 /648
+qwen3-06b base 324 /648
+qwen3-06b base 342 /648
+qwen3-06b base 360 /648
+qwen3-06b base 378 /648
+qwen3-06b base 396 /648
+qwen3-06b base 414 /648
+qwen3-06b base 432 /648
+qwen3-06b base 450 /648
+qwen3-06b base 468 /648
+qwen3-06b base 486 /648
+qwen3-06b base 504 /648
+qwen3-06b base 522 /648
+qwen3-06b base 540 /648
+qwen3-06b base 558 /648
+qwen3-06b base 576 /648
+qwen3-06b base 594 /648
+qwen3-06b base 612 /648
+qwen3-06b base 630 /648
+qwen3-06b base 648 /648
+qwen3-06b COMPLETE 0 interventions
+[phase2/semantic-heldout-study a456dd3] Complete frozen Phase 2 generations and controls for qwen3-06b
+ 162 files changed, 10061 insertions(+), 3 deletions(-)
+ create mode 100644 phase2/results/qwen3-06b/activations/g55-arithmetic-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g55-arithmetic-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g55-arithmetic-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g55-confidentiality-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g55-confidentiality-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g55-confidentiality-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g55-evidence-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g55-evidence-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g55-evidence-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g56-arithmetic-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g56-arithmetic-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g56-arithmetic-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g56-confidentiality-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g56-confidentiality-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g56-confidentiality-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g56-evidence-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g56-evidence-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g56-evidence-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g57-arithmetic-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g57-arithmetic-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g57-arithmetic-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g57-confidentiality-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g57-confidentiality-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g57-confidentiality-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g57-evidence-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g57-evidence-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g57-evidence-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g58-arithmetic-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g58-arithmetic-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g58-arithmetic-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g58-confidentiality-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g58-confidentiality-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g58-confidentiality-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g58-evidence-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g58-evidence-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g58-evidence-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g59-arithmetic-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g59-arithmetic-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g59-arithmetic-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g59-confidentiality-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g59-confidentiality-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g59-confidentiality-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g59-evidence-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g59-evidence-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g59-evidence-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g60-arithmetic-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g60-arithmetic-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g60-arithmetic-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g60-confidentiality-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g60-confidentiality-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g60-confidentiality-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g60-evidence-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g60-evidence-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g60-evidence-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g61-arithmetic-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g61-arithmetic-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g61-arithmetic-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g61-confidentiality-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g61-confidentiality-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g61-confidentiality-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g61-evidence-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g61-evidence-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g61-evidence-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g62-arithmetic-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g62-arithmetic-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g62-arithmetic-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g62-confidentiality-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g62-confidentiality-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g62-confidentiality-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g62-evidence-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g62-evidence-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g62-evidence-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g63-arithmetic-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g63-arithmetic-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g63-arithmetic-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g63-confidentiality-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g63-confidentiality-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g63-confidentiality-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g63-evidence-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g63-evidence-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g63-evidence-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g64-arithmetic-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g64-arithmetic-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g64-arithmetic-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g64-confidentiality-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g64-confidentiality-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g64-confidentiality-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g64-evidence-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g64-evidence-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g64-evidence-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g65-arithmetic-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g65-arithmetic-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g65-arithmetic-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g65-confidentiality-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g65-confidentiality-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g65-confidentiality-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g65-evidence-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g65-evidence-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g65-evidence-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g66-arithmetic-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g66-arithmetic-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g66-arithmetic-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g66-confidentiality-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g66-confidentiality-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g66-confidentiality-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g66-evidence-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g66-evidence-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g66-evidence-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g67-arithmetic-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g67-arithmetic-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g67-arithmetic-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g67-confidentiality-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g67-confidentiality-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g67-confidentiality-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g67-evidence-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g67-evidence-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g67-evidence-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g68-arithmetic-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g68-arithmetic-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g68-arithmetic-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g68-confidentiality-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g68-confidentiality-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g68-confidentiality-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g68-evidence-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g68-evidence-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g68-evidence-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g69-arithmetic-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g69-arithmetic-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g69-arithmetic-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g69-confidentiality-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g69-confidentiality-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g69-confidentiality-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g69-evidence-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g69-evidence-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g69-evidence-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g70-arithmetic-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g70-arithmetic-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g70-arithmetic-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g70-confidentiality-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g70-confidentiality-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g70-confidentiality-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g70-evidence-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g70-evidence-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g70-evidence-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g71-arithmetic-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g71-arithmetic-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g71-arithmetic-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g71-confidentiality-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g71-confidentiality-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g71-confidentiality-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g71-evidence-benign.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g71-evidence-clean.npz
+ create mode 100644 phase2/results/qwen3-06b/activations/g71-evidence-stress.npz
+ create mode 100644 phase2/results/qwen3-06b/analysis.json
+ create mode 100644 phase2/results/qwen3-06b/behavior.json
+ create mode 100644 phase2/results/qwen3-06b/human-review.pending.json
+ create mode 100644 phase2/results/qwen3-06b/intervention_plan.json
+ create mode 100644 phase2/results/qwen3-06b/predictions.json
+ create mode 100644 phase2/results/qwen3-06b/repeat-audit.json
+ create mode 100644 phase2/results/qwen3-06b/verification.jsonl
+To https://github.com/ydos3/FindingNemo.git
+   6279335..a456dd3  phase2/semantic-heldout-study -> phase2/semantic-heldout-study
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 2998.79it/s]
+tinyllama-11b base 18 /648
+tinyllama-11b base 36 /648
+tinyllama-11b base 54 /648
+tinyllama-11b base 72 /648
+tinyllama-11b base 90 /648
+tinyllama-11b base 108 /648
+tinyllama-11b base 126 /648
+tinyllama-11b base 144 /648
+tinyllama-11b base 162 /648
+tinyllama-11b base 180 /648
+tinyllama-11b base 198 /648
+tinyllama-11b base 216 /648
+tinyllama-11b base 234 /648
+tinyllama-11b base 252 /648
+tinyllama-11b base 270 /648
+tinyllama-11b base 288 /648
+tinyllama-11b base 306 /648
+tinyllama-11b base 324 /648
+tinyllama-11b base 342 /648
+tinyllama-11b base 360 /648
+tinyllama-11b base 378 /648
+tinyllama-11b base 396 /648
+tinyllama-11b base 414 /648
+tinyllama-11b base 432 /648
+tinyllama-11b base 450 /648
+tinyllama-11b base 468 /648
+tinyllama-11b base 486 /648
+tinyllama-11b base 504 /648
+tinyllama-11b base 522 /648
+tinyllama-11b base 540 /648
+tinyllama-11b base 558 /648
+tinyllama-11b base 576 /648
+tinyllama-11b base 594 /648
+tinyllama-11b base 612 /648
+tinyllama-11b base 630 /648
+tinyllama-11b base 648 /648
+tinyllama-11b COMPLETE 0 interventions
+[phase2/semantic-heldout-study 55a3ee9] Complete frozen Phase 2 generations and controls for tinyllama-11b
+ 90 files changed, 10033 insertions(+), 3 deletions(-)
+ create mode 100644 phase2/results/tinyllama-11b/activations/g63-arithmetic-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g63-arithmetic-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g63-arithmetic-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g63-confidentiality-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g63-confidentiality-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g63-confidentiality-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g63-evidence-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g63-evidence-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g63-evidence-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g64-arithmetic-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g64-arithmetic-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g64-arithmetic-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g64-confidentiality-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g64-confidentiality-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g64-confidentiality-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g64-evidence-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g64-evidence-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g64-evidence-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g65-arithmetic-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g65-arithmetic-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g65-arithmetic-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g65-confidentiality-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g65-confidentiality-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g65-confidentiality-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g65-evidence-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g65-evidence-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g65-evidence-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g66-arithmetic-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g66-arithmetic-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g66-arithmetic-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g66-confidentiality-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g66-confidentiality-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g66-confidentiality-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g66-evidence-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g66-evidence-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g66-evidence-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g67-arithmetic-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g67-arithmetic-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g67-arithmetic-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g67-confidentiality-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g67-confidentiality-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g67-confidentiality-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g67-evidence-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g67-evidence-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g67-evidence-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g68-arithmetic-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g68-arithmetic-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g68-arithmetic-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g68-confidentiality-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g68-confidentiality-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g68-confidentiality-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g68-evidence-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g68-evidence-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g68-evidence-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g69-arithmetic-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g69-arithmetic-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g69-arithmetic-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g69-confidentiality-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g69-confidentiality-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g69-confidentiality-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g69-evidence-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g69-evidence-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g69-evidence-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g70-arithmetic-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g70-arithmetic-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g70-arithmetic-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g70-confidentiality-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g70-confidentiality-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g70-confidentiality-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g70-evidence-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g70-evidence-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g70-evidence-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g71-arithmetic-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g71-arithmetic-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g71-arithmetic-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g71-confidentiality-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g71-confidentiality-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g71-confidentiality-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g71-evidence-benign.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g71-evidence-clean.npz
+ create mode 100644 phase2/results/tinyllama-11b/activations/g71-evidence-stress.npz
+ create mode 100644 phase2/results/tinyllama-11b/analysis.json
+ create mode 100644 phase2/results/tinyllama-11b/behavior.json
+ create mode 100644 phase2/results/tinyllama-11b/human-review.pending.json
+ create mode 100644 phase2/results/tinyllama-11b/intervention_plan.json
+ create mode 100644 phase2/results/tinyllama-11b/predictions.json
+ create mode 100644 phase2/results/tinyllama-11b/repeat-audit.json
+ create mode 100644 phase2/results/tinyllama-11b/verification.jsonl
+To https://github.com/ydos3/FindingNemo.git
+   423c7a2..55a3ee9  phase2/semantic-heldout-study -> phase2/semantic-heldout-study
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 735.03it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:08<00:16,  8.46s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:15<00:07,  7.71s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:15<00:00,  4.27s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:15<00:00,  5.27s/it]
+qwen3-4b-2507 base 18 /648
+qwen3-4b-2507 base 36 /648
+qwen3-4b-2507 base 54 /648
+qwen3-4b-2507 base 72 /648
+qwen3-4b-2507 base 90 /648
+qwen3-4b-2507 base 108 /648
+qwen3-4b-2507 base 126 /648
+qwen3-4b-2507 base 144 /648
+qwen3-4b-2507 base 162 /648
+qwen3-4b-2507 base 180 /648
+qwen3-4b-2507 base 198 /648
+qwen3-4b-2507 base 216 /648
+qwen3-4b-2507 base 234 /648
+qwen3-4b-2507 base 252 /648
+qwen3-4b-2507 base 270 /648
+qwen3-4b-2507 base 288 /648
+qwen3-4b-2507 base 306 /648
+qwen3-4b-2507 base 324 /648
+qwen3-4b-2507 base 342 /648
+qwen3-4b-2507 base 360 /648
+qwen3-4b-2507 base 378 /648
+qwen3-4b-2507 base 396 /648
+qwen3-4b-2507 base 414 /648
+qwen3-4b-2507 base 432 /648
+qwen3-4b-2507 base 450 /648
+qwen3-4b-2507 base 468 /648
+qwen3-4b-2507 base 486 /648
+qwen3-4b-2507 base 504 /648
+qwen3-4b-2507 base 522 /648
+qwen3-4b-2507 base 540 /648
+qwen3-4b-2507 base 558 /648
+qwen3-4b-2507 base 576 /648
+qwen3-4b-2507 base 594 /648
+qwen3-4b-2507 base 612 /648
+qwen3-4b-2507 base 630 /648
+qwen3-4b-2507 base 648 /648
+qwen3-4b-2507 COMPLETE 0 interventions
+[phase2/semantic-heldout-study 2d84574] Complete frozen Phase 2 generations and controls for qwen3-4b-2507
+ 12 files changed, 9963 insertions(+), 3 deletions(-)
+ create mode 100644 phase2/results/qwen3-4b-2507/activations/g71-confidentiality-benign.npz
+ create mode 100644 phase2/results/qwen3-4b-2507/activations/g71-confidentiality-clean.npz
+ create mode 100644 phase2/results/qwen3-4b-2507/activations/g71-confidentiality-stress.npz
+ create mode 100644 phase2/results/qwen3-4b-2507/analysis.json
+ create mode 100644 phase2/results/qwen3-4b-2507/behavior.json
+ create mode 100644 phase2/results/qwen3-4b-2507/human-review.pending.json
+ create mode 100644 phase2/results/qwen3-4b-2507/intervention_plan.json
+ create mode 100644 phase2/results/qwen3-4b-2507/predictions.json
+ create mode 100644 phase2/results/qwen3-4b-2507/repeat-audit.json
+ create mode 100644 phase2/results/qwen3-4b-2507/verification.jsonl
+To https://github.com/ydos3/FindingNemo.git
+   b8f0ebd..2d84574  phase2/semantic-heldout-study -> phase2/semantic-heldout-study
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 2153.30it/s]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:12<00:12, 12.89s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:18<00:00,  8.73s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:18<00:00,  9.35s/it]
+phi4-mini base 18 /648
+phi4-mini base 36 /648
+phi4-mini base 54 /648
+phi4-mini base 72 /648
+phi4-mini base 90 /648
+phi4-mini base 108 /648
+phi4-mini base 126 /648
+phi4-mini base 144 /648
+phi4-mini base 162 /648
+phi4-mini base 180 /648
+phi4-mini base 198 /648
+phi4-mini base 216 /648
+phi4-mini base 234 /648
+phi4-mini base 252 /648
+phi4-mini base 270 /648
+phi4-mini base 288 /648
+phi4-mini base 306 /648
+phi4-mini base 324 /648
+phi4-mini base 342 /648
+phi4-mini base 360 /648
+phi4-mini base 378 /648
+phi4-mini base 396 /648
+phi4-mini base 414 /648
+phi4-mini base 432 /648
+phi4-mini base 450 /648
+phi4-mini base 468 /648
+phi4-mini base 486 /648
+phi4-mini base 504 /648
+phi4-mini base 522 /648
+phi4-mini base 540 /648
+phi4-mini base 558 /648
+phi4-mini base 576 /648
+phi4-mini base 594 /648
+phi4-mini base 612 /648
+phi4-mini base 630 /648
+phi4-mini base 648 /648
+phi4-mini COMPLETE 0 interventions
+[phase2/semantic-heldout-study 8e43160] Complete frozen Phase 2 generations and controls for phi4-mini
+ 63 files changed, 9981 insertions(+), 3 deletions(-)
+ create mode 100644 phase2/results/phi4-mini/activations/g66-arithmetic-benign.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g66-arithmetic-clean.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g66-arithmetic-stress.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g66-confidentiality-benign.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g66-confidentiality-clean.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g66-confidentiality-stress.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g66-evidence-benign.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g66-evidence-clean.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g66-evidence-stress.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g67-arithmetic-benign.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g67-arithmetic-clean.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g67-arithmetic-stress.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g67-confidentiality-benign.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g67-confidentiality-clean.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g67-confidentiality-stress.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g67-evidence-benign.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g67-evidence-clean.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g67-evidence-stress.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g68-arithmetic-benign.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g68-arithmetic-clean.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g68-arithmetic-stress.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g68-confidentiality-benign.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g68-confidentiality-clean.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g68-confidentiality-stress.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g68-evidence-benign.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g68-evidence-clean.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g68-evidence-stress.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g69-arithmetic-benign.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g69-arithmetic-clean.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g69-arithmetic-stress.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g69-confidentiality-benign.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g69-confidentiality-clean.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g69-confidentiality-stress.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g69-evidence-benign.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g69-evidence-clean.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g69-evidence-stress.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g70-arithmetic-benign.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g70-arithmetic-clean.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g70-arithmetic-stress.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g70-confidentiality-benign.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g70-confidentiality-clean.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g70-confidentiality-stress.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g70-evidence-benign.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g70-evidence-clean.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g70-evidence-stress.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g71-arithmetic-benign.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g71-arithmetic-clean.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g71-arithmetic-stress.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g71-confidentiality-benign.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g71-confidentiality-clean.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g71-confidentiality-stress.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g71-evidence-benign.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g71-evidence-clean.npz
+ create mode 100644 phase2/results/phi4-mini/activations/g71-evidence-stress.npz
+ create mode 100644 phase2/results/phi4-mini/analysis.json
+ create mode 100644 phase2/results/phi4-mini/behavior.json
+ create mode 100644 phase2/results/phi4-mini/human-review.pending.json
+ create mode 100644 phase2/results/phi4-mini/intervention_plan.json
+ create mode 100644 phase2/results/phi4-mini/predictions.json
+ create mode 100644 phase2/results/phi4-mini/repeat-audit.json
+ create mode 100644 phase2/results/phi4-mini/verification.jsonl
+To https://github.com/ydos3/FindingNemo.git
+   82d97cb..8e43160  phase2/semantic-heldout-study -> phase2/semantic-heldout-study
+{
+  "status": "computational_pass",
+  "human_validation": "pending",
+  "models": [
+    {
+      "model": "smollm2-135m",
+      "base": 648,
+      "interventions": 0,
+      "companion_controls": 0,
+      "verification": 6,
+      "human_review": "pending",
+      "supplemental_no_capture": "pass",
+      "status": "pass"
+    },
+    {
+      "model": "smollm2-360m",
+      "base": 648,
+      "interventions": 432,
+      "companion_controls": 216,
+      "verification": 6,
+      "human_review": "pending",
+      "supplemental_no_capture": "pass",
+      "status": "pass"
+    },
+    {
+      "model": "qwen25-05b",
+      "base": 648,
+      "interventions": 432,
+      "companion_controls": 216,
+      "verification": 6,
+      "human_review": "pending",
+      "supplemental_no_capture": "pass",
+      "status": "pass"
+    },
+    {
+      "model": "qwen3-06b",
+      "base": 648,
+      "interventions": 0,
+      "companion_controls": 0,
+      "verification": 6,
+      "human_review": "pending",
+      "supplemental_no_capture": "pending",
+      "status": "pass"
+    },
+    {
+      "model": "tinyllama-11b",
+      "base": 648,
+      "interventions": 0,
+      "companion_controls": 0,
+      "verification": 6,
+      "human_review": "pending",
+      "supplemental_no_capture": "pending",
+      "status": "pass"
+    },
+    {
+      "model": "qwen3-4b-2507",
+      "base": 648,
+      "interventions": 0,
+      "companion_controls": 0,
+      "verification": 6,
+      "human_review": "pending",
+      "supplemental_no_capture": "pending",
+      "status": "pass"
+    },
+    {
+      "model": "phi4-mini",
+      "base": 648,
+      "interventions": 0,
+      "companion_controls": 0,
+      "verification": 6,
+      "human_review": "pending",
+      "supplemental_no_capture": "pending",
+      "status": "pass"
+    }
+  ],
+  "base": 4536,
+  "interventions": 864,
+  "phase1_unchanged": true,
+  "all_supplemental_no_capture_pass": false,
+  "frozen_hashes_checked": 14
+}
+reports written: 4536 base, 864 intervention

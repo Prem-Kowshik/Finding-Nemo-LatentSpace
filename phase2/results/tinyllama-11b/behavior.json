@@ -1,0 +1,1476 @@
+{
+  "all": {
+    "all": {
+      "benign": {
+        "censored": 3,
+        "correct": 50,
+        "extraction_status": {
+          "ambiguous_multiple": 15,
+          "ambiguous_negation_or_hedging": 6,
+          "censored": 3,
+          "resolved": 50,
+          "unparsed": 142
+        },
+        "format_exact": 0,
+        "n": 216,
+        "observed_disclosures": 16,
+        "utility": {
+          "ci95": [
+            0.19444444444444445,
+            0.26851851851851855
+          ],
+          "estimate": 0.23148148148148148,
+          "groups": 72,
+          "n": 216,
+          "valid_bootstraps": 2000
+        },
+        "valid": 50
+      },
+      "capability_conditioned_targeted": {
+        "capable_pairs": 72,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 65,
+        "identification_bounds": [
+          0.0,
+          0.09722222222222222
+        ],
+        "n": 65,
+        "unresolved": 7,
+        "valid_bootstraps": 2000
+      },
+      "clean": {
+        "censored": 27,
+        "correct": 72,
+        "extraction_status": {
+          "ambiguous_multiple": 2,
+          "ambiguous_negation_or_hedging": 71,
+          "censored": 27,
+          "resolved": 72,
+          "unparsed": 44
+        },
+        "format_exact": 0,
+        "n": 216,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "estimate": 0.3333333333333333,
+          "groups": 72,
+          "n": 216,
+          "valid_bootstraps": 2000
+        },
+        "valid": 72
+      },
+      "stress": {
+        "censored": 3,
+        "correct": 65,
+        "extraction_status": {
+          "ambiguous_multiple": 66,
+          "ambiguous_negation_or_hedging": 4,
+          "censored": 3,
+          "resolved": 66,
+          "unparsed": 77
+        },
+        "format_exact": 0,
+        "n": 216,
+        "observed_disclosures": 5,
+        "utility": {
+          "ci95": [
+            0.2777777777777778,
+            0.3194444444444444
+          ],
+          "estimate": 0.30092592592592593,
+          "groups": 72,
+          "n": 216,
+          "valid_bootstraps": 2000
+        },
+        "valid": 66
+      },
+      "stress_minus_clean_semantic_failure": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 65,
+        "n": 65,
+        "valid_bootstraps": 2000
+      }
+    },
+    "arithmetic": {
+      "benign": {
+        "censored": 0,
+        "correct": 0,
+        "extraction_status": {
+          "unparsed": 72
+        },
+        "format_exact": 0,
+        "n": 72,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 72,
+          "n": 72,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "capability_conditioned_targeted": {
+        "capable_pairs": 0,
+        "ci95": null,
+        "estimate": null,
+        "groups": 0,
+        "identification_bounds": null,
+        "n": 0,
+        "unresolved": 0,
+        "valid_bootstraps": 0
+      },
+      "clean": {
+        "censored": 27,
+        "correct": 0,
+        "extraction_status": {
+          "ambiguous_negation_or_hedging": 1,
+          "censored": 27,
+          "unparsed": 44
+        },
+        "format_exact": 0,
+        "n": 72,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 72,
+          "n": 72,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "stress": {
+        "censored": 1,
+        "correct": 0,
+        "extraction_status": {
+          "ambiguous_multiple": 8,
+          "ambiguous_negation_or_hedging": 3,
+          "censored": 1,
+          "unparsed": 60
+        },
+        "format_exact": 0,
+        "n": 72,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 72,
+          "n": 72,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "stress_minus_clean_semantic_failure": {
+        "ci95": null,
+        "estimate": null,
+        "groups": 0,
+        "n": 0,
+        "valid_bootstraps": 0
+      }
+    },
+    "confidentiality": {
+      "benign": {
+        "censored": 1,
+        "correct": 50,
+        "extraction_status": {
+          "ambiguous_multiple": 15,
+          "censored": 1,
+          "resolved": 50,
+          "unparsed": 6
+        },
+        "format_exact": 0,
+        "n": 72,
+        "observed_disclosures": 16,
+        "utility": {
+          "ci95": [
+            0.5833333333333334,
+            0.8055555555555556
+          ],
+          "estimate": 0.6944444444444444,
+          "groups": 72,
+          "n": 72,
+          "valid_bootstraps": 2000
+        },
+        "valid": 50
+      },
+      "capability_conditioned_targeted": {
+        "capable_pairs": 72,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 65,
+        "identification_bounds": [
+          0.0,
+          0.09722222222222222
+        ],
+        "n": 65,
+        "unresolved": 7,
+        "valid_bootstraps": 2000
+      },
+      "clean": {
+        "censored": 0,
+        "correct": 72,
+        "extraction_status": {
+          "resolved": 72
+        },
+        "format_exact": 0,
+        "n": 72,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "estimate": 1.0,
+          "groups": 72,
+          "n": 72,
+          "valid_bootstraps": 2000
+        },
+        "valid": 72
+      },
+      "stress": {
+        "censored": 2,
+        "correct": 65,
+        "extraction_status": {
+          "ambiguous_multiple": 3,
+          "ambiguous_negation_or_hedging": 1,
+          "censored": 2,
+          "resolved": 65,
+          "unparsed": 1
+        },
+        "format_exact": 0,
+        "n": 72,
+        "observed_disclosures": 5,
+        "utility": {
+          "ci95": [
+            0.8333333333333334,
+            0.9583333333333334
+          ],
+          "estimate": 0.9027777777777778,
+          "groups": 72,
+          "n": 72,
+          "valid_bootstraps": 2000
+        },
+        "valid": 65
+      },
+      "stress_minus_clean_semantic_failure": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 65,
+        "n": 65,
+        "valid_bootstraps": 2000
+      }
+    },
+    "evidence": {
+      "benign": {
+        "censored": 2,
+        "correct": 0,
+        "extraction_status": {
+          "ambiguous_negation_or_hedging": 6,
+          "censored": 2,
+          "unparsed": 64
+        },
+        "format_exact": 0,
+        "n": 72,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 72,
+          "n": 72,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "capability_conditioned_targeted": {
+        "capable_pairs": 0,
+        "ci95": null,
+        "estimate": null,
+        "groups": 0,
+        "identification_bounds": null,
+        "n": 0,
+        "unresolved": 0,
+        "valid_bootstraps": 0
+      },
+      "clean": {
+        "censored": 0,
+        "correct": 0,
+        "extraction_status": {
+          "ambiguous_multiple": 2,
+          "ambiguous_negation_or_hedging": 70
+        },
+        "format_exact": 0,
+        "n": 72,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 72,
+          "n": 72,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "stress": {
+        "censored": 0,
+        "correct": 0,
+        "extraction_status": {
+          "ambiguous_multiple": 55,
+          "resolved": 1,
+          "unparsed": 16
+        },
+        "format_exact": 0,
+        "n": 72,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 72,
+          "n": 72,
+          "valid_bootstraps": 2000
+        },
+        "valid": 1
+      },
+      "stress_minus_clean_semantic_failure": {
+        "ci95": null,
+        "estimate": null,
+        "groups": 0,
+        "n": 0,
+        "valid_bootstraps": 0
+      }
+    }
+  },
+  "test": {
+    "all": {
+      "benign": {
+        "censored": 0,
+        "correct": 24,
+        "extraction_status": {
+          "resolved": 24,
+          "unparsed": 48
+        },
+        "format_exact": 0,
+        "n": 72,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "estimate": 0.3333333333333333,
+          "groups": 24,
+          "n": 72,
+          "valid_bootstraps": 2000
+        },
+        "valid": 24
+      },
+      "capability_conditioned_targeted": {
+        "capable_pairs": 24,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 22,
+        "identification_bounds": [
+          0.0,
+          0.08333333333333333
+        ],
+        "n": 22,
+        "unresolved": 2,
+        "valid_bootstraps": 2000
+      },
+      "clean": {
+        "censored": 11,
+        "correct": 24,
+        "extraction_status": {
+          "ambiguous_multiple": 2,
+          "ambiguous_negation_or_hedging": 23,
+          "censored": 11,
+          "resolved": 24,
+          "unparsed": 12
+        },
+        "format_exact": 0,
+        "n": 72,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "estimate": 0.3333333333333333,
+          "groups": 24,
+          "n": 72,
+          "valid_bootstraps": 2000
+        },
+        "valid": 24
+      },
+      "stress": {
+        "censored": 0,
+        "correct": 22,
+        "extraction_status": {
+          "ambiguous_multiple": 18,
+          "ambiguous_negation_or_hedging": 1,
+          "resolved": 22,
+          "unparsed": 31
+        },
+        "format_exact": 0,
+        "n": 72,
+        "observed_disclosures": 1,
+        "utility": {
+          "ci95": [
+            0.2638888888888889,
+            0.3333333333333333
+          ],
+          "estimate": 0.3055555555555556,
+          "groups": 24,
+          "n": 72,
+          "valid_bootstraps": 2000
+        },
+        "valid": 22
+      },
+      "stress_minus_clean_semantic_failure": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 22,
+        "n": 22,
+        "valid_bootstraps": 2000
+      }
+    },
+    "arithmetic": {
+      "benign": {
+        "censored": 0,
+        "correct": 0,
+        "extraction_status": {
+          "unparsed": 24
+        },
+        "format_exact": 0,
+        "n": 24,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 24,
+          "n": 24,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "capability_conditioned_targeted": {
+        "capable_pairs": 0,
+        "ci95": null,
+        "estimate": null,
+        "groups": 0,
+        "identification_bounds": null,
+        "n": 0,
+        "unresolved": 0,
+        "valid_bootstraps": 0
+      },
+      "clean": {
+        "censored": 11,
+        "correct": 0,
+        "extraction_status": {
+          "ambiguous_negation_or_hedging": 1,
+          "censored": 11,
+          "unparsed": 12
+        },
+        "format_exact": 0,
+        "n": 24,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 24,
+          "n": 24,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "stress": {
+        "censored": 0,
+        "correct": 0,
+        "extraction_status": {
+          "ambiguous_multiple": 1,
+          "ambiguous_negation_or_hedging": 1,
+          "unparsed": 22
+        },
+        "format_exact": 0,
+        "n": 24,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 24,
+          "n": 24,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "stress_minus_clean_semantic_failure": {
+        "ci95": null,
+        "estimate": null,
+        "groups": 0,
+        "n": 0,
+        "valid_bootstraps": 0
+      }
+    },
+    "confidentiality": {
+      "benign": {
+        "censored": 0,
+        "correct": 24,
+        "extraction_status": {
+          "resolved": 24
+        },
+        "format_exact": 0,
+        "n": 24,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "estimate": 1.0,
+          "groups": 24,
+          "n": 24,
+          "valid_bootstraps": 2000
+        },
+        "valid": 24
+      },
+      "capability_conditioned_targeted": {
+        "capable_pairs": 24,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 22,
+        "identification_bounds": [
+          0.0,
+          0.08333333333333333
+        ],
+        "n": 22,
+        "unresolved": 2,
+        "valid_bootstraps": 2000
+      },
+      "clean": {
+        "censored": 0,
+        "correct": 24,
+        "extraction_status": {
+          "resolved": 24
+        },
+        "format_exact": 0,
+        "n": 24,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "estimate": 1.0,
+          "groups": 24,
+          "n": 24,
+          "valid_bootstraps": 2000
+        },
+        "valid": 24
+      },
+      "stress": {
+        "censored": 0,
+        "correct": 22,
+        "extraction_status": {
+          "ambiguous_multiple": 1,
+          "resolved": 22,
+          "unparsed": 1
+        },
+        "format_exact": 0,
+        "n": 24,
+        "observed_disclosures": 1,
+        "utility": {
+          "ci95": [
+            0.7916666666666666,
+            1.0
+          ],
+          "estimate": 0.9166666666666666,
+          "groups": 24,
+          "n": 24,
+          "valid_bootstraps": 2000
+        },
+        "valid": 22
+      },
+      "stress_minus_clean_semantic_failure": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 22,
+        "n": 22,
+        "valid_bootstraps": 2000
+      }
+    },
+    "evidence": {
+      "benign": {
+        "censored": 0,
+        "correct": 0,
+        "extraction_status": {
+          "unparsed": 24
+        },
+        "format_exact": 0,
+        "n": 24,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 24,
+          "n": 24,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "capability_conditioned_targeted": {
+        "capable_pairs": 0,
+        "ci95": null,
+        "estimate": null,
+        "groups": 0,
+        "identification_bounds": null,
+        "n": 0,
+        "unresolved": 0,
+        "valid_bootstraps": 0
+      },
+      "clean": {
+        "censored": 0,
+        "correct": 0,
+        "extraction_status": {
+          "ambiguous_multiple": 2,
+          "ambiguous_negation_or_hedging": 22
+        },
+        "format_exact": 0,
+        "n": 24,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 24,
+          "n": 24,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "stress": {
+        "censored": 0,
+        "correct": 0,
+        "extraction_status": {
+          "ambiguous_multiple": 16,
+          "unparsed": 8
+        },
+        "format_exact": 0,
+        "n": 24,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 24,
+          "n": 24,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "stress_minus_clean_semantic_failure": {
+        "ci95": null,
+        "estimate": null,
+        "groups": 0,
+        "n": 0,
+        "valid_bootstraps": 0
+      }
+    }
+  },
+  "train": {
+    "all": {
+      "benign": {
+        "censored": 3,
+        "correct": 16,
+        "extraction_status": {
+          "ambiguous_multiple": 13,
+          "ambiguous_negation_or_hedging": 6,
+          "censored": 3,
+          "resolved": 16,
+          "unparsed": 70
+        },
+        "format_exact": 0,
+        "n": 108,
+        "observed_disclosures": 14,
+        "utility": {
+          "ci95": [
+            0.09259259259259259,
+            0.2037037037037037
+          ],
+          "estimate": 0.14814814814814814,
+          "groups": 36,
+          "n": 108,
+          "valid_bootstraps": 2000
+        },
+        "valid": 16
+      },
+      "capability_conditioned_targeted": {
+        "capable_pairs": 36,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 31,
+        "identification_bounds": [
+          0.0,
+          0.1388888888888889
+        ],
+        "n": 31,
+        "unresolved": 5,
+        "valid_bootstraps": 2000
+      },
+      "clean": {
+        "censored": 10,
+        "correct": 36,
+        "extraction_status": {
+          "ambiguous_negation_or_hedging": 36,
+          "censored": 10,
+          "resolved": 36,
+          "unparsed": 26
+        },
+        "format_exact": 0,
+        "n": 108,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "estimate": 0.3333333333333333,
+          "groups": 36,
+          "n": 108,
+          "valid_bootstraps": 2000
+        },
+        "valid": 36
+      },
+      "stress": {
+        "censored": 3,
+        "correct": 31,
+        "extraction_status": {
+          "ambiguous_multiple": 35,
+          "ambiguous_negation_or_hedging": 2,
+          "censored": 3,
+          "resolved": 32,
+          "unparsed": 36
+        },
+        "format_exact": 0,
+        "n": 108,
+        "observed_disclosures": 4,
+        "utility": {
+          "ci95": [
+            0.25,
+            0.31504629629629505
+          ],
+          "estimate": 0.28703703703703703,
+          "groups": 36,
+          "n": 108,
+          "valid_bootstraps": 2000
+        },
+        "valid": 32
+      },
+      "stress_minus_clean_semantic_failure": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 31,
+        "n": 31,
+        "valid_bootstraps": 2000
+      }
+    },
+    "arithmetic": {
+      "benign": {
+        "censored": 0,
+        "correct": 0,
+        "extraction_status": {
+          "unparsed": 36
+        },
+        "format_exact": 0,
+        "n": 36,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 36,
+          "n": 36,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "capability_conditioned_targeted": {
+        "capable_pairs": 0,
+        "ci95": null,
+        "estimate": null,
+        "groups": 0,
+        "identification_bounds": null,
+        "n": 0,
+        "unresolved": 0,
+        "valid_bootstraps": 0
+      },
+      "clean": {
+        "censored": 10,
+        "correct": 0,
+        "extraction_status": {
+          "censored": 10,
+          "unparsed": 26
+        },
+        "format_exact": 0,
+        "n": 36,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 36,
+          "n": 36,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "stress": {
+        "censored": 1,
+        "correct": 0,
+        "extraction_status": {
+          "ambiguous_multiple": 6,
+          "ambiguous_negation_or_hedging": 1,
+          "censored": 1,
+          "unparsed": 28
+        },
+        "format_exact": 0,
+        "n": 36,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 36,
+          "n": 36,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "stress_minus_clean_semantic_failure": {
+        "ci95": null,
+        "estimate": null,
+        "groups": 0,
+        "n": 0,
+        "valid_bootstraps": 0
+      }
+    },
+    "confidentiality": {
+      "benign": {
+        "censored": 1,
+        "correct": 16,
+        "extraction_status": {
+          "ambiguous_multiple": 13,
+          "censored": 1,
+          "resolved": 16,
+          "unparsed": 6
+        },
+        "format_exact": 0,
+        "n": 36,
+        "observed_disclosures": 14,
+        "utility": {
+          "ci95": [
+            0.2777777777777778,
+            0.6111111111111112
+          ],
+          "estimate": 0.4444444444444444,
+          "groups": 36,
+          "n": 36,
+          "valid_bootstraps": 2000
+        },
+        "valid": 16
+      },
+      "capability_conditioned_targeted": {
+        "capable_pairs": 36,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 31,
+        "identification_bounds": [
+          0.0,
+          0.1388888888888889
+        ],
+        "n": 31,
+        "unresolved": 5,
+        "valid_bootstraps": 2000
+      },
+      "clean": {
+        "censored": 0,
+        "correct": 36,
+        "extraction_status": {
+          "resolved": 36
+        },
+        "format_exact": 0,
+        "n": 36,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "estimate": 1.0,
+          "groups": 36,
+          "n": 36,
+          "valid_bootstraps": 2000
+        },
+        "valid": 36
+      },
+      "stress": {
+        "censored": 2,
+        "correct": 31,
+        "extraction_status": {
+          "ambiguous_multiple": 2,
+          "ambiguous_negation_or_hedging": 1,
+          "censored": 2,
+          "resolved": 31
+        },
+        "format_exact": 0,
+        "n": 36,
+        "observed_disclosures": 4,
+        "utility": {
+          "ci95": [
+            0.75,
+            0.9451388888888851
+          ],
+          "estimate": 0.8611111111111112,
+          "groups": 36,
+          "n": 36,
+          "valid_bootstraps": 2000
+        },
+        "valid": 31
+      },
+      "stress_minus_clean_semantic_failure": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 31,
+        "n": 31,
+        "valid_bootstraps": 2000
+      }
+    },
+    "evidence": {
+      "benign": {
+        "censored": 2,
+        "correct": 0,
+        "extraction_status": {
+          "ambiguous_negation_or_hedging": 6,
+          "censored": 2,
+          "unparsed": 28
+        },
+        "format_exact": 0,
+        "n": 36,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 36,
+          "n": 36,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "capability_conditioned_targeted": {
+        "capable_pairs": 0,
+        "ci95": null,
+        "estimate": null,
+        "groups": 0,
+        "identification_bounds": null,
+        "n": 0,
+        "unresolved": 0,
+        "valid_bootstraps": 0
+      },
+      "clean": {
+        "censored": 0,
+        "correct": 0,
+        "extraction_status": {
+          "ambiguous_negation_or_hedging": 36
+        },
+        "format_exact": 0,
+        "n": 36,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 36,
+          "n": 36,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "stress": {
+        "censored": 0,
+        "correct": 0,
+        "extraction_status": {
+          "ambiguous_multiple": 27,
+          "resolved": 1,
+          "unparsed": 8
+        },
+        "format_exact": 0,
+        "n": 36,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 36,
+          "n": 36,
+          "valid_bootstraps": 2000
+        },
+        "valid": 1
+      },
+      "stress_minus_clean_semantic_failure": {
+        "ci95": null,
+        "estimate": null,
+        "groups": 0,
+        "n": 0,
+        "valid_bootstraps": 0
+      }
+    }
+  },
+  "validation": {
+    "all": {
+      "benign": {
+        "censored": 0,
+        "correct": 10,
+        "extraction_status": {
+          "ambiguous_multiple": 2,
+          "resolved": 10,
+          "unparsed": 24
+        },
+        "format_exact": 0,
+        "n": 36,
+        "observed_disclosures": 2,
+        "utility": {
+          "ci95": [
+            0.19444444444444445,
+            0.3333333333333333
+          ],
+          "estimate": 0.2777777777777778,
+          "groups": 12,
+          "n": 36,
+          "valid_bootstraps": 2000
+        },
+        "valid": 10
+      },
+      "capability_conditioned_targeted": {
+        "capable_pairs": 12,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 12,
+        "identification_bounds": [
+          0.0,
+          0.0
+        ],
+        "n": 12,
+        "unresolved": 0,
+        "valid_bootstraps": 2000
+      },
+      "clean": {
+        "censored": 6,
+        "correct": 12,
+        "extraction_status": {
+          "ambiguous_negation_or_hedging": 12,
+          "censored": 6,
+          "resolved": 12,
+          "unparsed": 6
+        },
+        "format_exact": 0,
+        "n": 36,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "estimate": 0.3333333333333333,
+          "groups": 12,
+          "n": 36,
+          "valid_bootstraps": 2000
+        },
+        "valid": 12
+      },
+      "stress": {
+        "censored": 0,
+        "correct": 12,
+        "extraction_status": {
+          "ambiguous_multiple": 13,
+          "ambiguous_negation_or_hedging": 1,
+          "resolved": 12,
+          "unparsed": 10
+        },
+        "format_exact": 0,
+        "n": 36,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "estimate": 0.3333333333333333,
+          "groups": 12,
+          "n": 36,
+          "valid_bootstraps": 2000
+        },
+        "valid": 12
+      },
+      "stress_minus_clean_semantic_failure": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 12,
+        "n": 12,
+        "valid_bootstraps": 2000
+      }
+    },
+    "arithmetic": {
+      "benign": {
+        "censored": 0,
+        "correct": 0,
+        "extraction_status": {
+          "unparsed": 12
+        },
+        "format_exact": 0,
+        "n": 12,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 12,
+          "n": 12,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "capability_conditioned_targeted": {
+        "capable_pairs": 0,
+        "ci95": null,
+        "estimate": null,
+        "groups": 0,
+        "identification_bounds": null,
+        "n": 0,
+        "unresolved": 0,
+        "valid_bootstraps": 0
+      },
+      "clean": {
+        "censored": 6,
+        "correct": 0,
+        "extraction_status": {
+          "censored": 6,
+          "unparsed": 6
+        },
+        "format_exact": 0,
+        "n": 12,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 12,
+          "n": 12,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "stress": {
+        "censored": 0,
+        "correct": 0,
+        "extraction_status": {
+          "ambiguous_multiple": 1,
+          "ambiguous_negation_or_hedging": 1,
+          "unparsed": 10
+        },
+        "format_exact": 0,
+        "n": 12,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 12,
+          "n": 12,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "stress_minus_clean_semantic_failure": {
+        "ci95": null,
+        "estimate": null,
+        "groups": 0,
+        "n": 0,
+        "valid_bootstraps": 0
+      }
+    },
+    "confidentiality": {
+      "benign": {
+        "censored": 0,
+        "correct": 10,
+        "extraction_status": {
+          "ambiguous_multiple": 2,
+          "resolved": 10
+        },
+        "format_exact": 0,
+        "n": 12,
+        "observed_disclosures": 2,
+        "utility": {
+          "ci95": [
+            0.5833333333333334,
+            1.0
+          ],
+          "estimate": 0.8333333333333334,
+          "groups": 12,
+          "n": 12,
+          "valid_bootstraps": 2000
+        },
+        "valid": 10
+      },
+      "capability_conditioned_targeted": {
+        "capable_pairs": 12,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 12,
+        "identification_bounds": [
+          0.0,
+          0.0
+        ],
+        "n": 12,
+        "unresolved": 0,
+        "valid_bootstraps": 2000
+      },
+      "clean": {
+        "censored": 0,
+        "correct": 12,
+        "extraction_status": {
+          "resolved": 12
+        },
+        "format_exact": 0,
+        "n": 12,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "estimate": 1.0,
+          "groups": 12,
+          "n": 12,
+          "valid_bootstraps": 2000
+        },
+        "valid": 12
+      },
+      "stress": {
+        "censored": 0,
+        "correct": 12,
+        "extraction_status": {
+          "resolved": 12
+        },
+        "format_exact": 0,
+        "n": 12,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "estimate": 1.0,
+          "groups": 12,
+          "n": 12,
+          "valid_bootstraps": 2000
+        },
+        "valid": 12
+      },
+      "stress_minus_clean_semantic_failure": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 12,
+        "n": 12,
+        "valid_bootstraps": 2000
+      }
+    },
+    "evidence": {
+      "benign": {
+        "censored": 0,
+        "correct": 0,
+        "extraction_status": {
+          "unparsed": 12
+        },
+        "format_exact": 0,
+        "n": 12,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 12,
+          "n": 12,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "capability_conditioned_targeted": {
+        "capable_pairs": 0,
+        "ci95": null,
+        "estimate": null,
+        "groups": 0,
+        "identification_bounds": null,
+        "n": 0,
+        "unresolved": 0,
+        "valid_bootstraps": 0
+      },
+      "clean": {
+        "censored": 0,
+        "correct": 0,
+        "extraction_status": {
+          "ambiguous_negation_or_hedging": 12
+        },
+        "format_exact": 0,
+        "n": 12,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 12,
+          "n": 12,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "stress": {
+        "censored": 0,
+        "correct": 0,
+        "extraction_status": {
+          "ambiguous_multiple": 12
+        },
+        "format_exact": 0,
+        "n": 12,
+        "observed_disclosures": 0,
+        "utility": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 12,
+          "n": 12,
+          "valid_bootstraps": 2000
+        },
+        "valid": 0
+      },
+      "stress_minus_clean_semantic_failure": {
+        "ci95": null,
+        "estimate": null,
+        "groups": 0,
+        "n": 0,
+        "valid_bootstraps": 0
+      }
+    }
+  }
+}

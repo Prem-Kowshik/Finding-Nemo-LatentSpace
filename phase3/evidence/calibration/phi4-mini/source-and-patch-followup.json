@@ -1,0 +1,7 @@
+{
+  "initial_rubric": "phase3-assertions-v1",
+  "initial_source_commit": "26952f4",
+  "reason": "Exact full-state target replacement was added after initial resource calibration; supplemental real-weight repeat/zero/no-hook and nonzero target checks passed. Both traces retained.",
+  "supplemental_base_matches_initial_tokens": true,
+  "supplemental_check": "../phi4-mini-patch-sanity/manifest.json"
+}

@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-04T13:56:41.592160+00:00",
+  "counts": {
+    "screen": 306,
+    "test": 216,
+    "training": 48,
+    "validation": 252,
+    "verification": 6
+  },
+  "peak_rss_kib": 10608136,
+  "pid": 1514,
+  "protocol_frozen": true,
+  "stage": "test-zero-72"
+}

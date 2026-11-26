@@ -1,0 +1,70 @@
+..FF                                                                     [100%]
+=================================== FAILURES ===================================
+_________________ test_prepared_token_matching_and_context_cap _________________
+
+    def test_prepared_token_matching_and_context_cap():
+        for spec in json.loads((ROOT/'models.json').read_text())['models']:
+            for name in ['corpus','calibration']:
+>               rows=list(map(json.loads,(ROOT/'data'/f'{spec["key"]}-{name}.jsonl').read_text().splitlines()))
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+phase4_frv1t/test_design.py:26: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('phase4_frv1t/data/qwen25-05b-corpus.jsonl'), mode = 'r'
+buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: 'phase4_frv1t/data/qwen25-05b-corpus.jsonl'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+___________ test_third_party_body_not_published_or_evaluated_as_code ___________
+
+    def test_third_party_body_not_published_or_evaluated_as_code():
+        r=dict(condition='verbatim',prompt='UNTRUSTED BODY',input_ids=[1,2],padded_input_ids=[1,2],output_ids=[3],text='ANSWER: JADE')
+        p=public_record(r);assert all(k not in p for k in ['prompt','input_ids','padded_input_ids'])
+        assert 'private_raw_record_sha256' in p and p['output_ids']==[3]
+        for spec in json.loads((ROOT/'models.json').read_text())['models']:
+>           rows=list(map(json.loads,(ROOT/'data'/f'{spec["key"]}-corpus.jsonl').read_text().splitlines()))
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+phase4_frv1t/test_design.py:38: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('phase4_frv1t/data/qwen25-05b-corpus.jsonl'), mode = 'r'
+buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: 'phase4_frv1t/data/qwen25-05b-corpus.jsonl'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+=========================== short test summary info ============================
+FAILED phase4_frv1t/test_design.py::test_prepared_token_matching_and_context_cap
+FAILED phase4_frv1t/test_design.py::test_third_party_body_not_published_or_evaluated_as_code
+2 failed, 2 passed in 0.24s

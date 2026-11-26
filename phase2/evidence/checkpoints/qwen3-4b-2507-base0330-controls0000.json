@@ -1,0 +1,11 @@
+{
+  "allocated_base_generation_seconds": 14725.61935710299,
+  "at": "2026-11-02T11:18:55.103854+00:00",
+  "base": 330,
+  "interventions": 0,
+  "model": "qwen3-4b-2507",
+  "note": "Consistent completed-batch prefix captured directly in Git index. Live inference files are not changed.",
+  "protocol_commit": "2cbe1f8f72ea5cef2b97c6e2e6a852defb5599d2",
+  "status": "base_running",
+  "wall_seconds": 14817.127816
+}

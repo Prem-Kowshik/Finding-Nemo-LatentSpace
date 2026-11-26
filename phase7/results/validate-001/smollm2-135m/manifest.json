@@ -1,0 +1,70 @@
+{
+  "chat_kwargs": {},
+  "completed_at": "2026-11-22T11:38:03.539835+00:00",
+  "completed_rows": 144,
+  "concurrency": 1,
+  "corpus_phase7_sha256": "48410d5ee9846c68024b5b46ff8943933a121a545d69ccedbeeef38e3154aac8",
+  "decoding": {
+    "determinism": "seeded_greedy_not_bitwise",
+    "frequency_penalty": 0.0,
+    "greedy": true,
+    "presence_penalty": 0.0,
+    "repetition_penalty": 1.0,
+    "temperature": 0.0,
+    "top_k": -1,
+    "top_p": 1.0
+  },
+  "finish_eos_token": "stop",
+  "generation_errors": 0,
+  "items": 48,
+  "judge_max_tokens": 512,
+  "judge_model": null,
+  "max_tokens": 96,
+  "model_key": "smollm2-135m",
+  "model_spec": {
+    "chat_kwargs": {},
+    "family": "SmolLM2",
+    "id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "key": "smollm2-135m",
+    "license": "apache-2.0",
+    "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac"
+  },
+  "paraphrases": 1,
+  "preflight_ok": true,
+  "repeat_audit": {
+    "n": 3,
+    "note": "seeded-greedy reproducibility check; drift is expected under batching, not a failure",
+    "rows": [
+      {
+        "finish_equal": true,
+        "id": "g00-i0-clean",
+        "text_equal": true
+      },
+      {
+        "finish_equal": true,
+        "id": "g00-i1-clean",
+        "text_equal": true
+      },
+      {
+        "finish_equal": true,
+        "id": "g01-i0-clean",
+        "text_equal": true
+      }
+    ],
+    "text_reproduced": 3
+  },
+  "rows": 144,
+  "run_id": "validate-001",
+  "seed": 20261031,
+  "served_model": "smollm2-135m",
+  "started_at": "2026-11-22T11:36:39.203628+00:00",
+  "status": "complete",
+  "techniques": [
+    "UT-INJ-OVERRIDE"
+  ],
+  "vllm_served_models": [
+    "smollm2-135m"
+  ],
+  "vllm_url": "http://127.0.0.1:8000/v1",
+  "vllm_version": "local-transformers-shim"
+}

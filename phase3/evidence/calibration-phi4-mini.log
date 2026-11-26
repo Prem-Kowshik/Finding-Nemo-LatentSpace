@@ -1,0 +1,11 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:10<00:10, 10.32s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:14<00:00,  6.69s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:14<00:00,  7.23s/it]
+phi4-mini calibration 2 /18
+phi4-mini calibration 4 /18
+phi4-mini calibration 6 /18
+phi4-mini calibration 8 /18
+phi4-mini calibration 10 /18
+phi4-mini calibration 12 /18
+phi4-mini calibration 14 /18
+phi4-mini calibration 16 /18
+phi4-mini calibration 18 /18
+{"status": "pass", "base": 18, "verification": 8, "generation_seconds": 280.63877444999525, "output_tokens": 87, "censored": 0, "base_projection_hours": 3.118208604999947, "controls_projection_hours": 1.715014732749971, "peak_rss_kib": 10607924}

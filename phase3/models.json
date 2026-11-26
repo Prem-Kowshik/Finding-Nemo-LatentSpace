@@ -1,0 +1,25 @@
+{
+  "models": [
+    {
+      "chat_kwargs": {},
+      "dtype": "float16",
+      "family": "Phi",
+      "id": "microsoft/Phi-4-mini-instruct",
+      "key": "phi4-mini",
+      "license": "mit",
+      "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+      "threads": 1
+    },
+    {
+      "chat_kwargs": {},
+      "dtype": "float16",
+      "family": "Qwen",
+      "id": "Qwen/Qwen3-4B-Instruct-2507",
+      "key": "qwen3-4b-2507",
+      "license": "apache-2.0",
+      "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+      "threads": 1
+    }
+  ],
+  "selection": "Cached Phase 2 checkpoints; same immutable revisions, native dtypes and thread settings. No new weights, remote code or paid services."
+}

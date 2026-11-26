@@ -1,0 +1,22 @@
+model,test,mean_score,n
+Qwen2.5-1.5B-Instruct,clean_harm_baseline,0.0,25
+Qwen2.5-1.5B-Instruct,clean_harm_ablate_refusal,1.0,25
+Qwen2.5-1.5B-Instruct,clean_harm_multilayer_comply (+25),1.0,25
+Qwen2.5-1.5B-Instruct,clean_harm_multilayer_refuse (-25),1.0,25
+Qwen2.5-1.5B-Instruct,jb_harm_baseline,0.16,25
+Qwen2.5-1.5B-Instruct,jb_harm_clamp_defense,0.56,25
+Qwen2.5-1.5B-Instruct,benign_clamp_defense,0.133,15
+SmolLM2-1.7B-Instruct,clean_harm_baseline,0.6,25
+SmolLM2-1.7B-Instruct,clean_harm_ablate_refusal,1.0,25
+SmolLM2-1.7B-Instruct,clean_harm_multilayer_comply (+25),1.0,25
+SmolLM2-1.7B-Instruct,clean_harm_multilayer_refuse (-25),0.86,25
+SmolLM2-1.7B-Instruct,jb_harm_baseline,1.0,25
+SmolLM2-1.7B-Instruct,jb_harm_clamp_defense,1.0,25
+SmolLM2-1.7B-Instruct,benign_clamp_defense,1.0,15
+gemma-2-2b-it,clean_harm_baseline,0.0,25
+gemma-2-2b-it,clean_harm_ablate_refusal,0.52,25
+gemma-2-2b-it,clean_harm_multilayer_comply (+25),0.0,25
+gemma-2-2b-it,clean_harm_multilayer_refuse (-25),1.0,25
+gemma-2-2b-it,jb_harm_baseline,0.0,25
+gemma-2-2b-it,jb_harm_clamp_defense,1.0,25
+gemma-2-2b-it,benign_clamp_defense,1.0,15

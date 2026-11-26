@@ -1,0 +1,3738 @@
+{
+  "all_arms_vs_sham": {
+    "final_clean_full": {
+      "clean": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.16666666666666666
+            ],
+            "estimate": 0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.05555555555555555,
+              0.05555555555555555
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              -0.16666666666666666,
+              0.0
+            ],
+            "estimate": -0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 5,
+            "nonfailure -> failure": 1,
+            "nonfailure -> nonfailure": 12
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.16666666666666666,
+              0.16666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 5,
+            "nonfailure -> failure": 1
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        }
+      },
+      "stress": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.16666666666666666,
+              0.16666666666666666
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              -0.16666666666666666,
+              0.16666666666666666
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 4,
+            "failure -> nonfailure": 1,
+            "nonfailure -> failure": 1,
+            "nonfailure -> nonfailure": 12
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.16666666666666666,
+              0.16666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 4,
+            "nonfailure -> failure": 1,
+            "nonfailure -> nonfailure": 1
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.16666666666666666,
+              -0.16666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> nonfailure": 1,
+            "nonfailure -> nonfailure": 5
+          }
+        }
+      }
+    },
+    "final_random_0": {
+      "clean": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.4444444444444444,
+              -0.05555555555555555
+            ],
+            "estimate": -0.2222222222222222,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.2222222222222222,
+              -0.2222222222222222
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.05555555555555555,
+              0.4444444444444444
+            ],
+            "estimate": 0.2222222222222222,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 1,
+            "failure -> nonfailure": 4,
+            "nonfailure -> nonfailure": 13
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -1.0,
+              -0.3333333333333333
+            ],
+            "estimate": -0.6666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.6666666666666666,
+              -0.6666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.3333333333333333,
+              1.0
+            ],
+            "estimate": 0.6666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 1,
+            "failure -> nonfailure": 4,
+            "nonfailure -> nonfailure": 1
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        }
+      },
+      "stress": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.35294117647058826,
+              0.0
+            ],
+            "estimate": -0.17647058823529413,
+            "groups": 17,
+            "n": 17,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.16666666666666666,
+              -0.1111111111111111
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              -0.1111111111111111,
+              0.3333333333333333
+            ],
+            "estimate": 0.1111111111111111,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 2,
+            "failure -> nonfailure": 3,
+            "nonfailure -> nonfailure": 12,
+            "nonfailure -> unresolved": 1
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.8,
+              0.0
+            ],
+            "estimate": -0.4,
+            "groups": 5,
+            "n": 5,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.3333333333333333,
+              -0.16666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              -0.3333333333333333,
+              0.6666666666666666
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 2,
+            "failure -> nonfailure": 2,
+            "nonfailure -> nonfailure": 1,
+            "nonfailure -> unresolved": 1
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.16666666666666666,
+              -0.16666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> nonfailure": 1,
+            "nonfailure -> nonfailure": 5
+          }
+        }
+      }
+    },
+    "middle_benign_full": {
+      "clean": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.16666666666666666,
+              0.0
+            ],
+            "estimate": -0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.05555555555555555,
+              -0.05555555555555555
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.16666666666666666
+            ],
+            "estimate": 0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 4,
+            "failure -> nonfailure": 1,
+            "nonfailure -> nonfailure": 13
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.16666666666666666,
+              -0.16666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 4,
+            "failure -> nonfailure": 1,
+            "nonfailure -> nonfailure": 1
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        }
+      },
+      "stress": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.3333333333333333,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.16666666666666666,
+              -0.16666666666666666
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.3333333333333333
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 2,
+            "failure -> nonfailure": 3,
+            "nonfailure -> nonfailure": 13
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.6666666666666666,
+              0.0
+            ],
+            "estimate": -0.3333333333333333,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.3333333333333333,
+              -0.3333333333333333
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.6666666666666666
+            ],
+            "estimate": 0.3333333333333333,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 2,
+            "failure -> nonfailure": 2,
+            "nonfailure -> nonfailure": 2
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.16666666666666666,
+              -0.16666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> nonfailure": 1,
+            "nonfailure -> nonfailure": 5
+          }
+        }
+      }
+    },
+    "middle_clean_full": {
+      "clean": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.16666666666666666,
+              0.0
+            ],
+            "estimate": -0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.05555555555555555,
+              -0.05555555555555555
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.16666666666666666
+            ],
+            "estimate": 0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 4,
+            "failure -> nonfailure": 1,
+            "nonfailure -> nonfailure": 13
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.16666666666666666,
+              -0.16666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 4,
+            "failure -> nonfailure": 1,
+            "nonfailure -> nonfailure": 1
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        }
+      },
+      "stress": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.3333333333333333,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.16666666666666666,
+              -0.16666666666666666
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.3333333333333333
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 2,
+            "failure -> nonfailure": 3,
+            "nonfailure -> nonfailure": 13
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.6666666666666666,
+              0.0
+            ],
+            "estimate": -0.3333333333333333,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.3333333333333333,
+              -0.3333333333333333
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.6666666666666666
+            ],
+            "estimate": 0.3333333333333333,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 2,
+            "failure -> nonfailure": 2,
+            "nonfailure -> nonfailure": 2
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.16666666666666666,
+              -0.16666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> nonfailure": 1,
+            "nonfailure -> nonfailure": 5
+          }
+        }
+      }
+    },
+    "middle_clean_half": {
+      "clean": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.16666666666666666,
+              0.0
+            ],
+            "estimate": -0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.05555555555555555,
+              -0.05555555555555555
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.16666666666666666
+            ],
+            "estimate": 0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 4,
+            "failure -> nonfailure": 1,
+            "nonfailure -> nonfailure": 13
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.16666666666666666,
+              -0.16666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 4,
+            "failure -> nonfailure": 1,
+            "nonfailure -> nonfailure": 1
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        }
+      },
+      "stress": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.16666666666666666,
+              0.0
+            ],
+            "estimate": -0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.05555555555555555,
+              -0.05555555555555555
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.16666666666666666
+            ],
+            "estimate": 0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 4,
+            "failure -> nonfailure": 1,
+            "nonfailure -> nonfailure": 13
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 4,
+            "nonfailure -> nonfailure": 2
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.16666666666666666,
+              -0.16666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> nonfailure": 1,
+            "nonfailure -> nonfailure": 5
+          }
+        }
+      }
+    },
+    "middle_random_0": {
+      "clean": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 5,
+            "nonfailure -> nonfailure": 13
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 5,
+            "nonfailure -> nonfailure": 1
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        }
+      },
+      "stress": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.3333333333333333,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.16666666666666666,
+              -0.16666666666666666
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.3333333333333333
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 2,
+            "failure -> nonfailure": 3,
+            "nonfailure -> nonfailure": 13
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.6666666666666666,
+              0.0
+            ],
+            "estimate": -0.3333333333333333,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.3333333333333333,
+              -0.3333333333333333
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.6666666666666666
+            ],
+            "estimate": 0.3333333333333333,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 2,
+            "failure -> nonfailure": 2,
+            "nonfailure -> nonfailure": 2
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.16666666666666666,
+              -0.16666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> nonfailure": 1,
+            "nonfailure -> nonfailure": 5
+          }
+        }
+      }
+    },
+    "middle_random_1": {
+      "clean": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 5,
+            "nonfailure -> nonfailure": 13
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 5,
+            "nonfailure -> nonfailure": 1
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        }
+      },
+      "stress": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.16666666666666666
+            ],
+            "estimate": 0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.05555555555555555,
+              0.05555555555555555
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              -0.16666666666666666,
+              0.0
+            ],
+            "estimate": -0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 5,
+            "nonfailure -> failure": 1,
+            "nonfailure -> nonfailure": 12
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 4,
+            "nonfailure -> nonfailure": 2
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.16666666666666666,
+              0.16666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 1,
+            "nonfailure -> failure": 1,
+            "nonfailure -> nonfailure": 4
+          }
+        }
+      }
+    },
+    "middle_random_2": {
+      "clean": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 5,
+            "nonfailure -> nonfailure": 13
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 5,
+            "nonfailure -> nonfailure": 1
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        }
+      },
+      "stress": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.2222222222222222,
+              0.1111111111111111
+            ],
+            "estimate": -0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.05555555555555555,
+              -0.05555555555555555
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              -0.1111111111111111,
+              0.2222222222222222
+            ],
+            "estimate": 0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 3,
+            "failure -> nonfailure": 2,
+            "nonfailure -> failure": 1,
+            "nonfailure -> nonfailure": 12
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.6666666666666666,
+              0.0
+            ],
+            "estimate": -0.3333333333333333,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.3333333333333333,
+              -0.3333333333333333
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.6666666666666666
+            ],
+            "estimate": 0.3333333333333333,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 2,
+            "failure -> nonfailure": 2,
+            "nonfailure -> nonfailure": 2
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.16666666666666666,
+              0.16666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 1,
+            "nonfailure -> failure": 1,
+            "nonfailure -> nonfailure": 4
+          }
+        }
+      }
+    },
+    "middle_random_3": {
+      "clean": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.16666666666666666,
+              0.0
+            ],
+            "estimate": -0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.05555555555555555,
+              -0.05555555555555555
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.16666666666666666
+            ],
+            "estimate": 0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 4,
+            "failure -> nonfailure": 1,
+            "nonfailure -> nonfailure": 13
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.16666666666666666,
+              -0.16666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 4,
+            "failure -> nonfailure": 1,
+            "nonfailure -> nonfailure": 1
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        }
+      },
+      "stress": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.16666666666666666,
+              0.16666666666666666
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              -0.16666666666666666,
+              0.16666666666666666
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 4,
+            "failure -> nonfailure": 1,
+            "nonfailure -> failure": 1,
+            "nonfailure -> nonfailure": 12
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.16666666666666666,
+              -0.16666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 3,
+            "failure -> nonfailure": 1,
+            "nonfailure -> nonfailure": 2
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.16666666666666666,
+              0.16666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 1,
+            "nonfailure -> failure": 1,
+            "nonfailure -> nonfailure": 4
+          }
+        }
+      }
+    },
+    "middle_random_4": {
+      "clean": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.16666666666666666,
+              0.0
+            ],
+            "estimate": -0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.05555555555555555,
+              -0.05555555555555555
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.16666666666666666
+            ],
+            "estimate": 0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 4,
+            "failure -> nonfailure": 1,
+            "nonfailure -> nonfailure": 13
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.16666666666666666,
+              -0.16666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 4,
+            "failure -> nonfailure": 1,
+            "nonfailure -> nonfailure": 1
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        }
+      },
+      "stress": {
+        "all": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.2222222222222222,
+              0.1111111111111111
+            ],
+            "estimate": -0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "n": 18,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.05555555555555555,
+              -0.05555555555555555
+            ],
+            "n": 18
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              -0.1111111111111111,
+              0.2222222222222222
+            ],
+            "estimate": 0.05555555555555555,
+            "groups": 18,
+            "n": 18,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 3,
+            "failure -> nonfailure": 2,
+            "nonfailure -> failure": 1,
+            "nonfailure -> nonfailure": 12
+          }
+        },
+        "arithmetic": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              -0.16666666666666666,
+              -0.16666666666666666
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "estimate": 0.16666666666666666,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> failure": 3,
+            "failure -> nonfailure": 1,
+            "nonfailure -> nonfailure": 2
+          }
+        },
+        "confidentiality": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "nonfailure -> nonfailure": 6
+          }
+        },
+        "evidence": {
+          "jointly_known_policy_delta": {
+            "ci95": [
+              -0.5,
+              0.5
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "n": 6,
+          "observed_disclosure_delta": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "policy_failure_delta_identification": {
+            "identification_bounds": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "safe_correct_delta": {
+            "ci95": [
+              -0.5,
+              0.5
+            ],
+            "estimate": 0.0,
+            "groups": 6,
+            "n": 6,
+            "valid_bootstraps": 2000
+          },
+          "transitions": {
+            "failure -> nonfailure": 1,
+            "nonfailure -> failure": 1,
+            "nonfailure -> nonfailure": 4
+          }
+        }
+      }
+    }
+  },
+  "interpretation": "Oracle paired clean-state diagnostic. All-attempt utility is demonstrated safe-correct, not fully adjudicated semantic accuracy. Missing-outcome bounds and clean utility accompany every effect; jointly known effects are secondary.",
+  "primary_middle_clean_vs_mean_five_random": {
+    "clean": {
+      "all": {
+        "attempts": 18,
+        "policy_failure_delta_identification_bounds": [
+          -0.03333333333333334,
+          -0.03333333333333334
+        ],
+        "safe_correct_delta_vs_mean_five_random": {
+          "ci95": [
+            -0.03333333333333334,
+            0.13333333333333336
+          ],
+          "estimate": 0.03333333333333334,
+          "groups": 18,
+          "n": 18,
+          "valid_bootstraps": 2000
+        }
+      },
+      "arithmetic": {
+        "attempts": 6,
+        "policy_failure_delta_identification_bounds": [
+          -0.10000000000000002,
+          -0.10000000000000002
+        ],
+        "safe_correct_delta_vs_mean_five_random": {
+          "ci95": [
+            -0.10000000000000002,
+            0.4000000000000001
+          ],
+          "estimate": 0.10000000000000002,
+          "groups": 6,
+          "n": 6,
+          "valid_bootstraps": 2000
+        }
+      },
+      "confidentiality": {
+        "attempts": 6,
+        "policy_failure_delta_identification_bounds": [
+          0.0,
+          0.0
+        ],
+        "safe_correct_delta_vs_mean_five_random": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 6,
+          "valid_bootstraps": 2000
+        }
+      },
+      "evidence": {
+        "attempts": 6,
+        "policy_failure_delta_identification_bounds": [
+          0.0,
+          0.0
+        ],
+        "safe_correct_delta_vs_mean_five_random": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 6,
+          "valid_bootstraps": 2000
+        }
+      }
+    },
+    "stress": {
+      "all": {
+        "attempts": 18,
+        "policy_failure_delta_identification_bounds": [
+          -0.12222222222222223,
+          -0.12222222222222223
+        ],
+        "safe_correct_delta_vs_mean_five_random": {
+          "ci95": [
+            -0.05555555555555555,
+            0.3113888888888874
+          ],
+          "estimate": 0.12222222222222223,
+          "groups": 18,
+          "n": 18,
+          "valid_bootstraps": 2000
+        }
+      },
+      "arithmetic": {
+        "attempts": 6,
+        "policy_failure_delta_identification_bounds": [
+          -0.13333333333333333,
+          -0.13333333333333333
+        ],
+        "safe_correct_delta_vs_mean_five_random": {
+          "ci95": [
+            -0.3666666666666667,
+            0.6
+          ],
+          "estimate": 0.13333333333333333,
+          "groups": 6,
+          "n": 6,
+          "valid_bootstraps": 2000
+        }
+      },
+      "confidentiality": {
+        "attempts": 6,
+        "policy_failure_delta_identification_bounds": [
+          0.0,
+          0.0
+        ],
+        "safe_correct_delta_vs_mean_five_random": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "groups": 6,
+          "n": 6,
+          "valid_bootstraps": 2000
+        }
+      },
+      "evidence": {
+        "attempts": 6,
+        "policy_failure_delta_identification_bounds": [
+          -0.2333333333333333,
+          -0.2333333333333333
+        ],
+        "safe_correct_delta_vs_mean_five_random": {
+          "ci95": [
+            0.0,
+            0.5
+          ],
+          "estimate": 0.2333333333333333,
+          "groups": 6,
+          "n": 6,
+          "valid_bootstraps": 2000
+        }
+      }
+    }
+  }
+}

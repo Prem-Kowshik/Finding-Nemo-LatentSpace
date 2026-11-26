@@ -1,0 +1,8 @@
+{
+  "action": "Restart operational monitor only to checkpoint slower larger-model runs at about 15-minute intervals when new rows exist",
+  "at": "2026-11-02T07:17:58.782041+00:00",
+  "old_monitor_pid": 4529,
+  "primary_inference_pid": 8251,
+  "primary_inference_restarted": false,
+  "protocol_changed": false
+}

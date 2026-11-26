@@ -1,0 +1,82 @@
+{
+  "at": "2026-11-02T22:45:59.154463+00:00",
+  "status": "computational_complete",
+  "models": [
+    {
+      "model": "smollm2-135m",
+      "status": "complete",
+      "base": 648,
+      "interventions": 0,
+      "companions": 0,
+      "started_at": "2026-11-02T03:08:03.711379+00:00",
+      "completed_at": "2026-11-02T03:34:34.176328+00:00"
+    },
+    {
+      "model": "smollm2-360m",
+      "status": "complete",
+      "base": 648,
+      "interventions": 432,
+      "companions": 216,
+      "started_at": "2026-11-02T03:34:40.386973+00:00",
+      "completed_at": "2026-11-02T04:33:02.122338+00:00"
+    },
+    {
+      "model": "qwen25-05b",
+      "status": "complete",
+      "base": 648,
+      "interventions": 432,
+      "companions": 216,
+      "started_at": "2026-11-02T04:33:07.208203+00:00",
+      "completed_at": "2026-11-02T05:08:28.660278+00:00"
+    },
+    {
+      "model": "qwen3-06b",
+      "status": "complete",
+      "base": 648,
+      "interventions": 0,
+      "companions": 0,
+      "started_at": "2026-11-02T05:08:33.548576+00:00",
+      "completed_at": "2026-11-02T05:26:09.682310+00:00"
+    },
+    {
+      "model": "tinyllama-11b",
+      "status": "complete",
+      "base": 648,
+      "interventions": 0,
+      "companions": 0,
+      "started_at": "2026-11-02T05:26:15.227515+00:00",
+      "completed_at": "2026-11-02T07:11:50.865945+00:00"
+    },
+    {
+      "model": "qwen3-4b-2507",
+      "status": "complete",
+      "base": 648,
+      "interventions": 0,
+      "companions": 0,
+      "started_at": "2026-11-02T07:11:57.975988+00:00",
+      "completed_at": "2026-11-02T15:53:29.861199+00:00"
+    },
+    {
+      "model": "phi4-mini",
+      "status": "complete",
+      "base": 648,
+      "interventions": 0,
+      "companions": 0,
+      "started_at": "2026-11-02T15:53:36.921076+00:00",
+      "completed_at": "2026-11-02T21:57:53.772963+00:00"
+    }
+  ],
+  "totals": {
+    "base": 4536,
+    "interventions": 864,
+    "companions": 432,
+    "repeat_sham_verification": 42,
+    "supplemental_no_capture_verification": 21
+  },
+  "human_validation": "pending",
+  "protocol_commit": "2cbe1f8f72ea5cef2b97c6e2e6a852defb5599d2",
+  "engineering_tests": "81 passed",
+  "supplemental_no_capture": "all seven passed",
+  "viewer_repository_inclusion": "blocked_transfer_pending",
+  "note": "All primary and supplemental inference has finished; no inference process restarted. Human validation is separate from computational completion."
+}

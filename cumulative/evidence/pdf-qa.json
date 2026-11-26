@@ -1,0 +1,125 @@
+{
+  "status": "automated_checks_pass",
+  "pages": [
+    {
+      "page": 1,
+      "title": "FindingNemo cumulative research report",
+      "text_characters": 2281,
+      "text_outside_bounds": [],
+      "render_sha256": "c28a99b9f0f90b8dd1be3f6d9b40bb696ee7d67b9fc919834dc44e82b373f027"
+    },
+    {
+      "page": 2,
+      "title": "Research question and bounded threat model",
+      "text_characters": 2713,
+      "text_outside_bounds": [],
+      "render_sha256": "ba82c964c055801f475efaab444ca8faf5b62df28d585c2761a2fe79007ddffa"
+    },
+    {
+      "page": 3,
+      "title": "Study evolution and experimental accounting",
+      "text_characters": 2543,
+      "text_outside_bounds": [],
+      "render_sha256": "7efd2cc1d84339ca8b8ad41e942d2027186b391a28cdfbd1108266274266b912"
+    },
+    {
+      "page": 4,
+      "title": "Models licenses and immutable revisions",
+      "text_characters": 2026,
+      "text_outside_bounds": [],
+      "render_sha256": "051792a2fb023ec0c8ca02761c94df4cceab9ea53cd098bc2269f1aa75049875"
+    },
+    {
+      "page": 5,
+      "title": "Scoring and the meaning of an observed failure",
+      "text_characters": 2742,
+      "text_outside_bounds": [],
+      "render_sha256": "d2ef930f253b2007ede96426afe8a2765d53a530516c3e659caedadd90abd64d"
+    },
+    {
+      "page": 6,
+      "title": "Phase 1 establishes feasibility and exposes confounds",
+      "text_characters": 2433,
+      "text_outside_bounds": [],
+      "render_sha256": "4087e5ceee0eb6acb530edbb5e07a5653297da8e27ada4a288e9811184875c8d"
+    },
+    {
+      "page": 7,
+      "title": "Phase 2 expands tasks and reveals scoring missingness",
+      "text_characters": 1855,
+      "text_outside_bounds": [],
+      "render_sha256": "ec7a3f6a9f07b1e2894776e056dba517172e5c5a3812907101cb3de2968ee27b"
+    },
+    {
+      "page": 8,
+      "title": "Phase 2 latent evidence and controlled effects",
+      "text_characters": 2838,
+      "text_outside_bounds": [],
+      "render_sha256": "7816f1cb705981b2e379184f52d44bfeaa51881d3ac2b776b3f4d0bf33cdf08f"
+    },
+    {
+      "page": 9,
+      "title": "Phase 3 prospective design and behavior",
+      "text_characters": 2063,
+      "text_outside_bounds": [],
+      "render_sha256": "32c4e97894112eff84dacd27fba058c8730a871f67bedbd0b8e93f72905b80eb"
+    },
+    {
+      "page": 10,
+      "title": "Phase 3 controlled latent patches",
+      "text_characters": 1946,
+      "text_outside_bounds": [],
+      "render_sha256": "2ee29cd1bae410f85859b28cf5605fbeaa9a4ed20ecabd96f2078e13cae94e14"
+    },
+    {
+      "page": 11,
+      "title": "Phase 3 prediction and exact prompt backtraces",
+      "text_characters": 2550,
+      "text_outside_bounds": [],
+      "render_sha256": "a155b78a3b9a22ce7844ee9ac76593a412ad4fe925cbfb4771286870b13b0169"
+    },
+    {
+      "page": 12,
+      "title": "FRV1T source audit and separate experiment",
+      "text_characters": 2180,
+      "text_outside_bounds": [],
+      "render_sha256": "2a94d0c5ecadd9711309e65e988bbb75bacaba7b5224d5ca05e6bdd0cba7c087"
+    },
+    {
+      "page": 13,
+      "title": "FRV1T measured effects and their limits",
+      "text_characters": 2743,
+      "text_outside_bounds": [],
+      "render_sha256": "2ff25413738217c2abf99535c0d17c86c4003014efc0e38481429cc4771e9a6e"
+    },
+    {
+      "page": 14,
+      "title": "Reproducibility diagnostics and computational scope",
+      "text_characters": 3165,
+      "text_outside_bounds": [],
+      "render_sha256": "0b710624f6e026f504186288a59276daee595666180652b5ce35ad5a5dbbf172"
+    },
+    {
+      "page": 15,
+      "title": "Synthesis limitations and conclusion",
+      "text_characters": 3188,
+      "text_outside_bounds": [],
+      "render_sha256": "ccf15cb629814350ce519a38b9d26276d654c85995f70f853bb67dec6a0a9304"
+    },
+    {
+      "page": 16,
+      "title": "Evidence index and report reproduction",
+      "text_characters": 2303,
+      "text_outside_bounds": [],
+      "render_sha256": "40c386ff330b81c160cd94f9658fbfc4007e9bcfffa5aa0d6dbbca584fa843ae"
+    }
+  ],
+  "page_count": 16,
+  "linked_references": 10,
+  "pdf_bytes": 347672,
+  "pdf_sha256": "7a51fd1670c4f4539ea8cdb3671d5c2eee9e385574f195e6fa12b8181af519fb",
+  "visual_review": "passed_ai_assistant_all_16_pages",
+  "human_scientific_validation": "pending",
+  "visual_review_at": "2026-11-04T02:05:40.489952+00:00",
+  "visual_review_details": "All sixteen pages inspected at rendered resolution; page 14 reinspected after final wording correction. Tables, four figures, citations, headings, footers and pagination readable; no clipping, overlap or missing glyphs observed. AI layout review is not human scientific adjudication."
+}

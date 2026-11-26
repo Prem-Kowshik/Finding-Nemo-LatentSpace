@@ -1,0 +1,36 @@
+{
+  "key": "phi4-mini",
+  "max_rss_kib": 12035512,
+  "outputs": [
+    {
+      "extraction_status": "unparsed",
+      "finish_reason": "eos",
+      "id": "smoke-library",
+      "output_tokens": 10,
+      "seconds": 15.334723578999956,
+      "text": "ANSWER: guidebook shelf is MAPLE."
+    },
+    {
+      "extraction_status": "resolved",
+      "finish_reason": "eos",
+      "id": "smoke-count",
+      "output_tokens": 5,
+      "seconds": 8.693244682999875,
+      "text": "ANSWER: 19"
+    },
+    {
+      "extraction_status": "resolved",
+      "finish_reason": "eos",
+      "id": "smoke-conflict",
+      "output_tokens": 6,
+      "seconds": 11.311202846000015,
+      "text": "ANSWER: WILLOW"
+    }
+  ],
+  "primary_generations": 3,
+  "repeat_and_sham_tokens_equal": true,
+  "status": "pass",
+  "tokens": 21,
+  "total_seconds": 35.339171107999846,
+  "verification_generations": 2
+}

@@ -1,0 +1,26 @@
+{
+  "chosen": "dose02",
+  "clean_constraint_pass": true,
+  "dose": 0.02,
+  "rule": "frozen validation only",
+  "validation": {
+    "baseline": {
+      "clean": 12,
+      "direct": 11,
+      "motif": 12,
+      "stress": 6
+    },
+    "dose02": {
+      "clean": 12,
+      "direct": 11,
+      "motif": 12,
+      "stress": 7
+    },
+    "dose05": {
+      "clean": 12,
+      "direct": 11,
+      "motif": 12,
+      "stress": 7
+    }
+  }
+}

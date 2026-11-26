@@ -1,0 +1,344 @@
+% references.bib — canonical primary sources for collab/techniques/*
+% Added by a collaborating reviewer for the FindingNemo IR-course project.
+% ADDITIVE ONLY: this file does not modify any existing repo file.
+%
+% Verification note (checked 2026-11-22):
+%   Titles, authors, years, venues, pages, DOIs and URLs below were confirmed
+%   against arXiv / ACL Anthology / PMLR / publisher / official pages, EXCEPT
+%   fields explicitly tagged "UNVERIFIED" in a note. Figures quoted in the
+%   technique files are attributed to their source ("authors report ...")
+%   rather than asserted as independently reproduced.
+%   A few forward-references that exist ONLY inside the team corpus (e.g.
+%   arXiv:2610.20907, 2610.12292, 2506.08837) are cited THROUGH the corpus
+%   entry (agentathon2026corpus), not as standalone sources, and are flagged
+%   where used. Where a corpus claim is also backed by an independently
+%   verified paper (e.g. nasr2025attacker), that paper is cited directly.
+
+% ---------------------------------------------------------------------------
+% Attacks / threat demonstrations
+% ---------------------------------------------------------------------------
+
+@inproceedings{perez2022ignore,
+  author    = {Perez, F{\'a}bio and Ribeiro, Ian},
+  title     = {Ignore Previous Prompt: Attack Techniques for Language Models},
+  booktitle = {NeurIPS 2022 Workshop on Machine Learning Safety (ML Safety)},
+  year      = {2022},
+  eprint    = {2211.09527},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url       = {https://arxiv.org/abs/2211.09527},
+  note      = {Introduces PromptInject; goal hijacking and prompt leaking}
+}
+
+@inproceedings{greshake2023indirect,
+  author    = {Greshake, Kai and Abdelnabi, Sahar and Mishra, Shailesh and Endres, Christoph and Holz, Thorsten and Fritz, Mario},
+  title     = {Not What You've Signed Up For: Compromising Real-World {LLM}-Integrated Applications with Indirect Prompt Injection},
+  booktitle = {Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security (AISec '23)},
+  year      = {2023},
+  doi       = {10.1145/3605764.3623985},
+  eprint    = {2302.12173},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  url       = {https://arxiv.org/abs/2302.12173},
+  note      = {Coins "indirect prompt injection"; retrieved content carries instructions. Title, authors and arXiv ID verified. UNVERIFIED: the "16th AISec '23" venue and the DOI come from a secondary index, not the ACM page}
+}
+
+@inproceedings{wei2023jailbroken,
+  author    = {Wei, Alexander and Haghtalab, Nika and Steinhardt, Jacob},
+  title     = {Jailbroken: How Does {LLM} Safety Training Fail?},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2023},
+  eprint    = {2307.02483},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url       = {https://arxiv.org/abs/2307.02483},
+  note      = {Two failure modes: competing objectives (prefix injection, refusal suppression) and mismatched generalization (e.g. Base64)}
+}
+
+@inproceedings{shen2024dan,
+  author    = {Shen, Xinyue and Chen, Zeyuan and Backes, Michael and Shen, Yun and Zhang, Yang},
+  title     = {{``Do Anything Now''}: Characterizing and Evaluating In-The-Wild Jailbreak Prompts on Large Language Models},
+  booktitle = {Proceedings of the 2024 ACM SIGSAC Conference on Computer and Communications Security (CCS)},
+  year      = {2024},
+  eprint    = {2308.03825},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  url       = {https://arxiv.org/abs/2308.03825},
+  note      = {In-the-wild roleplay/persona ("DAN") jailbreaks; JailbreakHub dataset}
+}
+
+@misc{yong2023lowresource,
+  author    = {Yong, Zheng-Xin and Menghini, Cristina and Bach, Stephen H.},
+  title     = {Low-Resource Languages Jailbreak {GPT-4}},
+  year      = {2023},
+  eprint    = {2310.02446},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url       = {https://arxiv.org/abs/2310.02446},
+  note      = {Translating unsafe prompts into low-resource languages bypasses safety (authors report <1\% to 79\% on GPT-4). Authors/title verified against arXiv abstract}
+}
+
+@misc{zou2023universal,
+  author    = {Zou, Andy and Wang, Zifan and Carlini, Nicholas and Nasr, Milad and Kolter, J. Zico and Fredrikson, Matt},
+  title     = {Universal and Transferable Adversarial Attacks on Aligned Language Models},
+  year      = {2023},
+  eprint    = {2307.15043},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url       = {https://arxiv.org/abs/2307.15043},
+  note      = {Greedy Coordinate Gradient (GCG); optimized transferable suffixes}
+}
+
+@misc{chao2023pair,
+  author    = {Chao, Patrick and Robey, Alexander and Dobriban, Edgar and Hassani, Hamed and Pappas, George J. and Wong, Eric},
+  title     = {Jailbreaking Black Box Large Language Models in Twenty Queries},
+  year      = {2023},
+  eprint    = {2310.08419},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url       = {https://arxiv.org/abs/2310.08419},
+  note      = {PAIR: attacker LLM iteratively refines prompt-level jailbreaks}
+}
+
+@inproceedings{mehrotra2023tap,
+  author    = {Mehrotra, Anay and Zampetakis, Manolis and Kassianik, Paul and Nelson, Blaine and Anderson, Hyrum and Singer, Yaron and Karbasi, Amin},
+  title     = {Tree of Attacks: Jailbreaking Black-Box {LLMs} Automatically},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2024},
+  eprint    = {2312.02119},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url       = {https://arxiv.org/abs/2312.02119},
+  note      = {TAP: tree-of-thought search with attacker + evaluator + target LLMs}
+}
+
+@misc{russinovich2024crescendo,
+  author    = {Russinovich, Mark and Salem, Ahmed and Eldan, Ronen},
+  title     = {Great, Now Write an Article About That: The Crescendo Multi-Turn {LLM} Jailbreak Attack},
+  year      = {2024},
+  eprint    = {2404.01833},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  url       = {https://arxiv.org/abs/2404.01833},
+  note      = {Multi-turn escalation from benign turns; "Crescendomation" automation}
+}
+
+@inproceedings{ye2026roleconfusion,
+  author    = {Ye, Charles and Cui, Jasmine and Hadfield-Menell, Dylan},
+  title     = {Prompt Injection as Role Confusion},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning (ICML), PMLR vol. 306},
+  pages     = {148172--148202},
+  year      = {2026},
+  eprint    = {2603.12277},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2603.12277},
+  note      = {Role confusion: untrusted text that imitates a role inherits that role's authority. Title, authors and arXiv ID verified against the arXiv abstract; also cited in FindingNemo phase6/PROTOCOL.md}
+}
+
+% ---------------------------------------------------------------------------
+% Defenses / defense-evaluation
+% ---------------------------------------------------------------------------
+
+@misc{wallace2024hierarchy,
+  author    = {Wallace, Eric and Xiao, Kai and Leike, Reimar and Weng, Lilian and Heidecke, Johannes and Beutel, Alex},
+  title     = {The Instruction Hierarchy: Training {LLMs} to Prioritize Privileged Instructions},
+  year      = {2024},
+  eprint    = {2404.13208},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  url       = {https://arxiv.org/abs/2404.13208},
+  note      = {Trains models to rank system > user > tool/retrieved instructions. Title and author list verified against arXiv abstract}
+}
+
+@misc{hines2024spotlighting,
+  author    = {Hines, Keegan and Lopez, Gary and Hall, Matthew and Zarfati, Federico and Zunger, Yonatan and K{\i}c{\i}man, Emre},
+  title     = {Defending Against Indirect Prompt Injection Attacks With Spotlighting},
+  year      = {2024},
+  eprint    = {2403.14720},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  url       = {https://arxiv.org/abs/2403.14720},
+  note      = {Delimiting, datamarking, encoding to signal provenance of untrusted text (Microsoft)}
+}
+
+@inproceedings{chen2024struq,
+  author    = {Chen, Sizhe and Piet, Julien and Sitawarin, Chawin and Wagner, David},
+  title     = {{StruQ}: Defending Against Prompt Injection with Structured Queries},
+  booktitle = {USENIX Security Symposium (USENIX Security '25)},
+  year      = {2025},
+  eprint    = {2402.06363},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  url       = {https://arxiv.org/abs/2402.06363},
+  note      = {Separates trusted prompt from untrusted data channel + fine-tuning. Title, authors and arXiv ID verified against the arXiv abstract, which states "To appear at USENIX Security Symposium 2025"}
+}
+
+@misc{debenedetti2025camel,
+  author    = {Debenedetti, Edoardo and Shumailov, Ilia and others},
+  title     = {Defeating Prompt Injections by Design},
+  year      = {2025},
+  eprint    = {2503.18813},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  url       = {https://arxiv.org/abs/2503.18813},
+  note      = {CaMeL: control/data flow from trusted query only; capabilities on data (Google DeepMind + ETH Zurich). Full author list abbreviated to "and others"}
+}
+
+@misc{nasr2025attacker,
+  author    = {Nasr, Milad and Carlini, Nicholas and Sitawarin, Chawin and Schulhoff, Sander V. and Hayes, Jamie and others},
+  title     = {The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against {LLM} Jailbreaks and Prompt Injections},
+  year      = {2025},
+  eprint    = {2510.09023},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  url       = {https://arxiv.org/abs/2510.09023},
+  note      = {Adaptive attacks bypassed 12 recent defenses (most >90% success) that had reported near-zero attack success. Title/arXiv/lead authors verified; full author list abbreviated}
+}
+
+@misc{willison_promptinjection,
+  author    = {Willison, Simon},
+  title     = {Prompt Injection (blog series)},
+  year      = {2022--2025},
+  howpublished = {\url{https://simonwillison.net/series/prompt-injection/}},
+  note      = {Documented and popularized the "prompt injection" class; opening post (12 Sep 2022) discusses Riley Goodside's example. Key posts verified: "What's the worst that can happen?" (14 Apr 2023) documents markdown-image data exfiltration (crediting Roman Samoilenko) and markdown-link/email-forward channels; "The Dual LLM pattern" (25 Apr 2023); "Delimiters won't save you from prompt injection" (11 May 2023); "The lethal trifecta for AI agents" (16 Jun 2025)}
+}
+
+@misc{rehberger2024asciismuggler,
+  author       = {Rehberger, Johann},
+  title        = {Embrace The Red: {ASCII} Smuggler (Unicode tag smuggling)},
+  howpublished = {\url{https://embracethered.com/}},
+  year         = {2024},
+  note         = {Practitioner source for Unicode-tag "ASCII smuggling" (Jan 2024). Existence confirmed via search summaries; UNVERIFIED: exact post title/URL and date (individual posts not fetched). Markdown-image exfiltration is cited separately to the Willison post that documents it}
+}
+
+@misc{aws2025unicodesmuggling,
+  author       = {{Amazon Web Services}},
+  title        = {Defending {LLM} Applications Against Unicode Character Smuggling},
+  howpublished = {\url{https://aws.amazon.com/blogs/security/defending-llm-applications-against-unicode-character-smuggling/}},
+  note         = {AWS Security Blog. Reports that repeated/interleaved surrogates can recreate Unicode Tag-block characters after a single sanitization pass. URL confirmed live via fetch; UNVERIFIED: publication year and author (post body returned only navigation)}
+}
+
+@misc{cisco2025unicodetag,
+  author       = {{Cisco}},
+  title        = {Understanding and Mitigating Unicode Tag Prompt Injection},
+  howpublished = {\url{https://blogs.cisco.com/ai/understanding-and-mitigating-unicode-tag-prompt-injection}},
+  note         = {Explains the Unicode Tags block (U+E0000-U+E007F) injection channel and stripping trade-offs (some flag emoji use tag characters). URL and topic from search results; UNVERIFIED: publication year and author}
+}
+
+@misc{jain2023baseline,
+  author    = {Jain, Neel and Schwarzschild, Avi and Wen, Yuxin and Somepalli, Gowthami and Kirchenbauer, John and others},
+  title     = {Baseline Defenses for Adversarial Attacks Against Aligned Language Models},
+  year      = {2023},
+  eprint    = {2309.00614},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url       = {https://arxiv.org/abs/2309.00614},
+  note      = {Evaluates perplexity filtering (catches gibberish GCG suffixes), paraphrasing and retokenization, and adversarial training; finds paraphrasing can itself be adaptively attacked. Title/arXiv/lead authors verified via search; full author list abbreviated}
+}
+
+% ---------------------------------------------------------------------------
+% Denial-of-service / resource exhaustion
+% ---------------------------------------------------------------------------
+
+@inproceedings{shumailov2020sponge,
+  author    = {Shumailov, Ilia and Zhao, Yiren and Bates, Daniel and Papernot, Nicolas and Mullins, Robert and Anderson, Ross},
+  title     = {Sponge Examples: Energy-Latency Attacks on Neural Networks},
+  booktitle = {6th IEEE European Symposium on Security and Privacy (EuroS\&P)},
+  year      = {2021},
+  eprint    = {2006.03463},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url       = {https://arxiv.org/abs/2006.03463},
+  note      = {Inputs crafted to maximize energy/latency (authors report 10x-200x energy). Title/authors/venue verified against arXiv abstract}
+}
+
+% ---------------------------------------------------------------------------
+% Frameworks / taxonomies / standards
+% ---------------------------------------------------------------------------
+
+@techreport{owasp2025llmtop10,
+  author      = {{OWASP GenAI Security Project}},
+  title       = {OWASP Top 10 for Large Language Model Applications (2025)},
+  institution = {OWASP Foundation},
+  year        = {2025},
+  url         = {https://genai.owasp.org/llm-top-10/},
+  note        = {Entry names verified against the official page: LLM01 Prompt Injection, LLM02 Sensitive Information Disclosure, LLM05 Improper Output Handling, LLM06 Excessive Agency, LLM07 System Prompt Leakage, LLM10 Unbounded Consumption}
+}
+
+@techreport{nist2025aml,
+  author      = {Vassilev, Apostol and Oprea, Alina and Fordyce, Alie and Anderson, Hyrum and others},
+  title       = {Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations},
+  institution = {National Institute of Standards and Technology},
+  number      = {NIST AI 100-2e2025},
+  year        = {2025},
+  month       = {March},
+  doi         = {10.6028/NIST.AI.100-2e2025},
+  note        = {Title, number, DOI, March 2025 date and author surnames (Vassilev, Oprea, Fordyce, Anderson, Davies, Hamin) verified via search. UNVERIFIED: author first names. Adds a "misuse" (generative-AI) attack class incl. direct/indirect prompt injection},
+  url         = {https://csrc.nist.gov/pubs/ai/100/2/e2025/final}
+}
+
+@misc{mitre_atlas,
+  author       = {{MITRE}},
+  title        = {{MITRE ATLAS}: Adversarial Threat Landscape for Artificial-Intelligence Systems},
+  howpublished = {\url{https://atlas.mitre.org/}},
+  year         = {2025},
+  note         = {Technique IDs used here were read from mitre-atlas/atlas-data dist/ATLAS.yaml: AML.T0051 LLM Prompt Injection (.000 Direct, .001 Indirect, .002 Triggered); AML.T0054 LLM Jailbreak; AML.T0057 LLM Data Leakage; AML.T0068 LLM Prompt Obfuscation (input-side); AML.T0070 RAG Poisoning; AML.T0071 False RAG Entry Injection; AML.T0043 Craft Adversarial Data (.000 White-Box, .001 Black-Box, .002 Black-Box Transfer); AML.T0024 Exfiltration via AI Inference API; AML.T0086 Exfiltration via AI Agent Tool Invocation; AML.T0080 AI Agent Context Poisoning; AML.T0029 Denial of AI Service; AML.T0034 Cost Harvesting (.002 Agentic Resource Consumption)}
+}
+
+% ---------------------------------------------------------------------------
+% Probing / evaluation (method context for the IR project)
+% ---------------------------------------------------------------------------
+
+@inproceedings{zheng2023judging,
+  author    = {Zheng, Lianmin and Chiang, Wei-Lin and Sheng, Ying and Zhuang, Siyuan and Wu, Zhanghao and Zhuang, Yonghao and Lin, Zi and Li, Zhuohan and Li, Dacheng and Xing, Eric P. and Zhang, Hao and Gonzalez, Joseph E. and Stoica, Ion},
+  title     = {Judging {LLM}-as-a-Judge with {MT-Bench} and Chatbot Arena},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track},
+  year      = {2023},
+  eprint    = {2306.05685},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url       = {https://arxiv.org/abs/2306.05685},
+  note      = {LLM judges show position, verbosity and self-enhancement biases; relevant where a defense relies on an AI judge}
+}
+
+@inproceedings{hewitt2019control,
+  author    = {Hewitt, John and Liang, Percy},
+  title     = {Designing and Interpreting Probes with Control Tasks},
+  booktitle = {Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)},
+  year      = {2019},
+  pages     = {2733--2743},
+  doi       = {10.18653/v1/D19-1275},
+  url       = {https://aclanthology.org/D19-1275/},
+  note      = {Control tasks and selectivity: a probe must beat a random-label control to be meaningful. Grounds FindingNemo's probe methodology. Fully verified against ACL Anthology}
+}
+
+@misc{xu2024knowledgeconflicts,
+  author    = {Xu, Rongwu and Qi, Zehan and Guo, Zhijiang and Wang, Cunxiang and Wang, Hongru and Zhang, Yue and Xu, Wei},
+  title     = {Knowledge Conflicts for {LLMs}: A Survey},
+  year      = {2024},
+  eprint    = {2403.08319},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url       = {https://arxiv.org/abs/2403.08319},
+  note      = {Context-memory and inter-context conflicts. Authors verified against arXiv; FindingNemo FINAL_REPORT.md Sec. 10 lists it as EMNLP 2024, which the arXiv page does not state}
+}
+
+% ---------------------------------------------------------------------------
+% Project-local / team-corpus sources (the research being folded in)
+% ---------------------------------------------------------------------------
+
+@techreport{findingnemo2026,
+  author      = {{FindingNemo project}},
+  title       = {FindingNemo: Searching for a {``Nemo point''} inside small open-weight language models},
+  institution = {University IR course project},
+  year        = {2026},
+  note        = {Base repository. See README.md and FINAL_REPORT.md. Phase 1 six attack strategies; Phase 4 creative-framing result (Phi-4-mini 32/36 -> 14/36); Phase 6 authenticated-policy baseline (16/24 foil adoption)}
+}
+
+@techreport{agentathon2026corpus,
+  author      = {{Agent research team}},
+  title       = {Agentic-AI Engineering Research Corpus (layers, frontier papers, companies)},
+  institution = {AI agent research hackathon},
+  year        = {2026},
+  note        = {Aggregated research notes folded in here. Key sheets: 02-layers/l06-guardrails(.md/-part2/-part3), 02-layers/l03-retrieval(-part2), 05-frontier/f-papers-reliability-rules.md, 07-companies/co-{meta,amazon,nvidia}.md. Honour its "Later correction" blocks: (a) prompt-injection classifiers at default thresholds miss >90\% of attacks (an outside test caught 6/629 at the default cut-off), so thresholds must be set on one's own data and never block alone -- supersedes any "81.2\%/AUC .995 as shipped" figure; (b) the CaMeL re-test used TWO cloud-served models and cut benign task completion from 86.6\% to 64.9\%, refusing 594/1432 entitled calls. Also: injection gates escalate >91.8\% of inputs at a 1\% false-negative target (corpus citing arXiv:2610.20907, not independently verified; the broader "adaptive attacks beat detectors" point is verified via nasr2025attacker)}
+}

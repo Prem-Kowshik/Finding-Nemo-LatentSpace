@@ -1,0 +1,4 @@
+{
+  "detail": "I/O error: I/O error: Read-only file system (os error 30)",
+  "error": "OSError"
+}

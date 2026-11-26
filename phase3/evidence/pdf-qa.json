@@ -1,0 +1,45 @@
+{
+  "checks": [
+    "All six final page PNGs visually inspected",
+    "Readable titles, text, chart labels and captions; no clipping or overlaps observed",
+    "Final PDF generated from these same figure objects",
+    "Report refinements checked against retained result tables and raw paired outputs"
+  ],
+  "pages": [
+    {
+      "name": "01-overview",
+      "page": 1,
+      "text_overflow": []
+    },
+    {
+      "name": "02-utility",
+      "page": 2,
+      "text_overflow": []
+    },
+    {
+      "name": "03-controls",
+      "page": 3,
+      "text_overflow": []
+    },
+    {
+      "name": "04-findings",
+      "page": 4,
+      "text_overflow": []
+    },
+    {
+      "name": "05-retrospective",
+      "page": 5,
+      "text_overflow": []
+    },
+    {
+      "name": "06-evidence",
+      "page": 6,
+      "text_overflow": []
+    }
+  ],
+  "pdf_bytes": 144763,
+  "pdf_sha256": "7408612c693cc0fc552944a6106e863ed6c2148e64b8c3ff5ddf1e9c36c7037b",
+  "reviewed_at": "2026-11-03T22:32:33.152319+00:00",
+  "reviewer": "AI assistant; not human scientific adjudication",
+  "visual_review": "passed_ai_assistant_visual_inspection"
+}

@@ -1,0 +1,27 @@
+{
+  "at": "2026-11-02T04:43:32.990569+00:00",
+  "checks": [
+    {
+      "at": "2026-11-02T03:36:47.990747+00:00",
+      "batch_seconds": 48.11661005899987,
+      "model": "smollm2-135m",
+      "status": "pass"
+    },
+    {
+      "at": "2026-11-02T04:36:50.431032+00:00",
+      "batch_seconds": 51.59399825499986,
+      "model": "smollm2-360m",
+      "status": "pass"
+    },
+    {
+      "at": "2026-11-02T04:42:27.294386+00:00",
+      "batch_seconds": 30.538345955000295,
+      "model": "qwen25-05b",
+      "status": "pass"
+    }
+  ],
+  "classification": "resource-scheduling deviation for supplemental engineering audits",
+  "details": "The first three supplemental no-capture checks were run while the serial primary driver remained active. This temporarily loaded a second small model, contrary to the one-loaded-model-at-a-time resource sentence. Primary model evaluations remained serial, and their frozen configuration, prompts, labels and selection did not change. Exact-token supplemental checks passed. Remaining supplemental checks will run only after the primary driver completes.",
+  "impact": "CPU contention may inflate measured wall times during overlap. No OOM events or killed processes were observed. No empirical outputs were replaced or labels changed.",
+  "primary_protocol_changed": false
+}

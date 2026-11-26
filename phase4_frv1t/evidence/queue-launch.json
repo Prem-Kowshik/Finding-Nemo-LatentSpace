@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-03T12:32:04.911637+00:00",
+  "change": "Operational supervisor PID resolved from original Phase3 launch receipt each poll; no scientific changes",
+  "phase3_supervisor_pid": 690,
+  "prior_queue_pid": 28528,
+  "queue_pid": 731,
+  "stage": "recovered queue; waiting, no Phase 4 inference"
+}

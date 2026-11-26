@@ -1,0 +1,15 @@
+{
+  "at": "2026-11-03T11:17:33.007714+00:00",
+  "human_validation": "pending",
+  "models": [
+    {
+      "completed_at": "2026-11-03T11:17:33.004869+00:00",
+      "completed_base": 720,
+      "completed_controls": 396,
+      "last_update": "2026-11-03T11:17:33.004909+00:00",
+      "model_key": "phi4-mini",
+      "started_at": "2026-11-03T05:31:41.521951+00:00",
+      "status": "complete"
+    }
+  ]
+}

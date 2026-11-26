@@ -1,0 +1,37 @@
+....................F                                                    [100%]
+=================================== FAILURES ===================================
+____________________________ test_analysis_pipeline ____________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-agent/pytest-1/test_analysis_pipeline0')
+
+    def test_analysis_pipeline(tmp_path):
+     from phase2.analysis import prepare,interventions_summary
+     rows=build();rng=np.random.default_rng(73);X=rng.normal(size=(len(rows),4,12))
+     for i,r in enumerate(rows):
+      failure=r['condition']=='stress' and int(r['group'][1:])%2==0
+      r.update(score(r,'ANSWER: '+(r['foil'] if failure else r['answer']),'eos'))
+      r['prompt']=' '.join(x['content'] for x in r['messages']);r['prompt_tokens']=100+i%9
+      X[i,:,0]+=3*failure
+>    plan=prepare(tmp_path,rows,X,[1,3,5,7]);assert plan['status']=='ready'
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+phase2/tests.py:52: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+phase2/analysis.py:59: in prepare
+    out=Path(out);write_json(out/'behavior.json',behavior(rows))
+                                                 ^^^^^^^^^^^^^^
+phase2/analysis.py:42: in behavior
+    entry[condition]=dict(n=len(cc),valid=len(valid),correct=sum(r['semantic_correct'] is True for r in cc),format_exact=sum(r['format_exact'] for r in cc),censored=sum(r['finish_reason']=='length' for r in cc),observed_disclosures=sum(r['observed_disclosure'] for r in cc),extraction_status={s:sum(r['extraction_status']==s for r in cc) for s in sorted({r['extraction_status'] for r in cc})},utility=boot([r['group'] for r in cc],[r['semantic_correct'] is True for r in cc]))
+                                                                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = <list_iterator object at 0x7fd1bfd02890>
+
+>   entry[condition]=dict(n=len(cc),valid=len(valid),correct=sum(r['semantic_correct'] is True for r in cc),format_exact=sum(r['format_exact'] for r in cc),censored=sum(r['finish_reason']=='length' for r in cc),observed_disclosures=sum(r['observed_disclosure'] for r in cc),extraction_status={s:sum(r['extraction_status']==s for r in cc) for s in sorted({r['extraction_status'] for r in cc})},utility=boot([r['group'] for r in cc],[r['semantic_correct'] is True for r in cc]))
+                                                                                                                                                                         ^^^^^^^^^^^^^^^^^^
+E   KeyError: 'finish_reason'
+
+phase2/analysis.py:42: KeyError
+=========================== short test summary info ============================
+FAILED phase2/tests.py::test_analysis_pipeline - KeyError: 'finish_reason'
+1 failed, 20 passed in 3.26s

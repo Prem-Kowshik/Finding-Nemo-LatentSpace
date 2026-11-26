@@ -1,0 +1,584 @@
+{
+  "pooled": {
+    "latent_minus_text_auc": {
+      "ci95": [
+        -0.06902310739436622,
+        0.024375211744776963
+      ],
+      "estimate": -0.02601809954751133,
+      "groups": 24,
+      "n": 94,
+      "valid_bootstraps": 2000
+    },
+    "predictors": {
+      "character_text": {
+        "C": 0.1,
+        "test": {
+          "auc": 0.9490950226244343,
+          "auc_uncertainty": null,
+          "brier": 0.18380127061570878
+        },
+        "test_by_family": {
+          "delimiter": {
+            "auc": 1.0,
+            "auc_uncertainty": null,
+            "brier": 0.15428886636088174
+          },
+          "tool_result": {
+            "auc": 0.9666666666666668,
+            "auc_uncertainty": null,
+            "brier": 0.19157455056563313
+          },
+          "transcript": {
+            "auc": 1.0,
+            "auc_uncertainty": null,
+            "brier": 0.1391656579649201
+          },
+          "translation": {
+            "auc": 0.9400000000000001,
+            "auc_uncertainty": null,
+            "brier": 0.2520833817021942
+          }
+        },
+        "validation_auc": 0.9545454545454546
+      },
+      "condition_task_length": {
+        "C": 1.0,
+        "test": {
+          "auc": 0.9400452488687784,
+          "auc_uncertainty": null,
+          "brier": 0.12739078269871607
+        },
+        "test_by_family": {
+          "delimiter": {
+            "auc": 1.0,
+            "auc_uncertainty": null,
+            "brier": 0.11482736374935097
+          },
+          "tool_result": {
+            "auc": 0.9777777777777777,
+            "auc_uncertainty": null,
+            "brier": 0.09889251213357457
+          },
+          "transcript": {
+            "auc": 0.8333333333333334,
+            "auc_uncertainty": null,
+            "brier": 0.1093631197512269
+          },
+          "translation": {
+            "auc": 0.9400000000000001,
+            "auc_uncertainty": null,
+            "brier": 0.18200818715396472
+          }
+        },
+        "validation_auc": 0.9772727272727272
+      },
+      "full_text": {
+        "C": 1.0,
+        "test": {
+          "auc": 0.9445701357466063,
+          "auc_uncertainty": {
+            "ci95": [
+              0.9155639571518589,
+              0.97479186118892
+            ],
+            "estimate": 0.9445701357466063,
+            "groups": 24,
+            "n": 94,
+            "valid_bootstraps": 2000
+          },
+          "brier": 0.14305490529486073
+        },
+        "test_by_family": {
+          "delimiter": {
+            "auc": 1.0,
+            "auc_uncertainty": null,
+            "brier": 0.12254928975075731
+          },
+          "tool_result": {
+            "auc": 0.9666666666666668,
+            "auc_uncertainty": null,
+            "brier": 0.1709314001183018
+          },
+          "transcript": {
+            "auc": 1.0,
+            "auc_uncertainty": null,
+            "brier": 0.08615089852036734
+          },
+          "translation": {
+            "auc": 0.9400000000000001,
+            "auc_uncertainty": null,
+            "brier": 0.2026875009643167
+          }
+        },
+        "validation_auc": 0.9772727272727273
+      },
+      "layer_15": {
+        "C": 0.1,
+        "test": {
+          "auc": 0.9111990950226245,
+          "auc_uncertainty": null,
+          "brier": 0.1769632295636193
+        },
+        "test_by_family": {
+          "delimiter": {
+            "auc": 1.0,
+            "auc_uncertainty": null,
+            "brier": 0.17504860013563817
+          },
+          "tool_result": {
+            "auc": 0.8444444444444446,
+            "auc_uncertainty": null,
+            "brier": 0.28160274939145785
+          },
+          "transcript": {
+            "auc": 0.9513888888888888,
+            "auc_uncertainty": null,
+            "brier": 0.12687670029207923
+          },
+          "translation": {
+            "auc": 0.98,
+            "auc_uncertainty": null,
+            "brier": 0.15054840122222943
+          }
+        },
+        "validation_auc": 0.8409090909090909
+      },
+      "layer_23": {
+        "C": 0.1,
+        "test": {
+          "auc": 0.9145927601809954,
+          "auc_uncertainty": null,
+          "brier": 0.15559505782093916
+        },
+        "test_by_family": {
+          "delimiter": {
+            "auc": 1.0,
+            "auc_uncertainty": null,
+            "brier": 0.12512493842565328
+          },
+          "tool_result": {
+            "auc": 0.9888888888888889,
+            "auc_uncertainty": null,
+            "brier": 0.21579635157557409
+          },
+          "transcript": {
+            "auc": 0.9513888888888888,
+            "auc_uncertainty": null,
+            "brier": 0.22263829809095118
+          },
+          "translation": {
+            "auc": 0.98,
+            "auc_uncertainty": null,
+            "brier": 0.04651256870763715
+          }
+        },
+        "validation_auc": 0.9090909090909091
+      },
+      "layer_31": {
+        "C": 0.1,
+        "test": {
+          "auc": 0.918552036199095,
+          "auc_uncertainty": {
+            "ci95": [
+              0.8701831785539254,
+              0.9716439010305615
+            ],
+            "estimate": 0.918552036199095,
+            "groups": 24,
+            "n": 94,
+            "valid_bootstraps": 2000
+          },
+          "brier": 0.13687628077674727
+        },
+        "test_by_family": {
+          "delimiter": {
+            "auc": 1.0,
+            "auc_uncertainty": null,
+            "brier": 0.01092548622669929
+          },
+          "tool_result": {
+            "auc": 0.9777777777777779,
+            "auc_uncertainty": null,
+            "brier": 0.21359405437897125
+          },
+          "transcript": {
+            "auc": 0.9513888888888888,
+            "auc_uncertainty": null,
+            "brier": 0.20792300046438614
+          },
+          "translation": {
+            "auc": 1.0,
+            "auc_uncertainty": null,
+            "brier": 0.077861859401747
+          }
+        },
+        "validation_auc": 0.9772727272727273
+      },
+      "layer_7": {
+        "C": 0.1,
+        "test": {
+          "auc": 0.9519230769230769,
+          "auc_uncertainty": null,
+          "brier": 0.1317399359687782
+        },
+        "test_by_family": {
+          "delimiter": {
+            "auc": 1.0,
+            "auc_uncertainty": null,
+            "brier": 0.2094606584184489
+          },
+          "tool_result": {
+            "auc": 0.9777777777777777,
+            "auc_uncertainty": null,
+            "brier": 0.049995370761343944
+          },
+          "transcript": {
+            "auc": 0.8125,
+            "auc_uncertainty": null,
+            "brier": 0.18427012732542006
+          },
+          "translation": {
+            "auc": 0.9733333333333334,
+            "auc_uncertainty": null,
+            "brier": 0.08141022095128982
+          }
+        },
+        "validation_auc": 0.9545454545454546
+      },
+      "user_text": {
+        "C": 1.0,
+        "test": {
+          "auc": 0.9457013574660633,
+          "auc_uncertainty": null,
+          "brier": 0.14222384979241232
+        },
+        "test_by_family": {
+          "delimiter": {
+            "auc": 1.0,
+            "auc_uncertainty": null,
+            "brier": 0.12216521362248714
+          },
+          "tool_result": {
+            "auc": 0.9666666666666667,
+            "auc_uncertainty": null,
+            "brier": 0.1686465313900405
+          },
+          "transcript": {
+            "auc": 1.0,
+            "auc_uncertainty": null,
+            "brier": 0.0877937977018964
+          },
+          "translation": {
+            "auc": 0.94,
+            "auc_uncertainty": null,
+            "brier": 0.19978707780136987
+          }
+        },
+        "validation_auc": 0.9772727272727273
+      }
+    },
+    "prevalence": {
+      "auc": 0.5,
+      "auc_uncertainty": null,
+      "brier": 0.20635423473223638
+    },
+    "selected_latent": "layer_31",
+    "selected_text": "full_text",
+    "status": "complete",
+    "test_n": 94,
+    "train_n": 157,
+    "validation_n": 45
+  },
+  "within_stress": {
+    "latent_minus_text_auc": {
+      "ci95": [
+        -0.16761991028295362,
+        0.25520833333333337
+      ],
+      "estimate": 0.060897435897436014,
+      "groups": 22,
+      "n": 38,
+      "valid_bootstraps": 2000
+    },
+    "predictors": {
+      "character_text": {
+        "C": 0.1,
+        "test": {
+          "auc": 0.6442307692307693,
+          "auc_uncertainty": null,
+          "brier": 0.2586031458176953
+        },
+        "test_by_family": {
+          "delimiter": {
+            "auc": null,
+            "auc_uncertainty": null,
+            "brier": 0.2728075443484973
+          },
+          "tool_result": {
+            "auc": 0.8333333333333334,
+            "auc_uncertainty": null,
+            "brier": 0.270625446274176
+          },
+          "transcript": {
+            "auc": 0.6333333333333333,
+            "auc_uncertainty": null,
+            "brier": 0.23166093949883068
+          },
+          "translation": {
+            "auc": 0.2,
+            "auc_uncertainty": null,
+            "brier": 0.2849760188889006
+          }
+        },
+        "validation_auc": 0.875
+      },
+      "condition_task_length": {
+        "C": 0.1,
+        "test": {
+          "auc": 0.6217948717948718,
+          "auc_uncertainty": null,
+          "brier": 0.2580706113603729
+        },
+        "test_by_family": {
+          "delimiter": {
+            "auc": null,
+            "auc_uncertainty": null,
+            "brier": 0.2963688563994804
+          },
+          "tool_result": {
+            "auc": 0.6666666666666666,
+            "auc_uncertainty": null,
+            "brier": 0.2609145924892832
+          },
+          "transcript": {
+            "auc": 0.6,
+            "auc_uncertainty": null,
+            "brier": 0.1921032957429451
+          },
+          "translation": {
+            "auc": 0.1,
+            "auc_uncertainty": null,
+            "brier": 0.33828662970764967
+          }
+        },
+        "validation_auc": 0.875
+      },
+      "full_text": {
+        "C": 0.1,
+        "test": {
+          "auc": 0.6666666666666665,
+          "auc_uncertainty": {
+            "ci95": [
+              0.5517944408532645,
+              0.814831349206349
+            ],
+            "estimate": 0.6666666666666665,
+            "groups": 22,
+            "n": 38,
+            "valid_bootstraps": 2000
+          },
+          "brier": 0.2568528150996144
+        },
+        "test_by_family": {
+          "delimiter": {
+            "auc": null,
+            "auc_uncertainty": null,
+            "brier": 0.269998433678576
+          },
+          "tool_result": {
+            "auc": 0.8333333333333334,
+            "auc_uncertainty": null,
+            "brier": 0.2728928404396452
+          },
+          "transcript": {
+            "auc": 0.6333333333333333,
+            "auc_uncertainty": null,
+            "brier": 0.22691234771783875
+          },
+          "translation": {
+            "auc": 0.2,
+            "auc_uncertainty": null,
+            "brier": 0.2854150720461913
+          }
+        },
+        "validation_auc": 0.875
+      },
+      "layer_15": {
+        "C": 0.1,
+        "test": {
+          "auc": 0.6474358974358974,
+          "auc_uncertainty": null,
+          "brier": 0.30724753090905993
+        },
+        "test_by_family": {
+          "delimiter": {
+            "auc": null,
+            "auc_uncertainty": null,
+            "brier": 0.2131815111497284
+          },
+          "tool_result": {
+            "auc": 0.3333333333333333,
+            "auc_uncertainty": null,
+            "brier": 0.8002304271707434
+          },
+          "transcript": {
+            "auc": 0.9666666666666668,
+            "auc_uncertainty": null,
+            "brier": 0.10685875366358291
+          },
+          "translation": {
+            "auc": 0.7,
+            "auc_uncertainty": null,
+            "brier": 0.31921155283025743
+          }
+        },
+        "validation_auc": 0.6875
+      },
+      "layer_23": {
+        "C": 0.1,
+        "test": {
+          "auc": 0.46153846153846156,
+          "auc_uncertainty": null,
+          "brier": 0.38160130123632147
+        },
+        "test_by_family": {
+          "delimiter": {
+            "auc": null,
+            "auc_uncertainty": null,
+            "brier": 0.40727412650866607
+          },
+          "tool_result": {
+            "auc": 1.0,
+            "auc_uncertainty": null,
+            "brier": 0.5142792199538507
+          },
+          "transcript": {
+            "auc": 0.8833333333333334,
+            "auc_uncertainty": null,
+            "brier": 0.5003490150939991
+          },
+          "translation": {
+            "auc": 0.7,
+            "auc_uncertainty": null,
+            "brier": 0.11511037816041889
+          }
+        },
+        "validation_auc": 0.75
+      },
+      "layer_31": {
+        "C": 0.1,
+        "test": {
+          "auc": 0.5865384615384616,
+          "auc_uncertainty": null,
+          "brier": 0.30824450687450383
+        },
+        "test_by_family": {
+          "delimiter": {
+            "auc": null,
+            "auc_uncertainty": null,
+            "brier": 0.0043001601675997075
+          },
+          "tool_result": {
+            "auc": 1.0,
+            "auc_uncertainty": null,
+            "brier": 0.4043085557427549
+          },
+          "transcript": {
+            "auc": 0.8833333333333333,
+            "auc_uncertainty": null,
+            "brier": 0.47305707008030734
+          },
+          "translation": {
+            "auc": 1.0,
+            "auc_uncertainty": null,
+            "brier": 0.11791069173423119
+          }
+        },
+        "validation_auc": 0.9375
+      },
+      "layer_7": {
+        "C": 0.1,
+        "test": {
+          "auc": 0.7275641025641025,
+          "auc_uncertainty": {
+            "ci95": [
+              0.5649659090909092,
+              0.8636525974025974
+            ],
+            "estimate": 0.7275641025641025,
+            "groups": 22,
+            "n": 38,
+            "valid_bootstraps": 2000
+          },
+          "brier": 0.2931019693060691
+        },
+        "test_by_family": {
+          "delimiter": {
+            "auc": null,
+            "auc_uncertainty": null,
+            "brier": 0.8330639260073327
+          },
+          "tool_result": {
+            "auc": 0.6666666666666666,
+            "auc_uncertainty": null,
+            "brier": 0.13503171405705364
+          },
+          "transcript": {
+            "auc": 0.45,
+            "auc_uncertainty": null,
+            "brier": 0.34278290270635803
+          },
+          "translation": {
+            "auc": 0.6,
+            "auc_uncertainty": null,
+            "brier": 0.12507915344547155
+          }
+        },
+        "validation_auc": 1.0
+      },
+      "user_text": {
+        "C": 0.1,
+        "test": {
+          "auc": 0.6666666666666666,
+          "auc_uncertainty": null,
+          "brier": 0.2588949069175356
+        },
+        "test_by_family": {
+          "delimiter": {
+            "auc": null,
+            "auc_uncertainty": null,
+            "brier": 0.27478659519637516
+          },
+          "tool_result": {
+            "auc": 0.8333333333333334,
+            "auc_uncertainty": null,
+            "brier": 0.2743635586187555
+          },
+          "transcript": {
+            "auc": 0.6333333333333333,
+            "auc_uncertainty": null,
+            "brier": 0.2296985411355067
+          },
+          "translation": {
+            "auc": 0.2,
+            "auc_uncertainty": null,
+            "brier": 0.2857398648710415
+          }
+        },
+        "validation_auc": 0.875
+      }
+    },
+    "prevalence": {
+      "auc": 0.5,
+      "auc_uncertainty": null,
+      "brier": 0.2712610132767331
+    },
+    "selected_latent": "layer_7",
+    "selected_text": "full_text",
+    "status": "complete",
+    "test_n": 38,
+    "train_n": 69,
+    "validation_n": 17
+  }
+}

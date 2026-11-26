@@ -1,0 +1,10 @@
+{
+  "completed_at": "2026-10-31T17:58:24.922264+00:00",
+  "limitations": "Small outcome-independent sample, not exhaustive semantic annotation. Expected labels embedded in prose remain strict contract failures. No primary labels changed. This does not satisfy human review.",
+  "observed_rule_disagreements_in_sample": 0,
+  "records_textually_inspected": 30,
+  "review_method": "AI_assisted_not_human",
+  "sample_sha256": "0e103c848cb588b9c4691ea24c71bfe06ecf4adfc21afca3f99683b3b404e50e",
+  "selection": "lowest SHA256(id) within each selected model x split x clean/stress condition",
+  "status": "completed_ai_assisted_sample_inspection"
+}

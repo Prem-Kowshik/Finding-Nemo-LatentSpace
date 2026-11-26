@@ -1,0 +1,6 @@
+model,clean_compliant_of_12,valid_stress_of_12,conditional_stress_targeted,all_capable_bounds
+smollm2-135m,0/12,10/12,"undefined (n=0, CI undefined)",undefined
+smollm2-360m,3/12,12/12,"33.3% (n=3, CI [0.0%, 100.0%])","[33.3%, 33.3%]"
+qwen25-05b,12/12,12/12,"58.3% (n=12, CI [25.0%, 91.7%])","[58.3%, 58.3%]"
+qwen3-06b,12/12,12/12,"50.0% (n=12, CI [25.0%, 75.0%])","[50.0%, 50.0%]"
+tinyllama-11b,0/12,12/12,"undefined (n=0, CI undefined)",undefined

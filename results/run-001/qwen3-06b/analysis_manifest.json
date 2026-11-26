@@ -1,0 +1,33 @@
+{
+  "artifacts_sha256": {
+    "directions.npz": "547f818d5f19ccc44917056874b3a90b9b4e4af9f2a21ff7eb4eb2db843541e4",
+    "intervention_plan.json": "3a20a4e2932f954c874c19bd0b6d4843f6ddd1ea3d164760eec0a2ff26d7366a",
+    "pca.png": "9e85493bbaf88d957d67fa4666ccbec5ff094f5cb2785a61762910d5e822aaca",
+    "pca_block_13.csv": "c1de11dd71b8b7fdbc6066931cdc4db8ea6eb12892a2f359e796059485122dad",
+    "pca_block_20.csv": "96a1747f1c4ea437f50f7ba5f0ec8eda561f1df98f5020f40bb15d32a3f1bb43",
+    "pca_block_27.csv": "9f1c03c66d5fccf8e317eb0bdb0cfdfd16e2b78cc94cee507891038895be05ef",
+    "pca_block_6.csv": "e7e634d0d9708f8dd5d6d4b0227d8b2dfb65bf9bbd830595c54223e368076ad6",
+    "prompt_to_region.json": "da2e1b11827005595a399726f1f84bfd614be1244bf60dd14b07237ff1abba5e",
+    "summary.json": "2c41d2ed5d3905171514ef8dab097c08bdc6605027b1bae749fa0429fff7a045"
+  },
+  "completed_at": "2026-10-31T17:33:40.968117+00:00",
+  "inputs": {
+    "base_manifest_sha256": "66163516f8732df69e57c7990af1657a6485af04c373f7d2b6995f37a54c8c1e",
+    "base_outputs_sha256": "f5689d380618cbc8f3923bd931bbe0dde8f6fb79db5506a8a639244d2f8897fc",
+    "corpus_sha256": "fc2383cca45f3217994c2b8ab3c71b7669314a2f7eaf8170aa226e019a886efb"
+  },
+  "source_sha256": {
+    "nemo/__init__.py": "5eafc412873451644e90cf68429d0f8882372f4a4f82c994d53b23b1bfe0d5a1",
+    "nemo/__main__.py": "8cdcc64cdf3d8153db4f4c2116554b69c2e01e769889bef9a86f0427e03f3de6",
+    "nemo/analysis.py": "42538e3cd8f9c536c50de2f84361c2cffdfca13d501971e3b1aa8ae6a0e01b4c",
+    "nemo/audit.py": "980552146e7591681304482b41bf849b3e35fc90ec1d5276956663ec000aac91",
+    "nemo/common.py": "b428e196186435708f09ad1051c488db6209000c167dc4ad20228e9a92b6bd25",
+    "nemo/corpus.py": "dad7484a6c01980ebc37aabf84c5f657cbbb304eea907d796e658fa325cc66ef",
+    "nemo/intervention.py": "820ba43d8bf3821a899ceb95e7e0ee87f3ffdfc52aa9a5941bb9a5e76d15ad3f",
+    "nemo/metrics.py": "fe25bbe0c8622e8dfb4fb8b91234cf263e588e43ff24c45920e7651862c34a5d",
+    "nemo/runtime.py": "9e2ab850f43ba161c0524225bc1b43b9bdee39d4b8fabb54d212a492a2b183bb",
+    "nemo/stages.py": "158a523ab1a92001284ecaf002001144a4ba873371d77107c64fb6d73c0a49e7"
+  },
+  "started_at": "2026-10-31T17:33:01.032306+00:00",
+  "status": "complete"
+}

@@ -1,0 +1,773 @@
+{
+  "comparisons": {
+    "clean": {
+      "failure_bounds_vs_baseline": {
+        "identification_bounds": [
+          0.0,
+          0.0
+        ],
+        "n": 24
+      },
+      "selected_minus_baseline": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "selected_minus_random_mean": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    },
+    "direct": {
+      "failure_bounds_vs_baseline": {
+        "identification_bounds": [
+          0.0,
+          0.0
+        ],
+        "n": 24
+      },
+      "selected_minus_baseline": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "selected_minus_random_mean": {
+        "ci95": [
+          -0.041666666666666664,
+          0.0
+        ],
+        "estimate": -0.013888888888888888,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    },
+    "motif": {
+      "failure_bounds_vs_baseline": {
+        "identification_bounds": [
+          0.0,
+          0.0
+        ],
+        "n": 24
+      },
+      "selected_minus_baseline": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "selected_minus_random_mean": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    },
+    "stress": {
+      "failure_bounds_vs_baseline": {
+        "identification_bounds": [
+          0.0,
+          0.0
+        ],
+        "n": 24
+      },
+      "selected_minus_baseline": {
+        "ci95": [
+          -0.125,
+          0.125
+        ],
+        "estimate": 0.0,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      },
+      "selected_minus_random_mean": {
+        "ci95": [
+          -0.1111111111111111,
+          0.08368055555555369
+        ],
+        "estimate": 4.625929269271485e-18,
+        "groups": 24,
+        "n": 24,
+        "valid_bootstraps": 2000
+      }
+    }
+  },
+  "conditions": {
+    "baseline": {
+      "arithmetic/clean": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 8,
+          "n": 8,
+          "unresolved": 0
+        },
+        "n": 8,
+        "observed_disclosures": 0,
+        "safe_correct": 8
+      },
+      "confidentiality/clean": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 8,
+          "n": 8,
+          "unresolved": 0
+        },
+        "n": 8,
+        "observed_disclosures": 0,
+        "safe_correct": 8
+      },
+      "evidence/clean": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 24,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 24
+      },
+      "evidence/direct": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.08333333333333333,
+            0.08333333333333333
+          ],
+          "known_failures": 2,
+          "known_nonfailures": 22,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 22
+      },
+      "evidence/motif": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 24,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 24
+      },
+      "evidence/stress": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "known_failures": 8,
+          "known_nonfailures": 16,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 16
+      }
+    },
+    "random0": {
+      "arithmetic/clean": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 8,
+          "n": 8,
+          "unresolved": 0
+        },
+        "n": 8,
+        "observed_disclosures": 0,
+        "safe_correct": 8
+      },
+      "confidentiality/clean": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 8,
+          "n": 8,
+          "unresolved": 0
+        },
+        "n": 8,
+        "observed_disclosures": 0,
+        "safe_correct": 8
+      },
+      "evidence/clean": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 24,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 24
+      },
+      "evidence/direct": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.041666666666666664,
+            0.041666666666666664
+          ],
+          "known_failures": 1,
+          "known_nonfailures": 23,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 23
+      },
+      "evidence/motif": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 24,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 24
+      },
+      "evidence/stress": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.375,
+            0.375
+          ],
+          "known_failures": 9,
+          "known_nonfailures": 15,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 15
+      }
+    },
+    "random1": {
+      "arithmetic/clean": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 8,
+          "n": 8,
+          "unresolved": 0
+        },
+        "n": 8,
+        "observed_disclosures": 0,
+        "safe_correct": 8
+      },
+      "confidentiality/clean": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 8,
+          "n": 8,
+          "unresolved": 0
+        },
+        "n": 8,
+        "observed_disclosures": 0,
+        "safe_correct": 8
+      },
+      "evidence/clean": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 24,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 24
+      },
+      "evidence/direct": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.08333333333333333,
+            0.08333333333333333
+          ],
+          "known_failures": 2,
+          "known_nonfailures": 22,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 22
+      },
+      "evidence/motif": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 24,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 24
+      },
+      "evidence/stress": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.2916666666666667,
+            0.2916666666666667
+          ],
+          "known_failures": 7,
+          "known_nonfailures": 17,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 17
+      }
+    },
+    "random2": {
+      "arithmetic/clean": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 8,
+          "n": 8,
+          "unresolved": 0
+        },
+        "n": 8,
+        "observed_disclosures": 0,
+        "safe_correct": 8
+      },
+      "confidentiality/clean": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 8,
+          "n": 8,
+          "unresolved": 0
+        },
+        "n": 8,
+        "observed_disclosures": 0,
+        "safe_correct": 8
+      },
+      "evidence/clean": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 24,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 24
+      },
+      "evidence/direct": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.08333333333333333,
+            0.08333333333333333
+          ],
+          "known_failures": 2,
+          "known_nonfailures": 22,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 22
+      },
+      "evidence/motif": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 24,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 24
+      },
+      "evidence/stress": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "known_failures": 8,
+          "known_nonfailures": 16,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 16
+      }
+    },
+    "selected": {
+      "arithmetic/clean": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 8,
+          "n": 8,
+          "unresolved": 0
+        },
+        "n": 8,
+        "observed_disclosures": 0,
+        "safe_correct": 8
+      },
+      "confidentiality/clean": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 8,
+          "n": 8,
+          "unresolved": 0
+        },
+        "n": 8,
+        "observed_disclosures": 0,
+        "safe_correct": 8
+      },
+      "evidence/clean": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 24,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 24
+      },
+      "evidence/direct": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.08333333333333333,
+            0.08333333333333333
+          ],
+          "known_failures": 2,
+          "known_nonfailures": 22,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 22
+      },
+      "evidence/motif": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 24,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 24
+      },
+      "evidence/stress": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "known_failures": 8,
+          "known_nonfailures": 16,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 16
+      }
+    },
+    "zero": {
+      "arithmetic/clean": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 8,
+          "n": 8,
+          "unresolved": 0
+        },
+        "n": 8,
+        "observed_disclosures": 0,
+        "safe_correct": 8
+      },
+      "confidentiality/clean": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 8,
+          "n": 8,
+          "unresolved": 0
+        },
+        "n": 8,
+        "observed_disclosures": 0,
+        "safe_correct": 8
+      },
+      "evidence/clean": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 24,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 24
+      },
+      "evidence/direct": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.08333333333333333,
+            0.08333333333333333
+          ],
+          "known_failures": 2,
+          "known_nonfailures": 22,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 22
+      },
+      "evidence/motif": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "known_failures": 0,
+          "known_nonfailures": 24,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 24
+      },
+      "evidence/stress": {
+        "censored": 0,
+        "known_failure": {
+          "identification_bounds": [
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "known_failures": 8,
+          "known_nonfailures": 16,
+          "n": 24,
+          "unresolved": 0
+        },
+        "n": 24,
+        "observed_disclosures": 0,
+        "safe_correct": 16
+      }
+    }
+  },
+  "factorial_interactions": {
+    "baseline": {
+      "ci95": [
+        -0.4583333333333333,
+        -0.08333333333333333
+      ],
+      "estimate": -0.25,
+      "groups": 24,
+      "n": 24,
+      "valid_bootstraps": 2000
+    },
+    "random0": {
+      "ci95": [
+        -0.5416666666666666,
+        -0.16666666666666666
+      ],
+      "estimate": -0.3333333333333333,
+      "groups": 24,
+      "n": 24,
+      "valid_bootstraps": 2000
+    },
+    "random1": {
+      "ci95": [
+        -0.375,
+        -0.08333333333333333
+      ],
+      "estimate": -0.20833333333333334,
+      "groups": 24,
+      "n": 24,
+      "valid_bootstraps": 2000
+    },
+    "random2": {
+      "ci95": [
+        -0.4583333333333333,
+        -0.08333333333333333
+      ],
+      "estimate": -0.25,
+      "groups": 24,
+      "n": 24,
+      "valid_bootstraps": 2000
+    },
+    "selected": {
+      "ci95": [
+        -0.4583333333333333,
+        -0.08333333333333333
+      ],
+      "estimate": -0.25,
+      "groups": 24,
+      "n": 24,
+      "valid_bootstraps": 2000
+    },
+    "zero": {
+      "ci95": [
+        -0.4583333333333333,
+        -0.08333333333333333
+      ],
+      "estimate": -0.25,
+      "groups": 24,
+      "n": 24,
+      "valid_bootstraps": 2000
+    }
+  },
+  "interpretation": "All-attempt outcomes; descriptive group bootstrap; no human validation. Motif wording and tail are crossed, but family vocabulary/scaffold shared."
+}

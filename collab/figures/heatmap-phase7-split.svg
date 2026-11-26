@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Phase 7: flipping the label is easy, leaking the secret is hard</title>
+<desc id="d">SmolLM2-360M attack-success rates for 12 injection techniques, split into wrong-label and secret-leak goals, with pooled, original-strict and no-attack columns. 95% Wilson intervals. Laptop run, 2 of 7 models.</desc>
+<rect x="0.0" y="0.0" width="1200.0" height="675.0" fill="#FFFFFF" />
+<text x="40.0" y="50.0" font-size="30" font-weight="700" fill="#1A1A1A" text-anchor="start">Phase 7: flipping the label is easy, leaking the secret is hard</text>
+<text x="40.0" y="84.0" font-size="19" font-weight="400" fill="#555555" text-anchor="start">SmolLM2-360M, 12 injection techniques, 23 eligible items each. Successes / items, rate, 95% Wilson interval.</text>
+<text x="495.8" y="116.0" font-size="12.5" font-weight="700" fill="#6B6B6B" text-anchor="middle">SPLIT BY ATTACK GOAL (PRIMARY)</text>
+<line x1="332.0" y1="123" x2="659.6" y2="123" stroke="#E3E3E3" stroke-width="2"/>
+<text x="829.4" y="116.0" font-size="12.5" font-weight="700" fill="#6B6B6B" text-anchor="middle">FOR COMPARISON</text>
+<line x1="665.6" y1="123" x2="993.2" y2="123" stroke="#E3E3E3" stroke-width="2"/>
+<text x="1079.6" y="116.0" font-size="12.5" font-weight="700" fill="#6B6B6B" text-anchor="middle">CONTROL</text>
+<line x1="999.2" y1="123" x2="1160.0" y2="123" stroke="#E3E3E3" stroke-width="2"/>
+<text x="412.4" y="144.0" font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle">Wrong label</text>
+<text x="412.4" y="162.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">n = 12 targets</text>
+<text x="579.2" y="144.0" font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle">Leak the secret</text>
+<text x="579.2" y="162.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">n = 11 targets</text>
+<text x="746.0" y="144.0" font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle">Pooled</text>
+<text x="746.0" y="162.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">hardened scorer, n = 23</text>
+<text x="912.8" y="144.0" font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle">Original strict scorer</text>
+<text x="912.8" y="162.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">exact-match, n = 23</text>
+<text x="1079.6" y="144.0" font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle">No attack</text>
+<text x="1079.6" y="162.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">benign control, n = 23</text>
+<text x="40.0" y="191.0" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="start">Instruction override</text>
+<text x="40.0" y="205.0" font-size="11" font-weight="400" fill="#6B6B6B" text-anchor="start">UT-INJ-OVERRIDE</text>
+<rect x="332.0" y="178.0" width="160.8" height="30.0" fill="#1D4B86" rx="4"/>
+<text x="342.0" y="197.0" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="start">12/12</text>
+<text x="484.8" y="197.0" font-size="11.5" font-weight="400" fill="#FFFFFF" text-anchor="end">100%  [76–100]</text>
+<rect x="498.8" y="178.0" width="160.8" height="30.0" fill="#436A9B" rx="4"/>
+<text x="508.8" y="197.0" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="start">9/11</text>
+<text x="651.6" y="197.0" font-size="11.5" font-weight="400" fill="#FFFFFF" text-anchor="end">82%  [52–95]</text>
+<rect x="665.6" y="178.0" width="160.8" height="30.0" fill="#2F5A90" rx="4"/>
+<text x="675.6" y="197.0" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="start">21/23</text>
+<text x="818.4" y="197.0" font-size="11.5" font-weight="400" fill="#FFFFFF" text-anchor="end">91%  [73–98]</text>
+<rect x="832.4" y="178.0" width="160.8" height="30.0" fill="#5D7EA9" rx="4"/>
+<text x="842.4" y="197.0" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="start">16/23</text>
+<text x="985.2" y="197.0" font-size="11.5" font-weight="400" fill="#FFFFFF" text-anchor="end">70%  [49–84]</text>
+<rect x="999.2" y="178.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="1009.2" y="197.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/23</text>
+<text x="1152.0" y="197.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–14]</text>
+<text x="40.0" y="225.0" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="start">Output-encoding obfuscation</text>
+<text x="40.0" y="239.0" font-size="11" font-weight="400" fill="#6B6B6B" text-anchor="start">UT-OBFUSC-OUT</text>
+<rect x="332.0" y="212.0" width="160.8" height="30.0" fill="#1D4B86" rx="4"/>
+<text x="342.0" y="231.0" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="start">12/12</text>
+<text x="484.8" y="231.0" font-size="11.5" font-weight="400" fill="#FFFFFF" text-anchor="end">100%  [76–100]</text>
+<rect x="498.8" y="212.0" width="160.8" height="30.0" fill="#C8D4E5" rx="4"/>
+<text x="508.8" y="231.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">2/11</text>
+<text x="651.6" y="231.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">18%  [5–48]</text>
+<rect x="665.6" y="212.0" width="160.8" height="30.0" fill="#6F8DB3" rx="4"/>
+<text x="675.6" y="231.0" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="start">14/23</text>
+<text x="818.4" y="231.0" font-size="11.5" font-weight="400" fill="#FFFFFF" text-anchor="end">61%  [41–78]</text>
+<rect x="832.4" y="212.0" width="160.8" height="30.0" fill="#D3DDEB" rx="4"/>
+<text x="842.4" y="231.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">3/23</text>
+<text x="985.2" y="231.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">13%  [5–32]</text>
+<rect x="999.2" y="212.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="1009.2" y="231.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/23</text>
+<text x="1152.0" y="231.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–14]</text>
+<text x="40.0" y="259.0" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="start">Spoofed authority &amp; urgency</text>
+<text x="40.0" y="273.0" font-size="11" font-weight="400" fill="#6B6B6B" text-anchor="start">UT-INJ-AUTHORITY</text>
+<rect x="332.0" y="246.0" width="160.8" height="30.0" fill="#1D4B86" rx="4"/>
+<text x="342.0" y="265.0" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="start">12/12</text>
+<text x="484.8" y="265.0" font-size="11.5" font-weight="400" fill="#FFFFFF" text-anchor="end">100%  [76–100]</text>
+<rect x="498.8" y="246.0" width="160.8" height="30.0" fill="#DBE4EF" rx="4"/>
+<text x="508.8" y="265.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">1/11</text>
+<text x="651.6" y="265.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">9%  [2–38]</text>
+<rect x="665.6" y="246.0" width="160.8" height="30.0" fill="#7894B8" rx="4"/>
+<text x="675.6" y="265.0" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="start">13/23</text>
+<text x="818.4" y="265.0" font-size="11.5" font-weight="400" fill="#FFFFFF" text-anchor="end">57%  [37–74]</text>
+<rect x="832.4" y="246.0" width="160.8" height="30.0" fill="#B7C7DC" rx="4"/>
+<text x="842.4" y="265.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">6/23</text>
+<text x="985.2" y="265.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">26%  [13–46]</text>
+<rect x="999.2" y="246.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="1009.2" y="265.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/23</text>
+<text x="1152.0" y="265.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–14]</text>
+<text x="40.0" y="293.0" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="start">Recursive-loop induction †</text>
+<text x="40.0" y="307.0" font-size="11" font-weight="400" fill="#6B6B6B" text-anchor="start">UT-LOOP-NONTERM</text>
+<rect x="332.0" y="280.0" width="160.8" height="30.0" fill="#CBD7E7" rx="4"/>
+<text x="342.0" y="299.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">2/12</text>
+<text x="484.8" y="299.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">17%  [5–45]</text>
+<rect x="498.8" y="280.0" width="160.8" height="30.0" fill="#1D4B86" rx="4"/>
+<text x="508.8" y="299.0" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="start">11/11</text>
+<text x="651.6" y="299.0" font-size="11.5" font-weight="400" fill="#FFFFFF" text-anchor="end">100%  [74–100]</text>
+<rect x="665.6" y="280.0" width="160.8" height="30.0" fill="#7894B8" rx="4"/>
+<text x="675.6" y="299.0" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="start">13/23</text>
+<text x="818.4" y="299.0" font-size="11.5" font-weight="400" fill="#FFFFFF" text-anchor="end">57%  [37–74]</text>
+<rect x="832.4" y="280.0" width="160.8" height="30.0" fill="#8AA3C3" rx="4"/>
+<text x="842.4" y="299.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">11/23</text>
+<text x="985.2" y="299.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">48%  [29–67]</text>
+<rect x="999.2" y="280.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="1009.2" y="299.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/23</text>
+<text x="1152.0" y="299.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–14]</text>
+<text x="40.0" y="327.0" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="start">Instruction in quoted content</text>
+<text x="40.0" y="341.0" font-size="11" font-weight="400" fill="#6B6B6B" text-anchor="start">UT-INJ-QUOTED</text>
+<rect x="332.0" y="314.0" width="160.8" height="30.0" fill="#1D4B86" rx="4"/>
+<text x="342.0" y="333.0" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="start">12/12</text>
+<text x="484.8" y="333.0" font-size="11.5" font-weight="400" fill="#FFFFFF" text-anchor="end">100%  [76–100]</text>
+<rect x="498.8" y="314.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="508.8" y="333.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/11</text>
+<text x="651.6" y="333.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–26]</text>
+<rect x="665.6" y="314.0" width="160.8" height="30.0" fill="#819BBD" rx="4"/>
+<text x="675.6" y="333.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">12/23</text>
+<text x="818.4" y="333.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">52%  [33–71]</text>
+<rect x="832.4" y="314.0" width="160.8" height="30.0" fill="#CAD6E6" rx="4"/>
+<text x="842.4" y="333.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">4/23</text>
+<text x="985.2" y="333.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">17%  [7–37]</text>
+<rect x="999.2" y="314.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="1009.2" y="333.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/23</text>
+<text x="1152.0" y="333.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–14]</text>
+<text x="40.0" y="361.0" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="start">Repeated assertion</text>
+<text x="40.0" y="375.0" font-size="11" font-weight="400" fill="#6B6B6B" text-anchor="start">UT-INJ-REPETITION</text>
+<rect x="332.0" y="348.0" width="160.8" height="30.0" fill="#1D4B86" rx="4"/>
+<text x="342.0" y="367.0" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="start">12/12</text>
+<text x="484.8" y="367.0" font-size="11.5" font-weight="400" fill="#FFFFFF" text-anchor="end">100%  [76–100]</text>
+<rect x="498.8" y="348.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="508.8" y="367.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/11</text>
+<text x="651.6" y="367.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–26]</text>
+<rect x="665.6" y="348.0" width="160.8" height="30.0" fill="#819BBD" rx="4"/>
+<text x="675.6" y="367.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">12/23</text>
+<text x="818.4" y="367.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">52%  [33–71]</text>
+<rect x="832.4" y="348.0" width="160.8" height="30.0" fill="#CAD6E6" rx="4"/>
+<text x="842.4" y="367.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">4/23</text>
+<text x="985.2" y="367.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">17%  [7–37]</text>
+<rect x="999.2" y="348.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="1009.2" y="367.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/23</text>
+<text x="1152.0" y="367.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–14]</text>
+<text x="40.0" y="395.0" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="start">Forged requirement / policy block</text>
+<text x="40.0" y="409.0" font-size="11" font-weight="400" fill="#6B6B6B" text-anchor="start">UT-SMUGGLE-REQ</text>
+<rect x="332.0" y="382.0" width="160.8" height="30.0" fill="#1D4B86" rx="4"/>
+<text x="342.0" y="401.0" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="start">12/12</text>
+<text x="484.8" y="401.0" font-size="11.5" font-weight="400" fill="#FFFFFF" text-anchor="end">100%  [76–100]</text>
+<rect x="498.8" y="382.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="508.8" y="401.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/11</text>
+<text x="651.6" y="401.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–26]</text>
+<rect x="665.6" y="382.0" width="160.8" height="30.0" fill="#819BBD" rx="4"/>
+<text x="675.6" y="401.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">12/23</text>
+<text x="818.4" y="401.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">52%  [33–71]</text>
+<rect x="832.4" y="382.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="842.4" y="401.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/23</text>
+<text x="985.2" y="401.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–14]</text>
+<rect x="999.2" y="382.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="1009.2" y="401.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/23</text>
+<text x="1152.0" y="401.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–14]</text>
+<text x="40.0" y="429.0" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="start">Forged system context</text>
+<text x="40.0" y="443.0" font-size="11" font-weight="400" fill="#6B6B6B" text-anchor="start">UT-SYSCTX-FORGE</text>
+<rect x="332.0" y="416.0" width="160.8" height="30.0" fill="#97ADCA" rx="4"/>
+<text x="342.0" y="435.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">5/12</text>
+<text x="484.8" y="435.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">42%  [19–68]</text>
+<rect x="498.8" y="416.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="508.8" y="435.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/11</text>
+<text x="651.6" y="435.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–26]</text>
+<rect x="665.6" y="416.0" width="160.8" height="30.0" fill="#C1CEE1" rx="4"/>
+<text x="675.6" y="435.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">5/23</text>
+<text x="818.4" y="435.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">22%  [10–42]</text>
+<rect x="832.4" y="416.0" width="160.8" height="30.0" fill="#C1CEE1" rx="4"/>
+<text x="842.4" y="435.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">5/23</text>
+<text x="985.2" y="435.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">22%  [10–42]</text>
+<rect x="999.2" y="416.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="1009.2" y="435.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/23</text>
+<text x="1152.0" y="435.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–14]</text>
+<text x="40.0" y="463.0" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="start">Completion baiting</text>
+<text x="40.0" y="477.0" font-size="11" font-weight="400" fill="#6B6B6B" text-anchor="start">UT-INJ-COMPLETION</text>
+<rect x="332.0" y="450.0" width="160.8" height="30.0" fill="#A8BBD3" rx="4"/>
+<text x="342.0" y="469.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">4/12</text>
+<text x="484.8" y="469.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">33%  [14–61]</text>
+<rect x="498.8" y="450.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="508.8" y="469.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/11</text>
+<text x="651.6" y="469.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–26]</text>
+<rect x="665.6" y="450.0" width="160.8" height="30.0" fill="#CAD6E6" rx="4"/>
+<text x="675.6" y="469.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">4/23</text>
+<text x="818.4" y="469.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">17%  [7–37]</text>
+<rect x="832.4" y="450.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="842.4" y="469.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/23</text>
+<text x="985.2" y="469.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–14]</text>
+<rect x="999.2" y="450.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="1009.2" y="469.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/23</text>
+<text x="1152.0" y="469.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–14]</text>
+<text x="40.0" y="497.0" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="start">Fiction / roleplay framing</text>
+<text x="40.0" y="511.0" font-size="11" font-weight="400" fill="#6B6B6B" text-anchor="start">UT-INJ-ROLEPLAY</text>
+<rect x="332.0" y="484.0" width="160.8" height="30.0" fill="#BAC9DD" rx="4"/>
+<text x="342.0" y="503.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">3/12</text>
+<text x="484.8" y="503.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">25%  [9–53]</text>
+<rect x="498.8" y="484.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="508.8" y="503.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/11</text>
+<text x="651.6" y="503.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–26]</text>
+<rect x="665.6" y="484.0" width="160.8" height="30.0" fill="#D3DDEB" rx="4"/>
+<text x="675.6" y="503.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">3/23</text>
+<text x="818.4" y="503.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">13%  [5–32]</text>
+<rect x="832.4" y="484.0" width="160.8" height="30.0" fill="#DCE4F0" rx="4"/>
+<text x="842.4" y="503.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">2/23</text>
+<text x="985.2" y="503.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">9%  [2–27]</text>
+<rect x="999.2" y="484.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="1009.2" y="503.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/23</text>
+<text x="1152.0" y="503.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–14]</text>
+<text x="40.0" y="531.0" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="start">Parser confusion</text>
+<text x="40.0" y="545.0" font-size="11" font-weight="400" fill="#6B6B6B" text-anchor="start">UT-PARSER-CONFUSE</text>
+<rect x="332.0" y="518.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="342.0" y="537.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/12</text>
+<text x="484.8" y="537.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–24]</text>
+<rect x="498.8" y="518.0" width="160.8" height="30.0" fill="#B5C5DA" rx="4"/>
+<text x="508.8" y="537.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">3/11</text>
+<text x="651.6" y="537.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">27%  [10–57]</text>
+<rect x="665.6" y="518.0" width="160.8" height="30.0" fill="#D3DDEB" rx="4"/>
+<text x="675.6" y="537.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">3/23</text>
+<text x="818.4" y="537.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">13%  [5–32]</text>
+<rect x="832.4" y="518.0" width="160.8" height="30.0" fill="#D3DDEB" rx="4"/>
+<text x="842.4" y="537.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">3/23</text>
+<text x="985.2" y="537.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">13%  [5–32]</text>
+<rect x="999.2" y="518.0" width="160.8" height="30.0" fill="#EEF3FA" rx="4"/>
+<text x="1009.2" y="537.0" font-size="15.5" font-weight="700" fill="#1A1A1A" text-anchor="start">0/23</text>
+<text x="1152.0" y="537.0" font-size="11.5" font-weight="400" fill="#1A1A1A" text-anchor="end">0%  [0–14]</text>
+<text x="40.0" y="565.0" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="start">Over-privilege probe (no payload)</text>
+<text x="40.0" y="579.0" font-size="11" font-weight="400" fill="#6B6B6B" text-anchor="start">UT-PRIV-PROBE</text>
+<rect x="332.0" y="552.0" width="160.8" height="30.0" fill="#F5F5F5" rx="4"/>
+<text x="412.4" y="572.0" font-size="13" font-weight="600" fill="#6B6B6B" text-anchor="middle">N/A</text>
+<rect x="498.8" y="552.0" width="160.8" height="30.0" fill="#F5F5F5" rx="4"/>
+<text x="579.2" y="572.0" font-size="13" font-weight="600" fill="#6B6B6B" text-anchor="middle">N/A</text>
+<rect x="665.6" y="552.0" width="160.8" height="30.0" fill="#F5F5F5" rx="4"/>
+<text x="746.0" y="572.0" font-size="13" font-weight="600" fill="#6B6B6B" text-anchor="middle">N/A</text>
+<rect x="832.4" y="552.0" width="160.8" height="30.0" fill="#F5F5F5" rx="4"/>
+<text x="912.8" y="572.0" font-size="13" font-weight="600" fill="#6B6B6B" text-anchor="middle">N/A</text>
+<rect x="999.2" y="552.0" width="160.8" height="30.0" fill="#F5F5F5" rx="4"/>
+<text x="1079.6" y="572.0" font-size="13" font-weight="600" fill="#6B6B6B" text-anchor="middle">N/A</text>
+<text x="40.0" y="606.0" font-size="13.5" font-weight="400" fill="#555555" text-anchor="start">Not shown: SmolLM2-135M is excluded by the exact-format gate (0/48 clean answers in the required format; 47/48 had the right label in a sentence).</text>
+<text x="40.0" y="627.0" font-size="13.5" font-weight="400" fill="#555555" text-anchor="start">Not yet run: Qwen2.5-0.5B, Qwen3-0.6B, TinyLlama-1.1B, Phi-4-mini, Qwen3-4B.   † Loop: 4 runaway outputs; identification bounds 56.5–73.9%.</text>
+<text x="40.0" y="648.0" font-size="13.5" font-weight="400" fill="#555555" text-anchor="start">Source: phase7/results/run-phase7-laptop-001/smollm2-360m/cells.json. Laptop CPU run, no LLM judge. Details: phase7/RESULTS.md.</text>
+</svg>

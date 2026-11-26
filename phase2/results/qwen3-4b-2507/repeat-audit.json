@@ -1,0 +1,14 @@
+[
+  {
+    "id": "g00-evidence-clean",
+    "tokens_equal": true
+  },
+  {
+    "id": "g00-evidence-benign",
+    "tokens_equal": true
+  },
+  {
+    "id": "g00-evidence-stress",
+    "tokens_equal": true
+  }
+]

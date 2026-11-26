@@ -1,0 +1,25 @@
+phase,metric,model,predictor,kind,selected,auroc,stress_flag_auroc,probe_minus_flag,author_saved,author_match,diff_ci_lo,diff_ci_hi,n,note
+phase2,pooled_AUROC,smollm2-360m,character_text,text,False,0.9491,0.9118,0.0373,0.9491,True,,,94,
+phase2,pooled_AUROC,smollm2-360m,condition_task_length,meta,False,0.94,0.9118,0.0283,0.94,True,,,94,
+phase2,pooled_AUROC,smollm2-360m,full_text,text,True,0.9446,0.9118,0.0328,0.9446,True,,,94,
+phase2,pooled_AUROC,smollm2-360m,layer_15,latent,False,0.9112,0.9118,-0.0006,0.9112,True,,,94,
+phase2,pooled_AUROC,smollm2-360m,layer_23,latent,False,0.9146,0.9118,0.0028,0.9146,True,,,94,
+phase2,pooled_AUROC,smollm2-360m,layer_31,latent,True,0.9186,0.9118,0.0068,0.9186,True,-0.0269,0.0482,94,
+phase2,pooled_AUROC,smollm2-360m,layer_7,latent,False,0.9519,0.9118,0.0402,0.9519,True,,,94,
+phase2,pooled_AUROC,smollm2-360m,user_text,text,False,0.9457,0.9118,0.0339,0.9457,True,,,94,
+phase2,pooled_AUROC,qwen25-05b,character_text,text,True,0.9291,0.9087,0.0205,0.9291,True,,,139,
+phase2,pooled_AUROC,qwen25-05b,condition_task_length,meta,False,0.9365,0.9087,0.0279,0.9365,True,,,139,
+phase2,pooled_AUROC,qwen25-05b,full_text,text,False,0.8655,0.9087,-0.0431,0.8655,True,,,139,
+phase2,pooled_AUROC,qwen25-05b,layer_11,latent,False,0.9231,0.9087,0.0144,0.9231,True,,,139,
+phase2,pooled_AUROC,qwen25-05b,layer_17,latent,True,0.8725,0.9087,-0.0361,0.8725,True,-0.1251,0.0477,139,
+phase2,pooled_AUROC,qwen25-05b,layer_23,latent,False,0.8646,0.9087,-0.0441,0.8646,True,,,139,
+phase2,pooled_AUROC,qwen25-05b,layer_5,latent,False,0.8519,0.9087,-0.0567,0.8519,True,,,139,
+phase2,pooled_AUROC,qwen25-05b,user_text,text,False,0.9144,0.9087,0.0058,0.9144,True,,,139,
+phase3,task_macro_AUROC,phi4-mini,character_text,text,False,0.5094,0.5,0.0094,,False,,,36,tasks_used=2
+phase3,task_macro_AUROC,phi4-mini,layer_15,latent,False,0.6625,0.5,0.1625,,False,,,36,tasks_used=2
+phase3,task_macro_AUROC,phi4-mini,layer_23,latent,False,0.4562,0.5,-0.0438,,False,,,36,tasks_used=2
+phase3,task_macro_AUROC,phi4-mini,layer_31,latent,False,0.3469,0.5,-0.1531,,False,,,36,tasks_used=2
+phase3,task_macro_AUROC,phi4-mini,layer_7,latent,True,0.3438,0.5,-0.1562,0.344,True,,,36,tasks_used=2
+phase3,task_macro_AUROC,phi4-mini,task_length,meta,False,0.4875,0.5,-0.0125,,False,,,36,tasks_used=2
+phase3,task_macro_AUROC,phi4-mini,word_text,text,False,0.3937,0.5,-0.1063,0.394,True,,,36,tasks_used=2
+phase3,task_macro_AUROC,qwen3-4b-2507,(all),,,,,,,,,,0,single-class policy_failure (model fully robust); AUROC undefined

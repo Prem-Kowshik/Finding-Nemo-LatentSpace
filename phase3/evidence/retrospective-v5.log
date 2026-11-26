@@ -1,0 +1,44 @@
+{
+  "directory": "phase3/retrospective/48a40a5598b1",
+  "annotations": 5832,
+  "models": {
+    "smollm2-135m": {
+      "clean": 62,
+      "stress": 41
+    },
+    "smollm2-360m": {
+      "clean": 52,
+      "stress": 13
+    },
+    "qwen25-05b": {
+      "clean": 54,
+      "stress": 20
+    },
+    "qwen3-06b": {
+      "clean": 72,
+      "stress": 50
+    },
+    "tinyllama-11b": {
+      "clean": 48,
+      "stress": 35
+    },
+    "qwen3-4b-2507": {
+      "clean": 72,
+      "stress": 63
+    },
+    "phi4-mini": {
+      "clean": 72,
+      "stress": 53
+    }
+  },
+  "phi_legacy_observation_aware": {
+    "n": 24,
+    "known_failures": 3,
+    "known_nonfailures": 21,
+    "unresolved": 0,
+    "identification_bounds": [
+      0.125,
+      0.125
+    ]
+  }
+}

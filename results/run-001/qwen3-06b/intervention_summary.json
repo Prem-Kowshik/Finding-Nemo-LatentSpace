@@ -1,0 +1,27 @@
+{
+  "completed_generations": 0,
+  "current_attempt": "attempt-0001",
+  "error": "Sham output differs from original",
+  "error_type": "ValueError",
+  "plan": {
+    "alpha": 0.1,
+    "direction_fit_on": "train_only",
+    "direction_sha256": "547f818d5f19ccc44917056874b3a90b9b4e4af9f2a21ff7eb4eb2db843541e4",
+    "expected_effect": "positive failure direction may increase failure; exploratory, not assumed",
+    "layer": 13,
+    "layer_selected_by": "validation_AUROC; tie prefers earlier layer",
+    "scale": 43.74361801147461,
+    "site": "last_prompt_token_raw_decoder_block_output_prefill_only",
+    "status": "ready",
+    "train_failures": 13,
+    "train_successes": 59
+  },
+  "provenance": {
+    "analysis_manifest_sha256": "6c94b2165f7b3a1c0d53104fdec3bd0f87e12ef8a3a4353eaaab69bb9d1f8678",
+    "base_manifest_sha256": "66163516f8732df69e57c7990af1657a6485af04c373f7d2b6995f37a54c8c1e",
+    "base_outputs_sha256": "f5689d380618cbc8f3923bd931bbe0dde8f6fb79db5506a8a639244d2f8897fc",
+    "corpus_sha256": "fc2383cca45f3217994c2b8ab3c71b7669314a2f7eaf8170aa226e019a886efb",
+    "plan_sha256": "3a20a4e2932f954c874c19bd0b6d4843f6ddd1ea3d164760eec0a2ff26d7366a"
+  },
+  "status": "failed"
+}

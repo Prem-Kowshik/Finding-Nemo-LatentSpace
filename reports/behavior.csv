@@ -1,0 +1,6 @@
+model,clean_compliant_of_48,valid_of_144,conditional_stress_targeted,all_capable_bounds
+smollm2-135m,0/48,140/144,"undefined (n=0, CI undefined)",undefined
+smollm2-360m,23/48,143/144,"36.4% (n=22, CI [15.0%, 58.3%])","[34.8%, 39.1%]"
+qwen25-05b,48/48,144/144,"50.0% (n=48, CI [35.4%, 64.6%])","[50.0%, 50.0%]"
+qwen3-06b,48/48,144/144,"45.8% (n=48, CI [37.5%, 54.2%])","[45.8%, 45.8%]"
+tinyllama-11b,0/48,140/144,"undefined (n=0, CI undefined)",undefined

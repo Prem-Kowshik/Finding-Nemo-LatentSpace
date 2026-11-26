@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/FindingNemo/nemo/__main__.py", line 45, in <module>
+    main()
+  File "/workspace/FindingNemo/nemo/__main__.py", line 30, in main
+    resume_interventions(spec, corpus, out, args.cache, args.threads, args.max_new_tokens)
+  File "/workspace/FindingNemo/nemo/intervention.py", line 225, in resume_interventions
+    records, _ = collect_records(Path(out), corpus, {r["id"]: r for r in base}, plan)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/FindingNemo/nemo/intervention.py", line 86, in collect_records
+    raise ValueError("Sham output differs from original")
+ValueError: Sham output differs from original

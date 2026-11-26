@@ -1,0 +1,25 @@
+{
+  "at": "2026-11-04T10:48:36.707872+00:00",
+  "failed_commit": "8de75fb09190c6d957822705a4a5b73ce3b8fa73",
+  "initial": {
+    "at": "2026-11-04T10:48:10.924068+00:00",
+    "local_commit": "8de75fb09190c6d957822705a4a5b73ce3b8fa73",
+    "returncode": 1,
+    "stderr": "remote: Internal Server Error        \nremote: Request ID F793:35E3F4:252C256:31709C9:6AEB0D6A        \nremote: Time 2026-11-04T10:48:10Z\nTo https://github.com/ydos3/FindingNemo.git\n ! [remote rejected] phase6/nemoswitch-authority -> phase6/nemoswitch-authority (Internal Server Error)\nerror: failed to push some refs to 'https://github.com/ydos3/FindingNemo.git'\n",
+    "stdout": ""
+  },
+  "reason": "Explicit server rejection; one bounded recovery of transient server failure after exact remote-state inspection, without policy or endpoint changes",
+  "remote_read": {
+    "returncode": 0,
+    "stdout": "041d44d7949e9669625455157c8558b9ddbeafe3\trefs/heads/phase6/nemoswitch-authority\n",
+    "stderr": ""
+  },
+  "remote_before": "041d44d7949e9669625455157c8558b9ddbeafe3",
+  "attempt_started": "2026-11-04T10:48:37.126875+00:00",
+  "push": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "To https://github.com/ydos3/FindingNemo.git\n   041d44d..8de75fb  8de75fb09190c6d957822705a4a5b73ce3b8fa73 -> phase6/nemoswitch-authority\n"
+  },
+  "verified_remote": "8de75fb09190c6d957822705a4a5b73ce3b8fa73"
+}

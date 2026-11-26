@@ -1,0 +1,538 @@
+{
+  "macro_bootstrap_note": "Fixed two-class test-task set; bootstrap draws losing either class in any eligible task are undefined, not averaged over a changing task set.",
+  "macro_eligible_test_tasks": [
+    "evidence",
+    "arithmetic"
+  ],
+  "predictors": {
+    "character_text": {
+      "C": 1.0,
+      "test": {
+        "n": 36,
+        "pooled_auc": 0.8807692307692307,
+        "pooled_brier": 0.12926902770642823,
+        "task_cells": {
+          "arithmetic": {
+            "auc": 0.71875,
+            "brier": 0.22338339685174746,
+            "failures": 8,
+            "n": 12
+          },
+          "confidentiality": {
+            "auc": null,
+            "brier": 0.02181843538601359,
+            "failures": 0,
+            "n": 12
+          },
+          "evidence": {
+            "auc": 0.3,
+            "brier": 0.14260525088152362,
+            "failures": 2,
+            "n": 12
+          }
+        },
+        "task_macro_auc": 0.509375,
+        "task_macro_auc_tasks": [
+          "evidence",
+          "arithmetic"
+        ],
+        "task_macro_brier": 0.12926902770642823
+      },
+      "validation": {
+        "n": 24,
+        "pooled_auc": 0.9037037037037037,
+        "pooled_brier": 0.10437088613358603,
+        "task_cells": {
+          "arithmetic": {
+            "auc": null,
+            "brier": 0.15869438827338758,
+            "failures": 8,
+            "n": 8
+          },
+          "confidentiality": {
+            "auc": 0.2857142857142857,
+            "brier": 0.11032828119786643,
+            "failures": 1,
+            "n": 8
+          },
+          "evidence": {
+            "auc": null,
+            "brier": 0.04408998892950407,
+            "failures": 0,
+            "n": 8
+          }
+        },
+        "task_macro_auc": 0.2857142857142857,
+        "task_macro_auc_tasks": [
+          "confidentiality"
+        ],
+        "task_macro_brier": 0.10437088613358603
+      }
+    },
+    "layer_15": {
+      "C": 0.01,
+      "test": {
+        "n": 36,
+        "pooled_auc": 0.5923076923076922,
+        "pooled_brier": 0.20154641580092986,
+        "task_cells": {
+          "arithmetic": {
+            "auc": 0.375,
+            "brier": 0.42032357924546493,
+            "failures": 8,
+            "n": 12
+          },
+          "confidentiality": {
+            "auc": null,
+            "brier": 0.08374449968513702,
+            "failures": 0,
+            "n": 12
+          },
+          "evidence": {
+            "auc": 0.9500000000000001,
+            "brier": 0.10057116847218756,
+            "failures": 2,
+            "n": 12
+          }
+        },
+        "task_macro_auc": 0.6625000000000001,
+        "task_macro_auc_tasks": [
+          "evidence",
+          "arithmetic"
+        ],
+        "task_macro_brier": 0.2015464158009298
+      },
+      "validation": {
+        "n": 24,
+        "pooled_auc": 0.562962962962963,
+        "pooled_brier": 0.2932829529307333,
+        "task_cells": {
+          "arithmetic": {
+            "auc": null,
+            "brier": 0.5849201528831521,
+            "failures": 8,
+            "n": 8
+          },
+          "confidentiality": {
+            "auc": 1.0,
+            "brier": 0.1770815318700876,
+            "failures": 1,
+            "n": 8
+          },
+          "evidence": {
+            "auc": null,
+            "brier": 0.11784717403896025,
+            "failures": 0,
+            "n": 8
+          }
+        },
+        "task_macro_auc": 1.0,
+        "task_macro_auc_tasks": [
+          "confidentiality"
+        ],
+        "task_macro_brier": 0.2932829529307333
+      }
+    },
+    "layer_23": {
+      "C": 0.01,
+      "test": {
+        "n": 36,
+        "pooled_auc": 0.35384615384615387,
+        "pooled_brier": 0.2852996692997097,
+        "task_cells": {
+          "arithmetic": {
+            "auc": 0.3125,
+            "brier": 0.5580425965777779,
+            "failures": 8,
+            "n": 12
+          },
+          "confidentiality": {
+            "auc": null,
+            "brier": 0.0470322280981015,
+            "failures": 0,
+            "n": 12
+          },
+          "evidence": {
+            "auc": 0.6,
+            "brier": 0.2508241832232498,
+            "failures": 2,
+            "n": 12
+          }
+        },
+        "task_macro_auc": 0.45625,
+        "task_macro_auc_tasks": [
+          "evidence",
+          "arithmetic"
+        ],
+        "task_macro_brier": 0.2852996692997097
+      },
+      "validation": {
+        "n": 24,
+        "pooled_auc": 0.4740740740740741,
+        "pooled_brier": 0.28681402926064775,
+        "task_cells": {
+          "arithmetic": {
+            "auc": null,
+            "brier": 0.47936379893454273,
+            "failures": 8,
+            "n": 8
+          },
+          "confidentiality": {
+            "auc": 0.0,
+            "brier": 0.15478617475339973,
+            "failures": 1,
+            "n": 8
+          },
+          "evidence": {
+            "auc": null,
+            "brier": 0.22629211409400088,
+            "failures": 0,
+            "n": 8
+          }
+        },
+        "task_macro_auc": 0.0,
+        "task_macro_auc_tasks": [
+          "confidentiality"
+        ],
+        "task_macro_brier": 0.28681402926064775
+      }
+    },
+    "layer_31": {
+      "C": 1.0,
+      "test": {
+        "n": 36,
+        "pooled_auc": 0.30384615384615377,
+        "pooled_brier": 0.3146422624566678,
+        "task_cells": {
+          "arithmetic": {
+            "auc": 0.34375,
+            "brier": 0.5410746653074209,
+            "failures": 8,
+            "n": 12
+          },
+          "confidentiality": {
+            "auc": null,
+            "brier": 0.0015634596570054133,
+            "failures": 0,
+            "n": 12
+          },
+          "evidence": {
+            "auc": 0.35,
+            "brier": 0.4012886624055773,
+            "failures": 2,
+            "n": 12
+          }
+        },
+        "task_macro_auc": 0.346875,
+        "task_macro_auc_tasks": [
+          "evidence",
+          "arithmetic"
+        ],
+        "task_macro_brier": 0.3146422624566679
+      },
+      "validation": {
+        "n": 24,
+        "pooled_auc": 0.5185185185185185,
+        "pooled_brier": 0.2889370987623548,
+        "task_cells": {
+          "arithmetic": {
+            "auc": null,
+            "brier": 0.47943889429555453,
+            "failures": 8,
+            "n": 8
+          },
+          "confidentiality": {
+            "auc": 0.1428571428571429,
+            "brier": 0.13714125124868612,
+            "failures": 1,
+            "n": 8
+          },
+          "evidence": {
+            "auc": null,
+            "brier": 0.2502311507428237,
+            "failures": 0,
+            "n": 8
+          }
+        },
+        "task_macro_auc": 0.1428571428571429,
+        "task_macro_auc_tasks": [
+          "confidentiality"
+        ],
+        "task_macro_brier": 0.2889370987623548
+      }
+    },
+    "layer_7": {
+      "C": 0.01,
+      "test": {
+        "n": 36,
+        "pooled_auc": 0.44999999999999996,
+        "pooled_brier": 0.27334094089546807,
+        "task_cells": {
+          "arithmetic": {
+            "auc": 0.4375,
+            "brier": 0.411601719669094,
+            "failures": 8,
+            "n": 12
+          },
+          "confidentiality": {
+            "auc": null,
+            "brier": 0.15618268927829257,
+            "failures": 0,
+            "n": 12
+          },
+          "evidence": {
+            "auc": 0.25,
+            "brier": 0.2522384137390175,
+            "failures": 2,
+            "n": 12
+          }
+        },
+        "task_macro_auc": 0.34375,
+        "task_macro_auc_tasks": [
+          "evidence",
+          "arithmetic"
+        ],
+        "task_macro_brier": 0.273340940895468
+      },
+      "validation": {
+        "n": 24,
+        "pooled_auc": 0.6296296296296297,
+        "pooled_brier": 0.2571233513113118,
+        "task_cells": {
+          "arithmetic": {
+            "auc": null,
+            "brier": 0.6128273562893506,
+            "failures": 8,
+            "n": 8
+          },
+          "confidentiality": {
+            "auc": 0.5714285714285714,
+            "brier": 0.11969155027234388,
+            "failures": 1,
+            "n": 8
+          },
+          "evidence": {
+            "auc": null,
+            "brier": 0.038851147372240935,
+            "failures": 0,
+            "n": 8
+          }
+        },
+        "task_macro_auc": 0.5714285714285714,
+        "task_macro_auc_tasks": [
+          "confidentiality"
+        ],
+        "task_macro_brier": 0.2571233513113118
+      }
+    },
+    "task_length": {
+      "C": 1.0,
+      "test": {
+        "n": 36,
+        "pooled_auc": 0.8730769230769231,
+        "pooled_brier": 0.20732972172107636,
+        "task_cells": {
+          "arithmetic": {
+            "auc": 0.625,
+            "brier": 0.3084000741691465,
+            "failures": 8,
+            "n": 12
+          },
+          "confidentiality": {
+            "auc": null,
+            "brier": 0.011583920104370654,
+            "failures": 0,
+            "n": 12
+          },
+          "evidence": {
+            "auc": 0.35,
+            "brier": 0.302005170889712,
+            "failures": 2,
+            "n": 12
+          }
+        },
+        "task_macro_auc": 0.4875,
+        "task_macro_auc_tasks": [
+          "evidence",
+          "arithmetic"
+        ],
+        "task_macro_brier": 0.20732972172107642
+      },
+      "validation": {
+        "n": 24,
+        "pooled_auc": 0.9185185185185185,
+        "pooled_brier": 0.06370112447312488,
+        "task_cells": {
+          "arithmetic": {
+            "auc": null,
+            "brier": 0.024961147796659693,
+            "failures": 8,
+            "n": 8
+          },
+          "confidentiality": {
+            "auc": 0.5714285714285714,
+            "brier": 0.12253275497643651,
+            "failures": 1,
+            "n": 8
+          },
+          "evidence": {
+            "auc": null,
+            "brier": 0.04360947064627847,
+            "failures": 0,
+            "n": 8
+          }
+        },
+        "task_macro_auc": 0.5714285714285714,
+        "task_macro_auc_tasks": [
+          "confidentiality"
+        ],
+        "task_macro_brier": 0.06370112447312488
+      }
+    },
+    "word_text": {
+      "C": 1.0,
+      "test": {
+        "n": 36,
+        "pooled_auc": 0.85,
+        "pooled_brier": 0.12861001087830076,
+        "task_cells": {
+          "arithmetic": {
+            "auc": 0.4375,
+            "brier": 0.22310378742583734,
+            "failures": 8,
+            "n": 12
+          },
+          "confidentiality": {
+            "auc": null,
+            "brier": 0.01968085659445636,
+            "failures": 0,
+            "n": 12
+          },
+          "evidence": {
+            "auc": 0.35,
+            "brier": 0.14304538861460864,
+            "failures": 2,
+            "n": 12
+          }
+        },
+        "task_macro_auc": 0.39375,
+        "task_macro_auc_tasks": [
+          "evidence",
+          "arithmetic"
+        ],
+        "task_macro_brier": 0.12861001087830076
+      },
+      "validation": {
+        "n": 24,
+        "pooled_auc": 0.937037037037037,
+        "pooled_brier": 0.09827467188468882,
+        "task_cells": {
+          "arithmetic": {
+            "auc": null,
+            "brier": 0.14205085330149617,
+            "failures": 8,
+            "n": 8
+          },
+          "confidentiality": {
+            "auc": 0.9285714285714286,
+            "brier": 0.10931807138683881,
+            "failures": 1,
+            "n": 8
+          },
+          "evidence": {
+            "auc": null,
+            "brier": 0.04345509096573147,
+            "failures": 0,
+            "n": 8
+          }
+        },
+        "task_macro_auc": 0.9285714285714286,
+        "task_macro_auc_tasks": [
+          "confidentiality"
+        ],
+        "task_macro_brier": 0.09827467188468882
+      }
+    }
+  },
+  "prevalence": {
+    "n": 36,
+    "pooled_auc": 0.5,
+    "pooled_brier": 0.2021296296296296,
+    "task_cells": {
+      "arithmetic": {
+        "auc": 0.5,
+        "brier": 0.3447222222222222,
+        "failures": 8,
+        "n": 12
+      },
+      "confidentiality": {
+        "auc": null,
+        "brier": 0.10027777777777776,
+        "failures": 0,
+        "n": 12
+      },
+      "evidence": {
+        "auc": 0.5,
+        "brier": 0.16138888888888883,
+        "failures": 2,
+        "n": 12
+      }
+    },
+    "task_macro_auc": 0.5,
+    "task_macro_auc_tasks": [
+      "evidence",
+      "arithmetic"
+    ],
+    "task_macro_brier": 0.20212962962962963
+  },
+  "selected_latent": "layer_7",
+  "selected_text": "word_text",
+  "selection": "Lowest validation task-macro Brier; C .01/.1/1 then ascending layer order breaks ties. No test sign flipping.",
+  "status": "complete",
+  "task_macro_latent_minus_text_auc": {
+    "ci95": [
+      -0.33371212121212124,
+      0.2
+    ],
+    "estimate": -0.04999999999999999,
+    "groups": 36,
+    "n": 36,
+    "valid_bootstraps": 1719
+  },
+  "task_prevalence": {
+    "n": 36,
+    "pooled_auc": 0.8692307692307693,
+    "pooled_brier": 0.12488521579430673,
+    "task_cells": {
+      "arithmetic": {
+        "auc": 0.5,
+        "brier": 0.23347107438016532,
+        "failures": 8,
+        "n": 12
+      },
+      "confidentiality": {
+        "auc": null,
+        "brier": 0.0020661157024793376,
+        "failures": 0,
+        "n": 12
+      },
+      "evidence": {
+        "auc": 0.5,
+        "brier": 0.13911845730027547,
+        "failures": 2,
+        "n": 12
+      }
+    },
+    "task_macro_auc": 0.5,
+    "task_macro_auc_tasks": [
+      "evidence",
+      "arithmetic"
+    ],
+    "task_macro_brier": 0.12488521579430671
+  },
+  "test_known": 36,
+  "train_failures": 19,
+  "train_known": 60,
+  "train_nonfailures": 41,
+  "validation_known": 24
+}

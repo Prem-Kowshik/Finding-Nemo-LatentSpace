@@ -1,0 +1,7 @@
+--require-five
+Five-model requirement NOT satisfied: 0/5 complete runs
+exit_code=2
+
+--require-study
+Full-study requirement NOT satisfied: 0/5 base runs; stages={}
+exit_code=2

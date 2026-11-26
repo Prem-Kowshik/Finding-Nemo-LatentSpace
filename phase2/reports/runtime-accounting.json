@@ -1,0 +1,134 @@
+{
+  "earliest_start": "2026-11-02T03:08:03.711379+00:00",
+  "latest_complete": "2026-11-02T21:57:53.772963+00:00",
+  "models": [
+    {
+      "allocated_seconds": {
+        "base": 1567.276851264999,
+        "companion": 0,
+        "intervention": 0,
+        "verification": 8.04704883300019
+      },
+      "counts": {
+        "base": 648,
+        "companion": 0,
+        "intervention": 0,
+        "verification": 6
+      },
+      "load_hash_seconds": 3.2651908160000858,
+      "model": "smollm2-135m",
+      "model_wall_seconds": 1590.464949,
+      "total_measured_generation_seconds": 1575.3239000979993
+    },
+    {
+      "allocated_seconds": {
+        "base": 1594.4653298989974,
+        "companion": 616.4738342146687,
+        "intervention": 1232.9476684293375,
+        "verification": 9.118163782999545
+      },
+      "counts": {
+        "base": 648,
+        "companion": 216,
+        "intervention": 432,
+        "verification": 6
+      },
+      "load_hash_seconds": 5.566204816999743,
+      "model": "smollm2-360m",
+      "model_wall_seconds": 3501.735365,
+      "total_measured_generation_seconds": 3453.004996326003
+    },
+    {
+      "allocated_seconds": {
+        "base": 1136.5624805949992,
+        "companion": 305.7871341596692,
+        "intervention": 611.5742683193384,
+        "verification": 15.659543525000117
+      },
+      "counts": {
+        "base": 648,
+        "companion": 216,
+        "intervention": 432,
+        "verification": 6
+      },
+      "load_hash_seconds": 5.767648707000262,
+      "model": "qwen25-05b",
+      "model_wall_seconds": 2121.452075,
+      "total_measured_generation_seconds": 2069.583426599007
+    },
+    {
+      "allocated_seconds": {
+        "base": 1029.7545855130102,
+        "companion": 0,
+        "intervention": 0,
+        "verification": 9.407335886999135
+      },
+      "counts": {
+        "base": 648,
+        "companion": 0,
+        "intervention": 0,
+        "verification": 6
+      },
+      "load_hash_seconds": 7.370566293999218,
+      "model": "qwen3-06b",
+      "model_wall_seconds": 1056.133734,
+      "total_measured_generation_seconds": 1039.1619214000093
+    },
+    {
+      "allocated_seconds": {
+        "base": 6253.252293853995,
+        "companion": 0,
+        "intervention": 0,
+        "verification": 62.722848972000065
+      },
+      "counts": {
+        "base": 648,
+        "companion": 0,
+        "intervention": 0,
+        "verification": 6
+      },
+      "load_hash_seconds": 7.5727701779997005,
+      "model": "tinyllama-11b",
+      "model_wall_seconds": 6335.63843,
+      "total_measured_generation_seconds": 6315.975142825995
+    },
+    {
+      "allocated_seconds": {
+        "base": 30985.74229560394,
+        "companion": 0,
+        "intervention": 0,
+        "verification": 249.09693159599556
+      },
+      "counts": {
+        "base": 648,
+        "companion": 0,
+        "intervention": 0,
+        "verification": 6
+      },
+      "load_hash_seconds": 33.122239694999735,
+      "model": "qwen3-4b-2507",
+      "model_wall_seconds": 31291.885211,
+      "total_measured_generation_seconds": 31234.839227199936
+    },
+    {
+      "allocated_seconds": {
+        "base": 21700.33075455796,
+        "companion": 0,
+        "intervention": 0,
+        "verification": 83.70486065799196
+      },
+      "counts": {
+        "base": 648,
+        "companion": 0,
+        "intervention": 0,
+        "verification": 6
+      },
+      "load_hash_seconds": 39.79009738399327,
+      "model": "phi4-mini",
+      "model_wall_seconds": 21856.851887,
+      "total_measured_generation_seconds": 21784.03561521595
+    }
+  ],
+  "note": "Wall includes loading, analysis, verification and checkpoint gaps. Primary intervention allocations exclude unchanged benign companions; all generation totals include them. Additional no-capture audit runs are recorded separately.",
+  "wall_seconds": 67790.061584
+}

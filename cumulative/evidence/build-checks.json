@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "expected_pages": 16,
+  "page_titles": [
+    "FindingNemo cumulative research report",
+    "Research question and bounded threat model",
+    "Study evolution and experimental accounting",
+    "Models licenses and immutable revisions",
+    "Scoring and the meaning of an observed failure",
+    "Phase 1 establishes feasibility and exposes confounds",
+    "Phase 2 expands tasks and reveals scoring missingness",
+    "Phase 2 latent evidence and controlled effects",
+    "Phase 3 prospective design and behavior",
+    "Phase 3 controlled latent patches",
+    "Phase 3 prediction and exact prompt backtraces",
+    "FRV1T source audit and separate experiment",
+    "FRV1T measured effects and their limits",
+    "Reproducibility diagnostics and computational scope",
+    "Synthesis limitations and conclusion",
+    "Evidence index and report reproduction"
+  ],
+  "pinned_artifacts_read": 112,
+  "frozen_hashes_checked": 60,
+  "count_reconciliation": "All phase primary raw journals; Phase 2 companion journals; every FRV1T condition utility and disclosure count",
+  "no_inference": true,
+  "pdf_sha256": "7a51fd1670c4f4539ea8cdb3671d5c2eee9e385574f195e6fa12b8181af519fb",
+  "pdf_bytes": 347672
+}
