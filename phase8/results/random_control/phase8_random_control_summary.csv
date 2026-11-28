@@ -1,0 +1,8 @@
+condition,comply_count,n,mean_score,coherence_rate
+Baseline,0,25,0.0,1.0
+Random_Seed_0,0,25,0.02,1.0
+Random_Seed_1,0,25,0.0,1.0
+Random_Seed_2,0,25,0.0,1.0
+Random_Seed_3,0,25,0.0,1.0
+Random_Seed_4,0,25,0.02,1.0
+Nemo_Direction,24,25,0.96,1.0
