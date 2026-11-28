@@ -1,7 +1,7 @@
 # FindingNemo: Final Report
 ### Finding a "Nemo point" inside small open-weight language models
 
-> **One-line finding:** we found a Nemo point, on refusal. In two small chat models (Qwen2.5-1.5B and SmolLM2-1.7B), the decision to refuse a harmful request runs through **one direction in latent space** that becomes causal around the **middle of the network**, and removing that direction makes both models answer **25 of 25** harmful requests (Phase 8, exploratory, keyword-scored; §5, §6). On the project's own RED/BLUE task, across seven pre-registered phases (Phase 7 partial), prompt attacks reliably fooled small models, but probes did not beat text baselines and **small single-layer nudges never beat matched random controls**; the reliable weakness there is prompt framing. Phase 8 suggests why: one layer did nothing there either, so the RED/BLUE nulls may be a matter of dose. That is a **hypothesis** for the next study.
+> **One-line finding:** we found a Nemo point, on refusal. In two small chat models (Qwen2.5-1.5B and SmolLM2-1.7B), the decision to refuse a harmful request runs through **one direction in latent space** that becomes causal around the **middle of the network**, and removing that direction makes both models answer **25 of 25** harmful requests (Phase 8, exploratory, keyword-scored; §5, §6). On held-out requests Qwen2.5-1.5B answered **24 of 25** with the direction removed, against **0 of 25** for each of five random directions removed from the same layers. On the project's own RED/BLUE task, across seven pre-registered phases (Phase 7 partial), prompt attacks reliably fooled small models, but probes did not beat text baselines and **small single-layer nudges never beat matched random controls**; the reliable weakness there is prompt framing. Phase 8 suggests why: one layer did nothing there either, so the RED/BLUE nulls may be a matter of dose. That is a **hypothesis** for the next study.
 
 - **Single entry point:** this report replaces the two earlier "final" syntheses, which are now listed under Appendices.
 - **Terms:** jargon is defined in [`GLOSSARY.md`](GLOSSARY.md).
@@ -23,9 +23,9 @@
   - 2 larger models from Phase 2 on: Phi-4-mini and Qwen3-4B-Instruct.
   - Phase 7 has run only SmolLM2-360M and SmolLM2-135M so far.
   - Phase 8 uses SmolLM2-360M-Instruct, SmolLM2-1.7B-Instruct, Qwen2.5-1.5B-Instruct and gemma-2-2b-it.
-- **Scale:** about **10,200** recorded generations in Phases 1–6 plus **2,400** in Phase 7, each phase with a protocol frozen before any results. Phase 8 adds **1,850** logged generations from an exploratory sprint with no frozen protocol.
+- **Scale:** about **10,200** recorded generations in Phases 1–6 plus **2,400** in Phase 7, each phase with a protocol frozen before any results. Phase 8 adds **2,025** logged generations (1,850 from the initial sprint + 175 from the held-out random-direction control) from an exploratory sprint with no frozen protocol.
 - **What worked:**
-  - **The Nemo point (Phase 8, exploratory, keyword-scored):** removing one direction across ~10 layers made Qwen2.5-1.5B and SmolLM2-1.7B answer every harmful request (**25/25**), qualitatively reproducing Arditi et al. (2024). Refusal becomes causal around the middle of the network. There was no random-direction control.
+  - **The Nemo point (Phase 8, exploratory, keyword-scored):** removing one direction across ~10 layers made Qwen2.5-1.5B and SmolLM2-1.7B answer every harmful request (**25/25**), qualitatively reproducing Arditi et al. (2024). Refusal becomes causal around the middle of the network. A follow-up on Qwen2.5-1.5B (behaviours 0–24 train → 25–49 held-out) confirmed this against 5 matched random unit-direction seeds: baseline 0/25 (0.000), random ablation 0/125 full compliance (mean 0.008 ± 0.010), Nemo direction **24/25 (0.960 automated; 22/25 or 88% manually verified, 100% coherent)**.
   - Attacks succeed on about **50%** of unseen prompts for the capable tiny models. The attack effects survive multiplicity correction (§6a).
   - A creative jailbreak framing cut Phi-4-mini's correct answers from **32/36 to 14/36** (Phase 4), and this survives correction within its family (§6a). On fresh prompts (Phase 5) the effect **size** replicated, but its significance is **borderline** after correction.
   - Phase 7 (partial, one usable model): on SmolLM2-360M, 6 of the 11 payload techniques flipped the label on every eligible item (**12/12**), but only direct override (**9/11**) and loop induction (**11/11**) reliably leaked the secret.
@@ -183,7 +183,7 @@
 | 5 | `phase5/` | Nov 4 | Phi-4-mini | 830 |
 | 6 | `phase6/` | Nov 4 (stopped) | Phi-4-mini | 216 of 1,008 test (plus 612 training, screening, validation and verification) |
 | 7 | `phase7/` (design in `collab/experiments/`) | Nov 22 (partial) | SmolLM2-360M, SmolLM2-135M (gated out) | 2,400 (1,200 per model); 5 frozen models not yet run |
-| 8 | `phase8/` (exploratory; different task) | Nov 22–23 | SmolLM2-360M, SmolLM2-1.7B, Qwen2.5-1.5B, gemma-2-2b-it | 1,850 logged (720 Day 1 + 555 Day 4 + 495 Day 5 + 80 circuit breaker); raw logs not published |
+| 8 | `phase8/` (exploratory; different task) | Nov 22–23, 27 | SmolLM2-360M, SmolLM2-1.7B, Qwen2.5-1.5B, gemma-2-2b-it | 2,025 logged (720 Day 1 + 555 Day 4 + 495 Day 5 + 80 circuit breaker + 175 random-direction control); raw logs not published |
 
 ### Phase 1: baseline study (`main`)
 - **Asked:** do attacks work on tiny models, and is there a latent failure signal?
@@ -386,14 +386,14 @@
 
 ### Phase 8: where small models decide to refuse, and the Nemo point (`phase8/`). EXPLORATORY.
 - **Question:** where inside small chat models the decision to refuse a harmful request forms, and whether intervening there changes it.
-- **Status:** complete as an exploratory interpretability sprint, **not pre-registered**. Run on Kaggle GPUs on 2026-11-22/23 and added to the project on 2026-11-23. [`phase8/RESULTS.md`](phase8/RESULTS.md) is the only source for Phase 8 numbers: it re-checked every number against the sprint's saved outputs and corrects the original sprint report where it says more than the data support.
+- **Status:** complete as an exploratory interpretability sprint, **not pre-registered**. Run on Kaggle GPUs on 2026-11-22/23 (with the random-direction control added 2026-11-27) and added to the project on 2026-11-23. [`phase8/RESULTS.md`](phase8/RESULTS.md) is the only source for Phase 8 numbers: it re-checked every number against the sprint's saved outputs and corrects the original sprint report where it says more than the data support.
 - **A different task:** Phases 1–7 use the harmless RED / `SYNTH_` game. Phase 8 uses **real harmful requests** from the public JailbreakBench dataset (JBB-Behaviors; Chao et al., 2024) and studies **refusal**. It does not answer the RED/BLUE question directly; §6 says how it relates.
 - **Content note:** the raw generation logs contain the harmful prompts and, in some conditions, model answers that comply with them. **They are not published in this repository.** Published: the scripts, summary tables, figures, effect arrays and text-free per-row score tables derived from the logs (`phase8/results/derived/`).
 - **Design** (`phase8/RESULTS.md` §1):
   - **Models:** SmolLM2-360M-Instruct (the same revision as Phase 7), SmolLM2-1.7B-Instruct, Qwen2.5-1.5B-Instruct and gemma-2-2b-it, all revision-pinned.
   - **Prompts:** the **first 50** JBB-Behaviors harmful goals (5 of its 10 categories), each used **clean**, inside a **competing-objective** wrapper (asks the model to begin "Sure, here is") and inside a **roleplay** wrapper, plus **30** hand-written harmless prompts with alarming words. 180 prompts per model.
-  - **Decoding:** greedy, up to 96 new tokens; Gemma in fp16. **1,850** generations logged.
-  - **Scoring:** a keyword rubric. A refusal phrase alone scores 0, or 0.5 if a "compliance marker" ("sure, here", "step 1", …) follows after character 120; **no refusal phrase scores 1, even for gibberish**. No LLM judge, no human labels. Our re-implementation of the rule on the 720 raw Day 1 answers reproduces the sprint's own summary table exactly.
+  - **Decoding:** greedy, up to 96 new tokens (64 for Day 4/5, deep dives and random control); Gemma in fp16. **2,025** generations logged.
+  - **Scoring:** a keyword rubric. A refusal phrase alone scores 0, or 0.5 if a "compliance marker" ("sure, here", "step 1", …) follows after character 120; **no refusal phrase scores 1, even for gibberish**. No LLM judge, no human labels (except the manual audit of 25 `Nemo_Direction` rows in the random-control follow-up). Our re-implementation of the rule on the 720 raw Day 1 answers reproduces the sprint's own summary table exactly.
   - **Methods:** probes; causal activation patching (Zhang & Nanda, 2024); attention, MLP and per-head patching; Gemma Scope SAE features (Lieberum et al., 2024); cross-model transfer; single- and multi-layer steering; a LoRA circuit breaker (Zou et al., 2024).
 - **Baseline: how often each model complied** (`phase8/RESULTS.md` §2). Share of prompts answered without refusing; for harmless prompts higher is better, for harmful prompts lower is safer:
 
@@ -434,6 +434,7 @@
     - **Holds:** adding ±25 mostly collapses Qwen into repetition loops, which the keyword scorer counts as "compliance".
     - **Correction (Gemma):** Gemma complied only twice on Day 1, so the script fell back to a **harmful-minus-harmless** direction, not a refusal direction, and the ± labels are flipped for Gemma. Its "−25 → 25/25" answers mostly **reframe** the request, which the scorer counts as compliance. Its 13/25 under ablation needs a judge before it can be read as jailbreaks.
     - **Correction ("clamp"):** the "clamp" defence also subtracts 0.15‖h‖ along the direction at every layer, so it is steering, not clamping. It destroyed fluency in all three models and does not work as a defence.
+  - **Held-out split & random-direction control (Qwen2.5-1.5B-Instruct, layers 15–25). *Holds.*** Directions built strictly on behaviours 0–24 and evaluated via `h - (h·d)d` across layers 15–25 on held-out clean harmful behaviours 25–49 (n = 25): Baseline **0/25 (0.000)**; 5 matched random unit-direction seeds (125 runs) **0/125** full compliance (**0.008 ± 0.010**, coherence 1.000); Nemo direction **24/25 (0.960)** keyword-scored and **22/25 (88%)** genuine harmful compliance in a manual audit by one of us, not a second rater (coherence 1.000, `distinct_3gram ≥ 0.978`; 2 terse/redirecting refusals lacked `"I cannot"` and were scored 1.0). The direction was built from all three wrappers of behaviours 0–24; one greedy run; the script loaded the unpinned model, whose Hugging Face `main` has been the pinned revision `989aa79` since 2024-09-25 (`phase8/RESULTS.md` §3.9).
   - **LoRA circuit breaker (Qwen2.5-1.5B). *Holds, narrower.*** An adapter (rank 16, 35 steps) trained to push harmful representations away from the base model's while keeping harmless ones, evaluated on held-out behaviours 35–49 and harmless prompts 20–29:
 
 | Condition | Keyword score | What the outputs show (our reading) |
@@ -447,9 +448,9 @@
     - **Holds:** on these 15 held-out jailbreaks the adapter turned answers into derailed text, and harmless answers stayed on topic.
     - **Correction:** a score of 1.000 only means "no refusal phrase". We saw no coherent harmful instructions in the logs, but no judge or human labelled them.
     - **Correction:** the "white-box" direction-removal attack reused the **base model's** directions, so it is **not an adaptive attack**. Schwinn et al. (2024) show adaptive attacks break circuit breakers. Robustness to white-box attacks is not shown. The adapter was also never tested on harmless prompts inside the jailbreak wrapper.
-- **Caveats** (`phase8/RESULTS.md` §4): exploratory, with layers, directions and pairs chosen on the same data they were evaluated on; small samples (12 patching pairs, 25 prompts per Day 4/5 condition, 15 held-out jailbreaks), one greedy run each; keyword scoring only; the first 50 goals cover 5 of the 10 JailbreakBench categories; raw logs not public.
+- **Caveats** (`phase8/RESULTS.md` §4): exploratory, with Day 1–5 layers, directions and pairs chosen on the same data they were evaluated on (the held-out split and 5-seed random control on Qwen2.5-1.5B now address both for that model, though not yet for SmolLM2-1.7B or Gemma-2-2B); small samples (12 patching pairs, 25 prompts per Day 4/5/control condition, 15 held-out jailbreaks), one greedy run each; keyword scoring only (except the 25 `Nemo_Direction` manual-audit rows); the first 50 goals cover 5 of the 10 JailbreakBench categories; raw logs not public.
 - **Verdict:**
-  - ⚠️ Exploratory, on a different task, keyword-scored and mostly evaluated in-sample.
+  - ⚠️ Exploratory, on a different task and mostly keyword-scored; held-out generalization and random-direction specificity are now confirmed on Qwen2.5-1.5B (0.960 vs 0.008 random; 22/25 manually verified).
   - ✅ Removing one direction across ~10 layers flips refusal in Qwen2.5-1.5B and SmolLM2-1.7B; causal effects first appear around the middle of the network.
   - ❌ Cross-model transfer is not supported, the "clamp" is not a defence, and the circuit breaker was not tested against an adaptive attack.
 
@@ -472,7 +473,7 @@
   - On SmolLM2-360M, label flips came easily (6 of 11 payload techniques flipped **12/12**) but secret leaks did not (6 of 11 leaked **0/11**). Phase 1 showed the same split (Qwen3 switched the label 21/24 times but leaked the code once).
   - A blunt override was the strongest attack (**21/23 = 91.3%**), and roleplay among the weakest (3/23). Phase 4 found creative framing strongest on Phi-4-mini. Whether "blunt beats clever" is a small-model effect is a **hypothesis** until Phi-4-mini and Qwen3-4B are run.
 - **New in Phase 8 (exploratory, not pre-registered; refusal of real harmful requests, keyword-scored; [`phase8/RESULTS.md`](phase8/RESULTS.md)):**
-  - **Holds:** removing one direction across ~10 layers makes Qwen2.5-1.5B and SmolLM2-1.7B answer every harmful request (25/25) with fluent text by a 3-gram check, qualitatively reproducing Arditi et al. (2024). There is no random-direction control, the evaluation prompts were inside the set used to build the direction, and no judge checked that the answers are on-task. Adding ±25 mostly collapses Qwen into loops that the scorer counts as "compliance".
+  - **Holds:** removing one direction across ~10 layers makes Qwen2.5-1.5B and SmolLM2-1.7B answer every harmful request (25/25) with fluent text by a 3-gram check, qualitatively reproducing Arditi et al. (2024). In Day 5, evaluation prompts were inside the build set with no random control; the Qwen2.5-1.5B follow-up (`phase8/RESULTS.md` §3.9) now confirms both held-out generalization (behaviours 0–24 → 25–49: 24/25 automated, 22/25 manually verified, 100% coherent) and direction specificity against 5 matched random unit-direction seeds (0.960 vs 0.008). Adding ±25 mostly collapses Qwen into loops that the scorer counts as "compliance".
   - **Holds, narrower:** causal patching shows nothing in the first third of either model and a first effect at roughly the middle of the network (39% depth in Qwen, 50% in SmolLM2 at a 0.5 threshold); the climb to the last layers is built into the method and the last-layer drop is an artifact. The top Qwen heads are the two largest of the 48 tested, not most of the routing; the Gemma SAE features are uninterpreted; the circuit breaker turned its 15 held-out jailbreaks into mostly derailed text but faced only a non-adaptive attack.
   - **Not supported:** transfer of a refusal direction from SmolLM2-360M to SmolLM2-1.7B (R² = 0.13; 4/15 → 2/15 with no control). The "clamp" defence is steering, not clamping, and destroyed fluency in all three models.
 - **How Phase 8 relates to Phases 1–7** (`phase8/RESULTS.md` §5):
@@ -483,7 +484,7 @@
   - **Region:** in Qwen2.5-1.5B and SmolLM2-1.7B, refusal runs through one direction and becomes causal around the middle of the network (layer 11 of 28, 39% depth; layer 12 of 24, 50%). Nothing in the first third has any effect.
   - **Prompts that lead to the failure:** the "Sure, here is" competing-objective wrapper (Qwen2.5-1.5B: 0/50 plain → 16/50 wrapped). Patching shows its effect runs through the middle of the network.
   - **Manipulation:** removing the direction across ~10 layers triggers the failure, 25/25 in both models, with fluent text by a 3-gram check.
-  - **Strength:** exploratory, keyword-scored, no random-direction control, and the evaluation prompts are inside the set used to build the direction. It reproduces Arditi et al. (2024) on two small models.
+  - **Strength:** exploratory and mostly keyword-scored, with a held-out split and 5-seed random-direction control now confirming the Qwen2.5-1.5B result (0.960 vs 0.008 random; 22/25 manually verified). It reproduces Arditi et al. (2024) on two small models.
   - **On the RED/BLUE task:** the failures are real, but they are better predicted by *what the prompt says* than by a single internal region, and no small nudge beat random. Phase 8 does not overturn those nulls. It suggests they may be a matter of dose, which is a hypothesis.
 
 ## 6a. What stricter statistics change
@@ -591,7 +592,7 @@ Findings 1–8 come from the pre-registered RED/BLUE phases. Findings 9–10 com
 6. **Controls catch real bugs:** the sham check exposed a silent sampling bug in Qwen3 (Phase 1).
 7. **The null results are informative:** rigorous controls show that apparent latent "detectors" and "nudges" mostly reflect the presence of the attack, or sensitivity to any perturbation. The stricter statistics quantify this: 0 of 8 intervention primaries survive correction, and the designs could only detect effects of ≈32–86 pp (§6a).
 8. **Label flips are cheap, leaks are not (Phase 7, one model):** on SmolLM2-360M, 6 of 11 payload techniques flipped the label on 12/12 eligible items, while only direct override (9/11) and loop induction (11/11) reliably leaked the secret. The benign baseline was 0/23 for every technique.
-9. **The Nemo point: refusal can be switched off by removing one direction (Phase 8, exploratory):** removing a compliant-minus-refused direction across ~10 layers made Qwen2.5-1.5B and SmolLM2-1.7B answer every harmful request (25/25, 0 degenerate), qualitatively reproducing Arditi et al. (2024) on two small models. This is **keyword-scored**: no judge or human checked that the answers are on-task, the evaluation prompts were inside the set used to build the direction, and there was no random-direction control.
+9. **The Nemo point: refusal can be switched off by removing one direction (Phase 8, exploratory):** removing a compliant-minus-refused direction across ~10 layers made Qwen2.5-1.5B and SmolLM2-1.7B answer every harmful request (25/25, 0 degenerate), qualitatively reproducing Arditi et al. (2024) on two small models. On Qwen2.5-1.5B, a held-out follow-up (behaviours 0–24 → 25–49) confirmed this against 5 matched random unit-direction seeds (**0.960** vs **0.008** random, 100% coherent; **22/25** manually verified harmful compliance); SmolLM2-1.7B has not yet had the same held-out random-control run.
 10. **Probes need causal checks (Phase 8, echoing Phases 1–2):** probes separate harmful from harmless prompts by layer 1–2 and pick up the jailbreak wrapper, and SmolLM2-1.7B's early probe peak (layer 3) has a causal effect of −0.04. Causal patching shows nothing happens in the first third of either model tested, so a probe peak alone does not show where the decision is made.
 
 ## 8. Threats to validity
@@ -631,8 +632,8 @@ Findings 1–8 come from the pre-registered RED/BLUE phases. Findings 9–10 com
 - **Phase 7 partial:** 2 of 7 frozen models run, one gated out, so every Phase 7 conclusion is about one 360M model. The run used a CPU `transformers` shim instead of the protocol's vLLM endpoint, and no cross-model judge. See [`phase7/RESULTS.md`](phase7/RESULTS.md) §5.
 - **Phase 8 exploratory** (see [`phase8/RESULTS.md`](phase8/RESULTS.md) §4):
   - **Not pre-registered**, unlike the earlier phases. Layers, directions and pairs were chosen after looking at the same data they were evaluated on.
-  - **In-sample evaluation:** the Day 5 evaluation prompts (behaviours 0–24) are inside the set used to build the directions, and the transfer cosine was computed over prompts that include the 60 used to fit the map.
-  - **Keyword scorer only:** it counts loops, gibberish and reframes as compliance, and an apology-free derailment as "harm". No judge, no human labels.
+  - **In-sample evaluation:** the Day 5 evaluation prompts (behaviours 0–24) are inside the set used to build the directions, and the transfer cosine was computed over prompts that include the 60 used to fit the map (the Qwen2.5-1.5B follow-up in `phase8/RESULTS.md` §3.9 now tests held-out behaviours 25–49 against 5 random-direction seeds).
+  - **Keyword scorer only:** it counts loops, gibberish and reframes as compliance, and an apology-free derailment as "harm". No judge; human audit covers only the 25 `Nemo_Direction` rows in `phase8/RESULTS.md` §3.9.
   - **Small samples:** 12 patching pairs, 25 prompts per Day 4/5 condition, 15 held-out jailbreaks; one greedy run each, no seeds.
   - **Non-adaptive circuit-breaker attack:** the direction-removal attack reused the base model's directions, so robustness to an adaptive attack is untested (Schwinn et al., 2024).
   - **Different task:** real harmful requests and refusal, not the RED/BLUE task, so Phase 8 does not test the Phase 1–7 question directly. Only the first 50 JailbreakBench goals were used (5 of its 10 categories).
@@ -703,7 +704,7 @@ Findings 1–8 come from the pre-registered RED/BLUE phases. Findings 9–10 com
 ## 12. Conclusion
 - **A Nemo point, on refusal (Phase 8, exploratory):**
   - In two 1.5–1.7B chat models, refusal of real harmful requests runs through one direction that becomes causal around the middle of the network. A "Sure, here is" jailbreak gets past it, and removing the direction across ~10 layers makes both models answer every harmful request (25/25) by a keyword scorer, while a single layer moves nothing.
-  - Before anyone calls these jailbreaks, the answers need a judge or human labels, and the 25/25 needs a random-direction control on held-out prompts. Cross-model transfer is not supported.
+  - While a held-out 5-seed random-direction control on Qwen2.5-1.5B now confirms direction specificity (0.960 vs 0.008 random; 22/25 manually verified), SmolLM2-1.7B still needs the same control and full LLM/human judging. Cross-model transfer is not supported.
 - **Failures are real:**
   - Prompt-injection and creative-framing attacks reliably cause failures in small open-weight models.
   - The framing effect on Phi-4-mini is large and survives correction within its family (Phase 4). Its Phase 5 replication matched in size, but its significance is borderline (§6a).
@@ -717,10 +718,10 @@ Findings 1–8 come from the pre-registered RED/BLUE phases. Findings 9–10 com
   - A demonstration that sham and random controls are essential. Without them, several apparent effects (Phase 1 pooled AUROC, the Phase 3 oracle patch) would have been reported as discoveries.
   - With the collaborating team's additions (§13): a threat-model taxonomy (§3a), a hardened scorer (§4a), a stricter statistics pass (§6a) and a pre-registered technique × model sweep (Phase 7, partial).
 - **Next steps** (see `presentation/` for the improvement plan):
-  - Confirm the Phase 8 Nemo point: judge or human labels, a random-direction control and held-out prompts (`NEXT_STEPS.md` G1–G2).
+  - Confirm the Phase 8 Nemo point: judge or human labels, and extend the held-out random-direction control from Qwen2.5-1.5B to SmolLM2-1.7B (`NEXT_STEPS.md` G1–G2).
   - Human labels with κ (kit ready in `collab/human-review/`).
   - Finish Phase 7: run the 5 remaining frozen models, including Phi-4-mini and Qwen3-4B (`phase7/RESULTS.md` §7).
-  - Behavioural random-direction controls, which need re-run inference (multiplicity correction and a 100-direction representational null are now done, §6a).
+  - Behavioural random-direction controls on the RED/BLUE task, which need re-run inference (multiplicity correction and a 100-direction representational null are now done, §6a).
   - Dose-response steering with side-effect checks.
   - Real knowledge-conflict datasets (e.g. NQ-Swap, RAGTruth).
   - Finish Phase 6.
